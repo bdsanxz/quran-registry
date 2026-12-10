@@ -1,0 +1,20 @@
+/* quran-registry: Quranic fonts.
+   Usage: <link rel="stylesheet" href="fonts/quran-fonts.css"> then class="quran".
+   KFGQPC Hafs V3 is the primary face for the KFGQPC Uthmani Hafs text, including the open tanwin
+   marks U+08F0-U+08F2. Scheherazade is next in the stack for the other editions and scripts.
+   KFGQPC Hafs V3 draws the ayah-end ornament from U+06DD followed by the ayah number (e.g. "\06DD" + "١٢"). */
+@font-face {
+  font-family: "KFGQPC Hafs V3";
+  src: url("kfgqpc-hafs-v30.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Scheherazade";
+  src: url("scheherazade-regular.ttf") format("truetype");
+  font-display: swap;
+}
+.quran {
+  font-family: "KFGQPC Hafs V3", "Scheherazade", serif;
+  direction: rtl;
+  line-height: 2;
+}

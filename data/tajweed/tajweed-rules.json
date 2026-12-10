@@ -1,0 +1,254 @@
+[
+  {
+    "id": "hamzat_wasl",
+    "group": "silent",
+    "color": "#AAAAAA",
+    "name": {
+      "ar": "همزة الوصل",
+      "id": "Hamzah Washal",
+      "en": "Hamzat al-Wasl"
+    },
+    "description": {
+      "id": "Hamzah yang tidak dibaca ketika bacaan disambung dari kata sebelumnya.",
+      "en": "Connecting hamza, dropped when reading on from the previous word."
+    }
+  },
+  {
+    "id": "lam_shamsiyyah",
+    "group": "silent",
+    "color": "#AAAAAA",
+    "name": {
+      "ar": "اللام الشمسية",
+      "id": "Lam Syamsiyah",
+      "en": "Lam Shamsiyyah"
+    },
+    "description": {
+      "id": "Lam dari \"al\" yang lebur ke huruf syamsiyah sesudahnya (bertasydid).",
+      "en": "Lam of the article assimilated into the following sun letter."
+    }
+  },
+  {
+    "id": "silent",
+    "group": "silent",
+    "color": "#AAAAAA",
+    "name": {
+      "ar": "حرف لا يُنطق",
+      "id": "Huruf Tidak Dibaca",
+      "en": "Silent Letter"
+    },
+    "description": {
+      "id": "Huruf yang tertulis tetapi tidak dibaca (mis. alif setelah wawu jama'ah, alif pada أَنَا saat washal).",
+      "en": "Written but not pronounced (e.g. the alif after plural waw, the alif of أَنَا when reading on)."
+    }
+  },
+  {
+    "id": "ghunnah",
+    "group": "ghunnah",
+    "color": "#FF7E1E",
+    "name": {
+      "ar": "الغنة",
+      "id": "Ghunnah Musyaddadah",
+      "en": "Ghunnah"
+    },
+    "description": {
+      "id": "Nun atau mim bertasydid, didengungkan 2 harakat.",
+      "en": "Noon or meem with shaddah, nasalized for 2 counts."
+    }
+  },
+  {
+    "id": "idgham_ghunnah",
+    "group": "idgham",
+    "color": "#169777",
+    "name": {
+      "ar": "إدغام بغنة",
+      "id": "Idgham Bighunnah",
+      "en": "Idgham with Ghunnah"
+    },
+    "description": {
+      "id": "Nun sukun/tanwin bertemu ي ن م و (beda kata): dileburkan dengan dengung.",
+      "en": "Noon sakinah/tanween before ي ن م و (across words): merged with nasalization."
+    }
+  },
+  {
+    "id": "idgham_no_ghunnah",
+    "group": "idgham",
+    "color": "#169200",
+    "name": {
+      "ar": "إدغام بلا غنة",
+      "id": "Idgham Bilaghunnah",
+      "en": "Idgham without Ghunnah"
+    },
+    "description": {
+      "id": "Nun sukun/tanwin bertemu ل ر: dileburkan tanpa dengung.",
+      "en": "Noon sakinah/tanween before ل ر: merged without nasalization."
+    }
+  },
+  {
+    "id": "iqlab",
+    "group": "iqlab",
+    "color": "#26BFFD",
+    "name": {
+      "ar": "الإقلاب",
+      "id": "Iqlab",
+      "en": "Iqlab"
+    },
+    "description": {
+      "id": "Nun sukun/tanwin bertemu ب: diganti suara mim dengan dengung.",
+      "en": "Noon sakinah/tanween before ب: turned into a nasalized meem."
+    }
+  },
+  {
+    "id": "ikhfa",
+    "group": "ikhfa",
+    "color": "#9400A8",
+    "name": {
+      "ar": "الإخفاء الحقيقي",
+      "id": "Ikhfa Haqiqi",
+      "en": "Ikhfa"
+    },
+    "description": {
+      "id": "Nun sukun/tanwin bertemu salah satu dari 15 huruf ikhfa: disamarkan dengan dengung.",
+      "en": "Noon sakinah/tanween before one of the 15 ikhfa letters: hidden with nasalization."
+    }
+  },
+  {
+    "id": "ikhfa_shafawi",
+    "group": "ikhfa",
+    "color": "#D500B7",
+    "name": {
+      "ar": "الإخفاء الشفوي",
+      "id": "Ikhfa Syafawi",
+      "en": "Ikhfa Shafawi"
+    },
+    "description": {
+      "id": "Mim sukun bertemu ب: disamarkan dengan dengung.",
+      "en": "Meem sakinah before ب: hidden with nasalization."
+    }
+  },
+  {
+    "id": "idgham_shafawi",
+    "group": "idgham",
+    "color": "#58B800",
+    "name": {
+      "ar": "إدغام شفوي",
+      "id": "Idgham Mimi (Mitslain)",
+      "en": "Idgham Shafawi"
+    },
+    "description": {
+      "id": "Mim sukun bertemu mim: dileburkan dengan dengung.",
+      "en": "Meem sakinah before meem: merged with nasalization."
+    }
+  },
+  {
+    "id": "idgham_mutajanisayn",
+    "group": "idgham",
+    "color": "#A1A1A1",
+    "name": {
+      "ar": "إدغام المتجانسين",
+      "id": "Idgham Mutajanisain",
+      "en": "Idgham Mutajanisayn"
+    },
+    "description": {
+      "id": "Dua huruf yang sama makhrajnya beda sifat (mis. د→ت, ت→ط, ذ→ظ, ب→م): huruf pertama dilebur.",
+      "en": "Two letters from the same articulation point (e.g. د→ت, ت→ط, ذ→ظ, ب→م): the first is merged."
+    }
+  },
+  {
+    "id": "idgham_mutaqaribayn",
+    "group": "idgham",
+    "color": "#A1A1A1",
+    "name": {
+      "ar": "إدغام المتقاربين",
+      "id": "Idgham Mutaqaribain",
+      "en": "Idgham Mutaqaribayn"
+    },
+    "description": {
+      "id": "Dua huruf yang berdekatan makhraj dan sifatnya (ل→ر, ق→ك): huruf pertama dilebur.",
+      "en": "Two letters with close articulation (ل→ر, ق→ك): the first is merged."
+    }
+  },
+  {
+    "id": "qalqalah",
+    "group": "qalqalah",
+    "color": "#DD0008",
+    "name": {
+      "ar": "القلقلة",
+      "id": "Qalqalah",
+      "en": "Qalqalah"
+    },
+    "description": {
+      "id": "Huruf ق ط ب ج د yang sukun atau diwaqafkan di akhir ayat: dipantulkan.",
+      "en": "ق ط ب ج د with sukun, or stopped on at the ayah's end: pronounced with an echo."
+    }
+  },
+  {
+    "id": "madd_2",
+    "group": "madd",
+    "color": "#537FFF",
+    "name": {
+      "ar": "المد الطبيعي",
+      "id": "Mad Thabi'i",
+      "en": "Natural Madd (2)"
+    },
+    "description": {
+      "id": "Mad yang ditulis dengan huruf kecil (alif kecil, wawu/ya kecil shilah): 2 harakat.",
+      "en": "Madd written with a small letter (dagger alif, small waw/yeh of silah): 2 counts."
+    }
+  },
+  {
+    "id": "madd_246",
+    "group": "madd",
+    "color": "#4050FF",
+    "name": {
+      "ar": "المد العارض للسكون",
+      "id": "Mad 'Aridh Lissukun / Lin",
+      "en": "Madd 'Arid / Leen (2, 4, 6)"
+    },
+    "description": {
+      "id": "Huruf mad atau lin sebelum huruf terakhir ayat yang diwaqafkan: 2, 4, atau 6 harakat.",
+      "en": "Madd or leen letter before the ayah's final letter when stopping: 2, 4 or 6 counts."
+    }
+  },
+  {
+    "id": "madd_muttasil",
+    "group": "madd",
+    "color": "#2144C1",
+    "name": {
+      "ar": "المد الواجب المتصل",
+      "id": "Mad Wajib Muttashil",
+      "en": "Madd Muttasil (4–5)"
+    },
+    "description": {
+      "id": "Huruf mad bertemu hamzah dalam satu kata: 4–5 harakat.",
+      "en": "Madd letter followed by hamza in the same word: 4–5 counts."
+    }
+  },
+  {
+    "id": "madd_munfasil",
+    "group": "madd",
+    "color": "#4050FF",
+    "name": {
+      "ar": "المد الجائز المنفصل",
+      "id": "Mad Jaiz Munfashil",
+      "en": "Madd Munfasil (4–5)"
+    },
+    "description": {
+      "id": "Huruf mad di akhir kata bertemu hamzah di awal kata berikutnya (juga يَٰٓأَيُّهَا, هَٰٓؤُلَآءِ, dan mad bertanda di akhir ayat bila disambung): 4–5 harakat.",
+      "en": "Madd letter ending a word before a hamza starting the next (also يَٰٓأَيُّهَا, هَٰٓؤُلَآءِ, and a marked madd ending an ayah when read on): 4–5 counts."
+    }
+  },
+  {
+    "id": "madd_6",
+    "group": "madd",
+    "color": "#000EBC",
+    "name": {
+      "ar": "المد اللازم",
+      "id": "Mad Lazim",
+      "en": "Madd Lazim (6)"
+    },
+    "description": {
+      "id": "Huruf mad bertemu sukun/tasydid asli, termasuk huruf muqaththa'ah (الٓمٓ): 6 harakat.",
+      "en": "Madd letter followed by an original sukun or shaddah, including the disjoined letters (الٓمٓ): 6 counts."
+    }
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "name": "quran-registry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quran as local JSON assets: 492 editions in 98 languages, tajweed and Quranic fonts, released per language",
+  "license": "Apache-2.0",
+  "repository": "github:bdsanxz/quran-registry",
+  "type": "module",
+  "files": [
+    "data/",
+    "LICENSE",
+    "NOTICE",
+    "ATTRIBUTION.md"
+  ],
+  "exports": {
+    "./info.json": "./data/info.json",
+    "./editions.json": "./data/editions.json",
+    "./editions/*.json": "./data/editions/*.json",
+    "./tajweed/*.json": "./data/tajweed/*.json",
+    "./fonts/*": "./data/fonts/*"
+  },
+  "scripts": {
+    "download": "node scripts/download.mjs",
+    "tajweed": "node scripts/tajweed/generate.mjs",
+    "tajweed:benchmark": "node scripts/tajweed/benchmark.mjs",
+    "release:build": "node scripts/build-release.mjs",
+    "terms": "node scripts/terms.mjs"
+  }
+}

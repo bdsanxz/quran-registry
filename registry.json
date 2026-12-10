@@ -1,0 +1,5651 @@
+{
+  "name": "quran-registry",
+  "tag": "v1.0.0",
+  "repository": "https://github.com/bdsanxz/quran-registry",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "license_scope": "Apache 2.0 covers quran-registry's own work: packaging, indexes, metadata, tajweed annotations and scripts. The Qur'an text itself is not claimed. Each translation keeps its translator's or publisher's rights: see `terms` in editions.json (`commercial`: false = non-commercial only, \"unknown\" = check the source). Fonts keep their own licenses.",
+  "edition_terms": {
+    "tanzil": {
+      "commercial": false,
+      "terms_url": "https://tanzil.net/trans/",
+      "note": "Non-commercial only; commercial use needs the translator's or publisher's permission. Link to https://tanzil.net/trans/ if you use more than three."
+    }
+  },
+  "attribution": "Quran data: quran-registry (https://github.com/bdsanxz/quran-registry) by bdsanxz, licensed under Apache 2.0. Based on fawazahmed0/quran-api.",
+  "source": "https://github.com/fawazahmed0/quran-api (upstream: Unlicense)",
+  "total_editions": 492,
+  "total_languages": 98,
+  "tajweed": {
+    "edition": "ara-quranuthmanihaf-tajweed",
+    "base_edition": "ara-quranuthmanihaf",
+    "riwayah": "Hafs 'an 'Asim",
+    "rules_file": "tajweed-rules.json",
+    "note": "Every asset has a -tajweed twin: the same files plus the tajweed edition, tajweed-rules.json and info.json."
+  },
+  "fonts": {
+    "note": "Every zip has fonts/: KFGQPC Hafs V3 from https://qurancomplex.gov.sa/fonts and Scheherazade, each under its own license (not Apache 2.0). See fonts/README.md.",
+    "css": "fonts/quran-fonts.css",
+    "files": [
+      {
+        "file": "fonts/kfgqpc-hafs-v30.ttf",
+        "font": "KFGQPC Hafs V3 3.0",
+        "license": "KFGQPC EULA: use, copy, distribute; no sale or modification",
+        "license_file": "fonts/KFGQPC-LICENSE.txt"
+      },
+      {
+        "file": "fonts/scheherazade-regular.ttf",
+        "font": "Scheherazade 2.100 (SIL)",
+        "license": "OFL-1.1",
+        "license_file": "fonts/OFL.txt"
+      }
+    ]
+  },
+  "base": {
+    "asset": "quran-base.zip",
+    "size": 10424786,
+    "sha256": "71d47bf9ae3d4fb260f74445ed4eeb7adc61dd0605268dd066c3e960a40a6249",
+    "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-base.zip",
+    "tajweed": {
+      "asset": "quran-base-tajweed.zip",
+      "size": 11076434,
+      "sha256": "ef68ebe560e872bbe9b343cf68b3582a0969c0dd2af6a6eb1b0730e98c8ee41d",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-base-tajweed.zip"
+    },
+    "contents": [
+      "info.json",
+      "editions.json",
+      "editions/ara-*.json",
+      "mushaf/madani-15-lines.json"
+    ],
+    "editions": [
+      {
+        "name": "ara-jalaladdinalmah",
+        "author": "Jalal Ad Din Al Mahalli And Jalal Ad Din As Suyuti",
+        "direction": "rtl",
+        "file": "editions/ara-jalaladdinalmah.json",
+        "commercial": false,
+        "terms_source": "tanzil"
+      },
+      {
+        "name": "ara-kingfahadquranc",
+        "author": "King Fahad Quran Complex",
+        "direction": "rtl",
+        "file": "editions/ara-kingfahadquranc.json",
+        "commercial": false,
+        "terms_source": "tanzil"
+      },
+      {
+        "name": "ara-kingfahadquranc-la",
+        "author": "King Fahad Quran Complex",
+        "direction": "ltr",
+        "file": "editions/ara-kingfahadquranc-la.json",
+        "commercial": false,
+        "terms_source": "tanzil"
+      },
+      {
+        "name": "ara-quran-la",
+        "author": "Quran Transliteration",
+        "direction": "ltr",
+        "file": "editions/ara-quran-la.json",
+        "commercial": false,
+        "terms_source": "tanzil"
+      },
+      {
+        "name": "ara-quran-la1",
+        "author": "Quran Transliteration",
+        "direction": "ltr",
+        "file": "editions/ara-quran-la1.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quran-la2",
+        "author": "Quran Transliteration",
+        "direction": "ltr",
+        "file": "editions/ara-quran-la2.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quran-la3",
+        "author": "Quran Transliteration",
+        "direction": "ltr",
+        "file": "editions/ara-quran-la3.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quran-la4",
+        "author": "Quran Transliteration",
+        "direction": "ltr",
+        "file": "editions/ara-quran-la4.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quran-la5",
+        "author": "Quran Transliteration",
+        "direction": "ltr",
+        "file": "editions/ara-quran-la5.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quran-lad4",
+        "author": "Quran Transliteration",
+        "direction": "ltr",
+        "file": "editions/ara-quran-lad4.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quranacademy",
+        "author": "Quran Academy",
+        "direction": "rtl",
+        "file": "editions/ara-quranacademy.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quranbazzi",
+        "author": "Quran Bazzi",
+        "direction": "rtl",
+        "file": "editions/ara-quranbazzi.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-qurandoori",
+        "author": "Quran Doori",
+        "direction": "rtl",
+        "file": "editions/ara-qurandoori.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-qurandoorinonun",
+        "author": "Quran Doori Non Unicode",
+        "direction": "rtl",
+        "file": "editions/ara-qurandoorinonun.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-quranindopak",
+        "author": "Quran Indopak",
+        "direction": "rtl",
+        "file": "editions/ara-quranindopak.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-qurankhaledhosn",
+        "author": "Quran Khaled Hosney",
+        "direction": "rtl",
+        "file": "editions/ara-qurankhaledhosn.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-qurannastaleeqn",
+        "author": "Quran Nastaleeq Non Unicode",
+        "direction": "rtl",
+        "file": "editions/ara-qurannastaleeqn.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-quranphoneticst",
+        "author": "Quran Phonetics Transliteration",
+        "direction": "ltr",
+        "file": "editions/ara-quranphoneticst.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quranphoneticst-la",
+        "author": "Quran Phonetics Transliteration",
+        "direction": "ltr",
+        "file": "editions/ara-quranphoneticst-la.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quranqaloon",
+        "author": "Quran Qaloon",
+        "direction": "rtl",
+        "file": "editions/ara-quranqaloon.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-quranqumbul",
+        "author": "Quran Qumbul",
+        "direction": "rtl",
+        "file": "editions/ara-quranqumbul.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-quranshouba",
+        "author": "Quran Shouba",
+        "direction": "rtl",
+        "file": "editions/ara-quranshouba.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-quransimple",
+        "author": "Quran Simple",
+        "direction": "rtl",
+        "file": "editions/ara-quransimple.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quransoosi",
+        "author": "Quran Soosi",
+        "direction": "rtl",
+        "file": "editions/ara-quransoosi.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-quransoosinonun",
+        "author": "Quran Soosi Non Unicode",
+        "direction": "rtl",
+        "file": "editions/ara-quransoosinonun.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-quranspelled",
+        "author": "Quran Spelled",
+        "direction": "rtl",
+        "file": "editions/ara-quranspelled.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quranspellednod",
+        "author": "Quran Spelled No Diacritics",
+        "direction": "rtl",
+        "file": "editions/ara-quranspellednod.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quranuthmanienc",
+        "author": "Quran Uthmani Enc",
+        "direction": "rtl",
+        "file": "editions/ara-quranuthmanienc.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-quranuthmanihaf",
+        "author": "Quran Uthmani Hafs",
+        "direction": "rtl",
+        "file": "editions/ara-quranuthmanihaf.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-quranuthmanihaf1",
+        "author": "Quran Uthmani Hafs No Diacritics",
+        "direction": "rtl",
+        "file": "editions/ara-quranuthmanihaf1.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-quranwarsh",
+        "author": "Quran Warsh",
+        "direction": "rtl",
+        "file": "editions/ara-quranwarsh.json",
+        "commercial": "unknown",
+        "terms_source": "qurancomplex"
+      },
+      {
+        "name": "ara-sirajtafseer",
+        "author": "Siraj Tafseer",
+        "direction": "rtl",
+        "file": "editions/ara-sirajtafseer.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      },
+      {
+        "name": "ara-sirajtafseernod",
+        "author": "Siraj Tafseer No Diacritics",
+        "direction": "rtl",
+        "file": "editions/ara-sirajtafseernod.json",
+        "commercial": "unknown",
+        "terms_source": "other"
+      }
+    ]
+  },
+  "languages": [
+    {
+      "language": "Achinese",
+      "slug": "achinese",
+      "code": "ace",
+      "asset": "quran-achinese.zip",
+      "size": 650948,
+      "sha256": "3c516c5fbebd5ecfba94e1c76cc77fe80e07005a0282a9a5744f67625568b5d8",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-achinese.zip",
+      "tajweed": {
+        "asset": "quran-achinese-tajweed.zip",
+        "size": 1358744,
+        "sha256": "d6656e6611eb61884f12087966ba98d3589e96cc85e6a27c118df1c4144cdd17",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-achinese-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "ace-tgkhmahjiddinju",
+          "author": "Tgk. H. Mahjiddin Jusuf",
+          "direction": "ltr",
+          "file": "editions/ace-tgkhmahjiddinju.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Afar",
+      "slug": "afar",
+      "code": "aar",
+      "asset": "quran-afar.zip",
+      "size": 695673,
+      "sha256": "ce44a383f244df40c9a592859667826ec8db9fd62cb3782bab988d71de5fb6b8",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-afar.zip",
+      "tajweed": {
+        "asset": "quran-afar-tajweed.zip",
+        "size": 1403469,
+        "sha256": "a80c01c52d58526ba432aca701b7c1075f043b62b04782fb377880c2ebd37754",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-afar-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "aar-sheikhmahmoudab",
+          "author": "Sheikh Mahmoud Abdel Qader Hamz And Group Of Scholars",
+          "direction": "ltr",
+          "file": "editions/aar-sheikhmahmoudab.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        }
+      ]
+    },
+    {
+      "language": "Afrikaans",
+      "slug": "afrikaans",
+      "code": "afr",
+      "asset": "quran-afrikaans.zip",
+      "size": 592087,
+      "sha256": "5f31dcfabffc24079b42780a328416e0832c5c6339121f8281e6de45783d1da1",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-afrikaans.zip",
+      "tajweed": {
+        "asset": "quran-afrikaans-tajweed.zip",
+        "size": 1299883,
+        "sha256": "7f0cdd2bb7decf51bbfe824dfb1ef51e9bec59caa49adfa04857f2c4af54464b",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-afrikaans-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "afr-imammabaker",
+          "author": "Imam M. A. Baker",
+          "direction": "ltr",
+          "file": "editions/afr-imammabaker.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Albanian",
+      "slug": "albanian",
+      "code": "sqi",
+      "asset": "quran-albanian.zip",
+      "size": 3495499,
+      "sha256": "fa6f76866a971a0344372a18ed8a995184eb7d5c15400b7f9469100bc612cf62",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-albanian.zip",
+      "tajweed": {
+        "asset": "quran-albanian-tajweed.zip",
+        "size": 4203295,
+        "sha256": "fa08e1b807caf983e6ed047a9e15c4bda479048cb8c6081ab9fd549483b2ef9b",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-albanian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "sqi-fetimehdiu",
+          "author": "Feti Mehdiu",
+          "direction": "ltr",
+          "file": "editions/sqi-fetimehdiu.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "sqi-fetimehdiu-la",
+          "author": "Feti Mehdiu",
+          "direction": "ltr",
+          "file": "editions/sqi-fetimehdiu-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "sqi-hasanefendinahi",
+          "author": "Hasan Efendi Nahi",
+          "direction": "ltr",
+          "file": "editions/sqi-hasanefendinahi.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "sqi-hasanefendinahi-la",
+          "author": "Hasan Efendi Nahi",
+          "direction": "ltr",
+          "file": "editions/sqi-hasanefendinahi-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "sqi-hassannahi",
+          "author": "Hassan Nahi",
+          "direction": "ltr",
+          "file": "editions/sqi-hassannahi.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "sqi-hassannahi-la",
+          "author": "Hassan Nahi",
+          "direction": "ltr",
+          "file": "editions/sqi-hassannahi-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "sqi-sherifahmeti",
+          "author": "Sherif Ahmeti",
+          "direction": "ltr",
+          "file": "editions/sqi-sherifahmeti.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "sqi-sherifahmeti-la",
+          "author": "Sherif Ahmeti",
+          "direction": "ltr",
+          "file": "editions/sqi-sherifahmeti-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "sqi-unknown",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/sqi-unknown.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "sqi-unknown-la",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/sqi-unknown-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Amharic",
+      "slug": "amharic",
+      "code": "amh",
+      "asset": "quran-amharic.zip",
+      "size": 1268022,
+      "sha256": "d569b733d431c75b3ea663e61fdc87a0bfe7a84dbcab6ef0a2a7e6df5a75546a",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-amharic.zip",
+      "tajweed": {
+        "asset": "quran-amharic-tajweed.zip",
+        "size": 1975818,
+        "sha256": "cc01d88c6c9e8f2d2d48ab1ce3eaf8ee0cdf65e2b472c9bf898a4be7cd6e18ed",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-amharic-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "amh-muhammedsadiqan",
+          "author": "Muhammed Sadiq And Muhammed Sani Habib",
+          "direction": "ltr",
+          "file": "editions/amh-muhammedsadiqan.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "amh-muhammedsadiqan-la",
+          "author": "Muhammed Sadiq And Muhammed Sani Habib",
+          "direction": "ltr",
+          "file": "editions/amh-muhammedsadiqan-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "amh-muhammedsadiqan-lad",
+          "author": "Muhammed Sadiq And Muhammed Sani Habib",
+          "direction": "ltr",
+          "file": "editions/amh-muhammedsadiqan-lad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Assamese",
+      "slug": "assamese",
+      "code": "asm",
+      "asset": "quran-assamese.zip",
+      "size": 1363942,
+      "sha256": "0d3350cf4b967e23ed4d5725c5afbd81733a439681069bd71ef04c86ec95c7c4",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-assamese.zip",
+      "tajweed": {
+        "asset": "quran-assamese-tajweed.zip",
+        "size": 2071738,
+        "sha256": "87f2ea6b5a472e00cc499b7e4d252f7eac65b24995f61a2cefe9d89353575040",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-assamese-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "asm-shaykhrafeequli",
+          "author": "Shaykh Rafeequl Islam Habibur Rahman",
+          "direction": "ltr",
+          "file": "editions/asm-shaykhrafeequli.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "asm-shaykhrafeequli-la",
+          "author": "Shaykh Rafeequl Islam Habibur Rahman",
+          "direction": "ltr",
+          "file": "editions/asm-shaykhrafeequli-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "asm-shaykhrafeequli-lad",
+          "author": "Shaykh Rafeequl Islam Habibur Rahman",
+          "direction": "ltr",
+          "file": "editions/asm-shaykhrafeequli-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Azerbaijani",
+      "slug": "azerbaijani",
+      "code": "aze",
+      "asset": "quran-azerbaijani.zip",
+      "size": 2500526,
+      "sha256": "4feb96ea32b01b37dc0b80d7545132d03640b870b9c4508ffdfe2c291afe22d7",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-azerbaijani.zip",
+      "tajweed": {
+        "asset": "quran-azerbaijani-tajweed.zip",
+        "size": 3208322,
+        "sha256": "e576b1511d933c19620ced0260f7f9a853ef90433d4a5145428c789d247f3de8",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-azerbaijani-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "aze-alikhanmusayev",
+          "author": "Alikhan Musayev",
+          "direction": "ltr",
+          "file": "editions/aze-alikhanmusayev.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "aze-alikhanmusayev-la",
+          "author": "Alikhan Musayev",
+          "direction": "ltr",
+          "file": "editions/aze-alikhanmusayev-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "aze-khanmusayev",
+          "author": "Khan Musayev",
+          "direction": "ltr",
+          "file": "editions/aze-khanmusayev.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "aze-khanmusayev-la",
+          "author": "Khan Musayev",
+          "direction": "ltr",
+          "file": "editions/aze-khanmusayev-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "aze-vasimmammadaliy",
+          "author": "Vasim Mammadaliyev And Ziya Bunyadov",
+          "direction": "ltr",
+          "file": "editions/aze-vasimmammadaliy.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "aze-vasimmammadaliy-la",
+          "author": "Vasim Mammadaliyev And Ziya Bunyadov",
+          "direction": "ltr",
+          "file": "editions/aze-vasimmammadaliy-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Bambara",
+      "slug": "bambara",
+      "code": "bam",
+      "asset": "quran-bambara.zip",
+      "size": 1337854,
+      "sha256": "c9c0bfa1ce7bc84ec1728ed1a821a77f17de367f6f9f376ee01f7b0253a5fa06",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bambara.zip",
+      "tajweed": {
+        "asset": "quran-bambara-tajweed.zip",
+        "size": 2045650,
+        "sha256": "a43f583d875652949a24d9d2f98921dc9e5b1d8a11d65ede3ff868ac7a7b30b6",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bambara-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "bam-deenmuhammad",
+          "author": "Deen Muhammad",
+          "direction": "rtl",
+          "file": "editions/bam-deenmuhammad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "bam-fodisulimankant",
+          "author": "Fodi Suliman Kanti",
+          "direction": "rtl",
+          "file": "editions/bam-fodisulimankant.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "bam-karamobabamamad",
+          "author": "Karamo Baba Mamadi Jani",
+          "direction": "rtl",
+          "file": "editions/bam-karamobabamamad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Bengali",
+      "slug": "bengali",
+      "code": "ben",
+      "asset": "quran-bengali.zip",
+      "size": 3442642,
+      "sha256": "e02e1c6496a95e56fe0d0f02375bce32c53fcafa1645772043195a96c2909762",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bengali.zip",
+      "tajweed": {
+        "asset": "quran-bengali-tajweed.zip",
+        "size": 4150438,
+        "sha256": "1de3471cd8bf69af0d3ed6c3bb5b5db46afa4da13da7c0f18d0dad53dd954c52",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bengali-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "ben-abubakrzakaria",
+          "author": "Abu Bakr Zakaria",
+          "direction": "ltr",
+          "file": "editions/ben-abubakrzakaria.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "ben-abubakrzakaria-la",
+          "author": "Abu Bakr Zakaria",
+          "direction": "ltr",
+          "file": "editions/ben-abubakrzakaria-la.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "ben-abubakrzakaria-lad",
+          "author": "Abu Bakr Zakaria",
+          "direction": "ltr",
+          "file": "editions/ben-abubakrzakaria-lad.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "ben-muhiuddinkhan",
+          "author": "Muhiuddin Khan",
+          "direction": "ltr",
+          "file": "editions/ben-muhiuddinkhan.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ben-muhiuddinkhan-la",
+          "author": "Muhiuddin Khan",
+          "direction": "ltr",
+          "file": "editions/ben-muhiuddinkhan-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ben-muhiuddinkhan-lad",
+          "author": "Muhiuddin Khan",
+          "direction": "ltr",
+          "file": "editions/ben-muhiuddinkhan-lad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ben-zohurulhoque",
+          "author": "Zohurul Hoque",
+          "direction": "ltr",
+          "file": "editions/ben-zohurulhoque.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ben-zohurulhoque-la",
+          "author": "Zohurul Hoque",
+          "direction": "ltr",
+          "file": "editions/ben-zohurulhoque-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ben-zohurulhoque-lad",
+          "author": "Zohurul Hoque",
+          "direction": "ltr",
+          "file": "editions/ben-zohurulhoque-lad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Berber",
+      "slug": "berber",
+      "code": "ber",
+      "asset": "quran-berber.zip",
+      "size": 776748,
+      "sha256": "d50b23ebabf2fe887f9d01b6856dd12fe8cd01e51fa54ee6e1a2087ccb2c272a",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-berber.zip",
+      "tajweed": {
+        "asset": "quran-berber-tajweed.zip",
+        "size": 1484544,
+        "sha256": "3cc4b863ef094c3df740e5ae13de2f39208afc7303340bc25e69d0eab48f8154",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-berber-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "ber-ramdaneatmansou",
+          "author": "Ramdane At Mansour",
+          "direction": "ltr",
+          "file": "editions/ber-ramdaneatmansou.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ber-ramdaneatmansou-la",
+          "author": "Ramdane At Mansour",
+          "direction": "ltr",
+          "file": "editions/ber-ramdaneatmansou-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Bosnian",
+      "slug": "bosnian",
+      "code": "bos",
+      "asset": "quran-bosnian.zip",
+      "size": 3394788,
+      "sha256": "e2dd7f2446a01defc3372dbc190aca892d45f2e8c6b34da507e0fec607f9e7e8",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bosnian.zip",
+      "tajweed": {
+        "asset": "quran-bosnian-tajweed.zip",
+        "size": 4102584,
+        "sha256": "f9ef7f66207e649b58d9a8bf0915e55fa981d9e03206b52c3ad9e7f22f13aac4",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bosnian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "bos-besimkorkut",
+          "author": "Besim Korkut",
+          "direction": "ltr",
+          "file": "editions/bos-besimkorkut.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "bos-besimkorkut-la",
+          "author": "Besim Korkut",
+          "direction": "ltr",
+          "file": "editions/bos-besimkorkut-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "bos-korkut",
+          "author": "Korkut",
+          "direction": "ltr",
+          "file": "editions/bos-korkut.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "bos-korkut-la",
+          "author": "Korkut",
+          "direction": "ltr",
+          "file": "editions/bos-korkut-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "bos-muhamedmehanovi",
+          "author": "Muhamed Mehanovic",
+          "direction": "ltr",
+          "file": "editions/bos-muhamedmehanovi.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "bos-muhamedmehanovi-la",
+          "author": "Muhamed Mehanovic",
+          "direction": "ltr",
+          "file": "editions/bos-muhamedmehanovi-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "bos-mustafamlivo",
+          "author": "Mustafa Mlivo",
+          "direction": "ltr",
+          "file": "editions/bos-mustafamlivo.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "bos-mustafamlivo-la",
+          "author": "Mustafa Mlivo",
+          "direction": "ltr",
+          "file": "editions/bos-mustafamlivo-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "bos-transliterim",
+          "author": "Transliterim",
+          "direction": "ltr",
+          "file": "editions/bos-transliterim.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "bos-wwwislamhouseco",
+          "author": "Www.islamhouse.com",
+          "direction": "ltr",
+          "file": "editions/bos-wwwislamhouseco.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "bos-wwwislamhouseco-la",
+          "author": "Www.islamhouse.com",
+          "direction": "ltr",
+          "file": "editions/bos-wwwislamhouseco-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Bulgarian",
+      "slug": "bulgarian",
+      "code": "bul",
+      "asset": "quran-bulgarian.zip",
+      "size": 1143866,
+      "sha256": "c7cbef68a97913d22dca2a06bf481cc2fd00176a620ca482719c8dbd8af7dad6",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bulgarian.zip",
+      "tajweed": {
+        "asset": "quran-bulgarian-tajweed.zip",
+        "size": 1851662,
+        "sha256": "8a06e33aaa721aaf5bf8a4b115a14d575dfe29faa38990bfaf3fdecc38644adb",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bulgarian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "bul-tzvetantheophan",
+          "author": "Tzvetan Theophanov",
+          "direction": "ltr",
+          "file": "editions/bul-tzvetantheophan.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "bul-tzvetantheophan-la",
+          "author": "Tzvetan Theophanov",
+          "direction": "ltr",
+          "file": "editions/bul-tzvetantheophan-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "bul-tzvetantheophan-lad",
+          "author": "Tzvetan Theophanov",
+          "direction": "ltr",
+          "file": "editions/bul-tzvetantheophan-lad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Burmese",
+      "slug": "burmese",
+      "code": "mya",
+      "asset": "quran-burmese.zip",
+      "size": 3060463,
+      "sha256": "471d5a723a51ef745bc66c0815e1f826ea54e3c8838fd49b7aa3006a40e854af",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-burmese.zip",
+      "tajweed": {
+        "asset": "quran-burmese-tajweed.zip",
+        "size": 3768259,
+        "sha256": "bbaab3e7dd81fdc321fe9a86342225d97dc8dc905da179cbeb40408211770bac",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-burmese-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "mya-alinuyin",
+          "author": "Alin U Yin",
+          "direction": "ltr",
+          "file": "editions/mya-alinuyin.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "mya-basein",
+          "author": "Ba Sein",
+          "direction": "ltr",
+          "file": "editions/mya-basein.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "mya-ghazimohammadha",
+          "author": "Ghazi Mohammad Hashim",
+          "direction": "ltr",
+          "file": "editions/mya-ghazimohammadha.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "mya-hashimtinmyint",
+          "author": "Hashim Tin Myint",
+          "direction": "ltr",
+          "file": "editions/mya-hashimtinmyint.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Catalan",
+      "slug": "catalan",
+      "code": "cat",
+      "asset": "quran-catalan.zip",
+      "size": 848450,
+      "sha256": "609df077eb882fa7e94cc7dc17120f4d13e70bff1ff4b47e59382ad546c33e75",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-catalan.zip",
+      "tajweed": {
+        "asset": "quran-catalan-tajweed.zip",
+        "size": 1556246,
+        "sha256": "f6fe5eb1ba64d4ba383078d75d7f50a1082e86a87f9d991228e177c1cda8caee",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-catalan-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "cat-yousseflyoussi",
+          "author": "Youssef Lyoussi",
+          "direction": "ltr",
+          "file": "editions/cat-yousseflyoussi.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "cat-yousseflyoussi-la",
+          "author": "Youssef Lyoussi",
+          "direction": "ltr",
+          "file": "editions/cat-yousseflyoussi-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Chichewa",
+      "slug": "chichewa",
+      "code": "nya",
+      "asset": "quran-chichewa.zip",
+      "size": 935822,
+      "sha256": "87a2c2bd6e80a9a546c74e2e42d2d84abe82cf604163321b515c9f1fddbc58db",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chichewa.zip",
+      "tajweed": {
+        "asset": "quran-chichewa-tajweed.zip",
+        "size": 1643618,
+        "sha256": "3f0278722909f8d9aa1727a1c621a142676ed0115a724e467693803a4d8c483c",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chichewa-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "nya-alhajiyusufmuha",
+          "author": "Al Haji Yusuf Muhammad Kanyamula",
+          "direction": "ltr",
+          "file": "editions/nya-alhajiyusufmuha.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "nya-khaledibrahimbe",
+          "author": "Khaled Ibrahim Betala",
+          "direction": "ltr",
+          "file": "editions/nya-khaledibrahimbe.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Chinese(simplified)",
+      "slug": "chinese-simplified",
+      "code": "zho",
+      "asset": "quran-chinese-simplified.zip",
+      "size": 2908829,
+      "sha256": "c9926f1b5c46171e399da180b5f6ffbf2c8180358ac77098ee1aecdfccf69e95",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chinese-simplified.zip",
+      "tajweed": {
+        "asset": "quran-chinese-simplified-tajweed.zip",
+        "size": 3616625,
+        "sha256": "03a6f1d2332a6d5f356045c147e828f783811e03cd991fcc8c73315a6c2dc92c",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chinese-simplified-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "zho-majian",
+          "author": "Ma Jian",
+          "direction": "ltr",
+          "file": "editions/zho-majian.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "zho-majian-la",
+          "author": "Ma Jian",
+          "direction": "ltr",
+          "file": "editions/zho-majian-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "zho-majian-lad",
+          "author": "Ma Jian",
+          "direction": "ltr",
+          "file": "editions/zho-majian-lad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "zho-mazhonggang",
+          "author": "Ma Zhong Gang",
+          "direction": "ltr",
+          "file": "editions/zho-mazhonggang.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "zho-mazhonggang-la",
+          "author": "Ma Zhong Gang",
+          "direction": "ltr",
+          "file": "editions/zho-mazhonggang-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "zho-mazhonggang-lad",
+          "author": "Ma Zhong Gang",
+          "direction": "ltr",
+          "file": "editions/zho-mazhonggang-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "zho-muhammadmakin",
+          "author": "Muhammad Makin",
+          "direction": "ltr",
+          "file": "editions/zho-muhammadmakin.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "zho-muhammadmakin-la",
+          "author": "Muhammad Makin",
+          "direction": "ltr",
+          "file": "editions/zho-muhammadmakin-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "zho-muhammadmakin-lad",
+          "author": "Muhammad Makin",
+          "direction": "ltr",
+          "file": "editions/zho-muhammadmakin-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Chinese(traditional)",
+      "slug": "chinese-traditional",
+      "code": "zho",
+      "asset": "quran-chinese-traditional.zip",
+      "size": 1996738,
+      "sha256": "ceab191520b4481282cb6b229ef747472fd5640833311737b282f558bc07fdf4",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chinese-traditional.zip",
+      "tajweed": {
+        "asset": "quran-chinese-traditional-tajweed.zip",
+        "size": 2704534,
+        "sha256": "8794e4b68994d3509f19af08bce523a05bc8286797e5cd1e6ceccc575e7d1944",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chinese-traditional-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "zho-anonymousgroupo",
+          "author": "Anonymous Group Of Translators",
+          "direction": "ltr",
+          "file": "editions/zho-anonymousgroupo.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "zho-anonymousgroupo-la",
+          "author": "Anonymous Group Of Translators",
+          "direction": "ltr",
+          "file": "editions/zho-anonymousgroupo-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "zho-anonymousgroupo-lad",
+          "author": "Anonymous Group Of Translators",
+          "direction": "ltr",
+          "file": "editions/zho-anonymousgroupo-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "zho-majian1",
+          "author": "Ma Jian",
+          "direction": "ltr",
+          "file": "editions/zho-majian1.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "zho-majian1-la",
+          "author": "Ma Jian",
+          "direction": "ltr",
+          "file": "editions/zho-majian1-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "zho-majian1-lad",
+          "author": "Ma Jian",
+          "direction": "ltr",
+          "file": "editions/zho-majian1-lad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Croatian",
+      "slug": "croatian",
+      "code": "hrv",
+      "asset": "quran-croatian.zip",
+      "size": 833181,
+      "sha256": "cfa446260b91d589d1a3bf31d70734395cc1df7f6336f74a04ef9f4e67cb7c54",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-croatian.zip",
+      "tajweed": {
+        "asset": "quran-croatian-tajweed.zip",
+        "size": 1540977,
+        "sha256": "78e3c0d1997d8d1103873bc9c4145371aea1b0313018b5fd93afd5520b97586f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-croatian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "hrv-unknown",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/hrv-unknown.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "hrv-unknown-la",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/hrv-unknown-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Czech",
+      "slug": "czech",
+      "code": "ces",
+      "asset": "quran-czech.zip",
+      "size": 2029553,
+      "sha256": "ada3fdad1619f582bef6186e1432beba3ce5faa86962c58da84cc8349fd4bc31",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-czech.zip",
+      "tajweed": {
+        "asset": "quran-czech-tajweed.zip",
+        "size": 2737349,
+        "sha256": "b00920347b538b198bace2cf0d29cbfca3a1249ccfb0fd559922fca5b5b361ec",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-czech-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "ces-arnykl",
+          "author": "A. R. Nykl",
+          "direction": "ltr",
+          "file": "editions/ces-arnykl.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ces-arnykl-la",
+          "author": "A. R. Nykl",
+          "direction": "ltr",
+          "file": "editions/ces-arnykl-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ces-hadiabdollahian",
+          "author": "Hadi Abdollahian",
+          "direction": "ltr",
+          "file": "editions/ces-hadiabdollahian.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ces-hadiabdollahian-la",
+          "author": "Hadi Abdollahian",
+          "direction": "ltr",
+          "file": "editions/ces-hadiabdollahian-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ces-prekladihrbek",
+          "author": "Preklad I. Hrbek",
+          "direction": "ltr",
+          "file": "editions/ces-prekladihrbek.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ces-prekladihrbek-la",
+          "author": "Preklad I. Hrbek",
+          "direction": "ltr",
+          "file": "editions/ces-prekladihrbek-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Dagbani",
+      "slug": "dagbani",
+      "code": "dag",
+      "asset": "quran-dagbani.zip",
+      "size": 612501,
+      "sha256": "630d433c95d666a99526f743cfa867d3be8a42ad1abc4762cf76e5f3246e1c22",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dagbani.zip",
+      "tajweed": {
+        "asset": "quran-dagbani-tajweed.zip",
+        "size": 1320297,
+        "sha256": "8a4a3a8ab8c09c7ee48db32041a20c294307e2a429f49220df9772fffb4b6f38",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dagbani-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "dag-muhammadbabaght",
+          "author": "Muhammad Baba Ghtobo",
+          "direction": "ltr",
+          "file": "editions/dag-muhammadbabaght.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Danish",
+      "slug": "danish",
+      "code": "dan",
+      "asset": "quran-danish.zip",
+      "size": 848203,
+      "sha256": "1f7247e3cc8012c13290f07f5e8ec33aacc162cd927dbb73dd95ffbcf27032b6",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-danish.zip",
+      "tajweed": {
+        "asset": "quran-danish-tajweed.zip",
+        "size": 1555999,
+        "sha256": "e154f406cab47509b9fdcc3051a0a8ba738f2091ddd057e23cc3b7c1c8aa1b22",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-danish-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "dan-hadiabdollahian",
+          "author": "Hadi Abdollahian",
+          "direction": "ltr",
+          "file": "editions/dan-hadiabdollahian.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "dan-vandetaal",
+          "author": "Van De Taal",
+          "direction": "ltr",
+          "file": "editions/dan-vandetaal.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Dari",
+      "slug": "dari",
+      "code": "prs",
+      "asset": "quran-dari.zip",
+      "size": 662210,
+      "sha256": "aba9caba823d6c5192de0bf2bea8974116b7929c9cb5aedadd3ef6c260f90707",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dari.zip",
+      "tajweed": {
+        "asset": "quran-dari-tajweed.zip",
+        "size": 1370006,
+        "sha256": "24957875eeeb715745b96ac2e88a9f073ff214092c0260116ba66afafbf58bde",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dari-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "prs-mawlawimuhammad",
+          "author": "Mawlawi Muhammad Anwar Badkhashani",
+          "direction": "rtl",
+          "file": "editions/prs-mawlawimuhammad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Divehi",
+      "slug": "divehi",
+      "code": "div",
+      "asset": "quran-divehi.zip",
+      "size": 731903,
+      "sha256": "9bce83cd70a137aff1d95ebe42cbd0314fd7d76574d237c2410679fe2c383c8e",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-divehi.zip",
+      "tajweed": {
+        "asset": "quran-divehi-tajweed.zip",
+        "size": 1439699,
+        "sha256": "0447cb5add93916869c66912c38c8eefc9e1b892026dde544aae46ea6a61c0bd",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-divehi-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "div-officeofthepres",
+          "author": "Office Of The President Of Maldives",
+          "direction": "rtl",
+          "file": "editions/div-officeofthepres.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Dutch",
+      "slug": "dutch",
+      "code": "nld",
+      "asset": "quran-dutch.zip",
+      "size": 1540894,
+      "sha256": "825c62b4718ac363a06e4a6311ca952bc9df060b5a2e61c89599d2b1ec432b94",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dutch.zip",
+      "tajweed": {
+        "asset": "quran-dutch-tajweed.zip",
+        "size": 2248690,
+        "sha256": "ecad437c90eac230d726d573cce668e4343767c32158cac568e145e000c60c21",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dutch-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "nld-fredleemhuis",
+          "author": "Fred Leemhuis",
+          "direction": "ltr",
+          "file": "editions/nld-fredleemhuis.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "nld-salomokeyzer",
+          "author": "Salomo Keyzer",
+          "direction": "ltr",
+          "file": "editions/nld-salomokeyzer.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "nld-sofianssiregar",
+          "author": "Sofian S. Siregar",
+          "direction": "ltr",
+          "file": "editions/nld-sofianssiregar.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "nld-unknown",
+          "author": "Van De Taal",
+          "direction": "ltr",
+          "file": "editions/nld-unknown.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "English",
+      "slug": "english",
+      "code": "eng",
+      "asset": "quran-english.zip",
+      "size": 16740690,
+      "sha256": "9ed53d431f5904e689e74312b84a1c32cfabb58c21b8507a153c5bbb59614876",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-english.zip",
+      "tajweed": {
+        "asset": "quran-english-tajweed.zip",
+        "size": 17448486,
+        "sha256": "18d6287135dc3dc40343254a0a2bacd68204af96fd7418f8a9f2a9a2a4df0595",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-english-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "eng-abdelhaleem",
+          "author": "Abdel Haleem",
+          "direction": "ltr",
+          "file": "editions/eng-abdelhaleem.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-abdulhye",
+          "author": "Abdul Hye",
+          "direction": "ltr",
+          "file": "editions/eng-abdulhye.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-abdullahyusufal",
+          "author": "Abdullah Yusuf Ali",
+          "direction": "ltr",
+          "file": "editions/eng-abdullahyusufal.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-abdulmajiddarya",
+          "author": "Abdul Majid Daryabadi",
+          "direction": "ltr",
+          "file": "editions/eng-abdulmajiddarya.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-abulalamaududi",
+          "author": "Abul Ala Maududi",
+          "direction": "ltr",
+          "file": "editions/eng-abulalamaududi.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-ahmedali",
+          "author": "Ahmed Ali",
+          "direction": "ltr",
+          "file": "editions/eng-ahmedali.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-aishabewley",
+          "author": "Aisha Bewley",
+          "direction": "ltr",
+          "file": "editions/eng-aishabewley.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-ajarberry",
+          "author": "A. J. Arberry",
+          "direction": "ltr",
+          "file": "editions/eng-ajarberry.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-albilalmuhammad",
+          "author": "Al Bilal Muhammad Et Al",
+          "direction": "ltr",
+          "file": "editions/eng-albilalmuhammad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-alibakhtiarinej",
+          "author": "Ali Bakhtiari Nejad",
+          "direction": "ltr",
+          "file": "editions/eng-alibakhtiarinej.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-aliquliqarai",
+          "author": "Ali Quli Qarai",
+          "direction": "ltr",
+          "file": "editions/eng-aliquliqarai.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-aliquliqarai1",
+          "author": "Ali Quli Qarai",
+          "direction": "ltr",
+          "file": "editions/eng-aliquliqarai1.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-aliunal",
+          "author": "Ali Unal",
+          "direction": "ltr",
+          "file": "editions/eng-aliunal.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-almuntakhabfita",
+          "author": "Almuntakhab Fi Tafsir Alquran Alkarim",
+          "direction": "ltr",
+          "file": "editions/eng-almuntakhabfita.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-drkamalomar",
+          "author": "Dr Kamal Omar",
+          "direction": "ltr",
+          "file": "editions/eng-drkamalomar.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-drlalehbakhtiar",
+          "author": "Dr Laleh Bakhtiar",
+          "direction": "ltr",
+          "file": "editions/eng-drlalehbakhtiar.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-drmunirmunshey",
+          "author": "Dr Munir Munshey",
+          "direction": "ltr",
+          "file": "editions/eng-drmunirmunshey.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-edwardhenrypalm",
+          "author": "Edward Henry Palmer",
+          "direction": "ltr",
+          "file": "editions/eng-edwardhenrypalm.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-farookmalik",
+          "author": "Farook Malik",
+          "direction": "ltr",
+          "file": "editions/eng-farookmalik.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-georgesale",
+          "author": "George Sale",
+          "direction": "ltr",
+          "file": "editions/eng-georgesale.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-hamidsaziz",
+          "author": "Hamid S Aziz",
+          "direction": "ltr",
+          "file": "editions/eng-hamidsaziz.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-johnmedowsrodwe",
+          "author": "John Medows Rodwell",
+          "direction": "ltr",
+          "file": "editions/eng-johnmedowsrodwe.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-literal",
+          "author": "Literal",
+          "direction": "ltr",
+          "file": "editions/eng-literal.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-maududi",
+          "author": "Maududi",
+          "direction": "ltr",
+          "file": "editions/eng-maududi.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-miraneesorigina",
+          "author": "Mir Anees Original",
+          "direction": "ltr",
+          "file": "editions/eng-miraneesorigina.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-miraneesuddin",
+          "author": "Mir Aneesuddin",
+          "direction": "ltr",
+          "file": "editions/eng-miraneesuddin.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-mohammadhabibsh",
+          "author": "Mohammad Habib Shakir",
+          "direction": "ltr",
+          "file": "editions/eng-mohammadhabibsh.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-mohammadshafi",
+          "author": "Mohammad Shafi",
+          "direction": "ltr",
+          "file": "editions/eng-mohammadshafi.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-mohammedmarmadu",
+          "author": "Mohammed Marmaduke William Pickthall",
+          "direction": "ltr",
+          "file": "editions/eng-mohammedmarmadu.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-muftitaqiusmani",
+          "author": "Mufti Taqi Usmani",
+          "direction": "ltr",
+          "file": "editions/eng-muftitaqiusmani.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-muhammadasad",
+          "author": "Muhammad Asad",
+          "direction": "ltr",
+          "file": "editions/eng-muhammadasad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-muhammadmahmoud",
+          "author": "Muhammad Mahmoud Ghali",
+          "direction": "ltr",
+          "file": "editions/eng-muhammadmahmoud.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-muhammadsarwar",
+          "author": "Muhammad Sarwar",
+          "direction": "ltr",
+          "file": "editions/eng-muhammadsarwar.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-muhammadtaqiudd",
+          "author": "Muhammad Taqi Ud Din Al Hilali And Muhammad Muhsin Khan",
+          "direction": "ltr",
+          "file": "editions/eng-muhammadtaqiudd.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-muhammadtaqiusm",
+          "author": "Muhammad Taqi Usmani",
+          "direction": "ltr",
+          "file": "editions/eng-muhammadtaqiusm.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-mustafakhattaba",
+          "author": "Mustafa Khattab Allah Edition",
+          "direction": "ltr",
+          "file": "editions/eng-mustafakhattaba.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-mustafakhattabg",
+          "author": "Mustafa Khattab God Edition",
+          "direction": "ltr",
+          "file": "editions/eng-mustafakhattabg.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-njdawood",
+          "author": "N J Dawood",
+          "direction": "ltr",
+          "file": "editions/eng-njdawood.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-rowwadtranslati",
+          "author": "Rowwad Translation Center",
+          "direction": "ltr",
+          "file": "editions/eng-rowwadtranslati.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-safikaskas",
+          "author": "Safi Kaskas",
+          "direction": "ltr",
+          "file": "editions/eng-safikaskas.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-safiurrahmanalm",
+          "author": "Safi Ur Rahman Al Mubarakpuri",
+          "direction": "ltr",
+          "file": "editions/eng-safiurrahmanalm.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-shabbirahmed",
+          "author": "Shabbir Ahmed",
+          "direction": "ltr",
+          "file": "editions/eng-shabbirahmed.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-syedvickarahame",
+          "author": "Syed Vickar Ahamed",
+          "direction": "ltr",
+          "file": "editions/eng-syedvickarahame.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-talalaitaninewt",
+          "author": "Talal A Itani New Translation",
+          "direction": "ltr",
+          "file": "editions/eng-talalaitaninewt.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-talalitani",
+          "author": "Talal Itani",
+          "direction": "ltr",
+          "file": "editions/eng-talalitani.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-tbirving",
+          "author": "Tbirving",
+          "direction": "ltr",
+          "file": "editions/eng-tbirving.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-themonotheistgr",
+          "author": "The Monotheist Group Edition",
+          "direction": "ltr",
+          "file": "editions/eng-themonotheistgr.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-themonotheistgr1",
+          "author": "The Monotheist Group Edition",
+          "direction": "ltr",
+          "file": "editions/eng-themonotheistgr1.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-thestudyquran",
+          "author": "The Study Quran",
+          "direction": "ltr",
+          "file": "editions/eng-thestudyquran.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "eng-ummmuhammad",
+          "author": "Umm Muhammad",
+          "direction": "ltr",
+          "file": "editions/eng-ummmuhammad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-wahiduddinkhan",
+          "author": "Wahiduddin Khan",
+          "direction": "ltr",
+          "file": "editions/eng-wahiduddinkhan.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "eng-yusufaliorig",
+          "author": "Yusuf Ali Orig",
+          "direction": "ltr",
+          "file": "editions/eng-yusufaliorig.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Esperanto",
+      "slug": "esperanto",
+      "code": "epo",
+      "asset": "quran-esperanto.zip",
+      "size": 519671,
+      "sha256": "2536ee972f268d0d4757d7c04746660d3083962c82751d05a7ea869b9f87c1c6",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-esperanto.zip",
+      "tajweed": {
+        "asset": "quran-esperanto-tajweed.zip",
+        "size": 1227467,
+        "sha256": "4cca4640884b19e56f6d87526407642c597dd776e7292fa41d2928707128ea5d",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-esperanto-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "epo-hadiabdollahian",
+          "author": "Hadi Abdollahian",
+          "direction": "ltr",
+          "file": "editions/epo-hadiabdollahian.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Filipino",
+      "slug": "filipino",
+      "code": "fil",
+      "asset": "quran-filipino.zip",
+      "size": 1010135,
+      "sha256": "c681c65b8e32febb306a534382b273915f4f0d8148e64f3ce50a8ed1058fc89a",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-filipino.zip",
+      "tajweed": {
+        "asset": "quran-filipino-tajweed.zip",
+        "size": 1717931,
+        "sha256": "985399493750c615278ac9b0755695daab81108f17669b25de6889738bb7b8ab",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-filipino-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "fil-abdullatifeduar",
+          "author": "Abdullatif Eduardo M. Arceo",
+          "direction": "ltr",
+          "file": "editions/fil-abdullatifeduar.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "fil-wwwislamhouseco",
+          "author": "Www.islamhouse.com",
+          "direction": "ltr",
+          "file": "editions/fil-wwwislamhouseco.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Finnish",
+      "slug": "finnish",
+      "code": "fin",
+      "asset": "quran-finnish.zip",
+      "size": 951975,
+      "sha256": "fde146b1802bdeab5de5af44c4cebbaf4ca9adb2e196ea990324dcdcdb80a4d3",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-finnish.zip",
+      "tajweed": {
+        "asset": "quran-finnish-tajweed.zip",
+        "size": 1659771,
+        "sha256": "4e1800979308488c7f1ab40b01d6424fca75c91e732ccc8eaa0d2fa0a7ecc5a0",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-finnish-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "fin-unknown",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/fin-unknown.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "fin-unknown-la",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/fin-unknown-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "French",
+      "slug": "french",
+      "code": "fra",
+      "asset": "quran-french.zip",
+      "size": 3707394,
+      "sha256": "1a15052922740958bb26041b8487c5599b9fe5a6a68d623dc2e5dcb10b3abdb7",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-french.zip",
+      "tajweed": {
+        "asset": "quran-french-tajweed.zip",
+        "size": 4415190,
+        "sha256": "80611a40965075695290dc02cd5f0966f519c39b3b72c58198877827b1f33f4e",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-french-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "fra-islamicfoundati",
+          "author": "Islamic Foundation",
+          "direction": "ltr",
+          "file": "editions/fra-islamicfoundati.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "fra-islamicfoundati-la",
+          "author": "Islamic Foundation",
+          "direction": "ltr",
+          "file": "editions/fra-islamicfoundati-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "fra-muhammadhameedu",
+          "author": "Muhammad Hameedullah",
+          "direction": "ltr",
+          "file": "editions/fra-muhammadhameedu.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "fra-muhammadhameedu-la",
+          "author": "Muhammad Hameedullah",
+          "direction": "ltr",
+          "file": "editions/fra-muhammadhameedu-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "fra-muhammadhamidul",
+          "author": "Muhammad Hamidullah",
+          "direction": "ltr",
+          "file": "editions/fra-muhammadhamidul.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fra-muhammadhamidul-la",
+          "author": "Muhammad Hamidullah",
+          "direction": "ltr",
+          "file": "editions/fra-muhammadhamidul-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fra-rashidmaash",
+          "author": "Rashid Maash",
+          "direction": "ltr",
+          "file": "editions/fra-rashidmaash.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "fra-rashidmaash-la",
+          "author": "Rashid Maash",
+          "direction": "ltr",
+          "file": "editions/fra-rashidmaash-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "fra-shahnazsaidiben",
+          "author": "Shahnaz Saidi Benbetka",
+          "direction": "ltr",
+          "file": "editions/fra-shahnazsaidiben.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "fra-shahnazsaidiben-la",
+          "author": "Shahnaz Saidi Benbetka",
+          "direction": "ltr",
+          "file": "editions/fra-shahnazsaidiben-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Fulah",
+      "slug": "fulah",
+      "code": "ful",
+      "asset": "quran-fulah.zip",
+      "size": 571026,
+      "sha256": "6454c0f3782791d7eec8946c36dd6307b87b2c84e3ebbcf6f1f75842acb4bf82",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-fulah.zip",
+      "tajweed": {
+        "asset": "quran-fulah-tajweed.zip",
+        "size": 1278822,
+        "sha256": "35fae6a779b55d46ca2876d8ba10250efffc29390265459cae91645bd4af29f8",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-fulah-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "ful-rowadtranslatio",
+          "author": "Rowad Translation Center And Islamhouse",
+          "direction": "ltr",
+          "file": "editions/ful-rowadtranslatio.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Ganda",
+      "slug": "ganda",
+      "code": "lug",
+      "asset": "quran-ganda.zip",
+      "size": 611559,
+      "sha256": "4215516225deb243ea5389988afcccc776196ff87d366a08b2984ec35493e523",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-ganda.zip",
+      "tajweed": {
+        "asset": "quran-ganda-tajweed.zip",
+        "size": 1319355,
+        "sha256": "cbab02cd39eeba75ee22968dde5641bb798a58a4c8dfe8cffa2dbec1dd598d1e",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-ganda-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "lug-fareeqmusa",
+          "author": "Fareeq Musa",
+          "direction": "ltr",
+          "file": "editions/lug-fareeqmusa.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "German",
+      "slug": "german",
+      "code": "deu",
+      "asset": "quran-german.zip",
+      "size": 3511328,
+      "sha256": "d622f2fe882d4444053103bee9d706a0a3a27136865e0861724606ba5086fbea",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-german.zip",
+      "tajweed": {
+        "asset": "quran-german-tajweed.zip",
+        "size": 4219124,
+        "sha256": "ce9df70563c7898c30b7646cfeb7828fc17b158bf30bd3c2f2601163b40fb080",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-german-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "deu-aburidamuhammad",
+          "author": "Abu Rida Muhammad Ibn Ahmad Ibn Rassoul",
+          "direction": "ltr",
+          "file": "editions/deu-aburidamuhammad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "deu-aburidamuhammad-la",
+          "author": "Abu Rida Muhammad Ibn Ahmad Ibn Rassoul",
+          "direction": "ltr",
+          "file": "editions/deu-aburidamuhammad-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "deu-adeltheodorkhou",
+          "author": "Adel Theodor Khoury",
+          "direction": "ltr",
+          "file": "editions/deu-adeltheodorkhou.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "deu-adeltheodorkhou-la",
+          "author": "Adel Theodor Khoury",
+          "direction": "ltr",
+          "file": "editions/deu-adeltheodorkhou-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "deu-amirzaidan",
+          "author": "Amir Zaidan",
+          "direction": "ltr",
+          "file": "editions/deu-amirzaidan.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "deu-amirzaidan-la",
+          "author": "Amir Zaidan",
+          "direction": "ltr",
+          "file": "editions/deu-amirzaidan-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "deu-asfbubenheimand",
+          "author": "A. S. F. Bubenheim And N. Elyas",
+          "direction": "ltr",
+          "file": "editions/deu-asfbubenheimand.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "deu-asfbubenheimand-la",
+          "author": "A. S. F. Bubenheim And N. Elyas",
+          "direction": "ltr",
+          "file": "editions/deu-asfbubenheimand-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "deu-frankbubenheima",
+          "author": "Frank Bubenheim And Nadeem Elyas",
+          "direction": "ltr",
+          "file": "editions/deu-frankbubenheima.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "deu-frankbubenheima-la",
+          "author": "Frank Bubenheim And Nadeem Elyas",
+          "direction": "ltr",
+          "file": "editions/deu-frankbubenheima-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Gujarati",
+      "slug": "gujarati",
+      "code": "guj",
+      "asset": "quran-gujarati.zip",
+      "size": 1323651,
+      "sha256": "d0eb816b84ba903a8c86a1ab98d8470e67db36d21394d37fc34317e547b244d8",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-gujarati.zip",
+      "tajweed": {
+        "asset": "quran-gujarati-tajweed.zip",
+        "size": 2031447,
+        "sha256": "5da08dd3eac94098d2b6c3f4f06db8b4444b9e4efa1ded42ba57a9554af2606c",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-gujarati-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "guj-rabilaalomari",
+          "author": "Rabila Al Omari",
+          "direction": "ltr",
+          "file": "editions/guj-rabilaalomari.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "guj-rabilaalomari-la",
+          "author": "Rabila Al Omari",
+          "direction": "ltr",
+          "file": "editions/guj-rabilaalomari-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "guj-rabilaalomari-lad",
+          "author": "Rabila Al Omari",
+          "direction": "ltr",
+          "file": "editions/guj-rabilaalomari-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Hausa",
+      "slug": "hausa",
+      "code": "hau",
+      "asset": "quran-hausa.zip",
+      "size": 1430598,
+      "sha256": "08f79eba0930b575cb44833127c7a3516706e70a9f469d5dc5e2d953141ae785",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hausa.zip",
+      "tajweed": {
+        "asset": "quran-hausa-tajweed.zip",
+        "size": 2138394,
+        "sha256": "6dacbd36a7a2da53c48b9a6ae55482c1a270cc8217e938a73dbd6ff6165d9100",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hausa-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "hau-abubakarmahmood",
+          "author": "Abubakar Mahmood Jummi",
+          "direction": "ltr",
+          "file": "editions/hau-abubakarmahmood.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "hau-abubakarmahmood-la",
+          "author": "Abubakar Mahmood Jummi",
+          "direction": "ltr",
+          "file": "editions/hau-abubakarmahmood-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "hau-abubakarmahmoud",
+          "author": "Abubakar Mahmoud Gumi",
+          "direction": "ltr",
+          "file": "editions/hau-abubakarmahmoud.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "hau-abubakarmahmoud-la",
+          "author": "Abubakar Mahmoud Gumi",
+          "direction": "ltr",
+          "file": "editions/hau-abubakarmahmoud-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Hebrew",
+      "slug": "hebrew",
+      "code": "heb",
+      "asset": "quran-hebrew.zip",
+      "size": 875428,
+      "sha256": "9cd7f189107b82a2d285008eff0b774c681b957c7e373665ed4803f1c795e11e",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hebrew.zip",
+      "tajweed": {
+        "asset": "quran-hebrew-tajweed.zip",
+        "size": 1583224,
+        "sha256": "7e929fd719c260bf8e0cbece9b2e64320bf2f1373622fe3de95c12fa7df51899",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hebrew-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "heb-darusalamhousei",
+          "author": "Darusalam House In Jerusalem",
+          "direction": "rtl",
+          "file": "editions/heb-darusalamhousei.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "heb-unknown",
+          "author": "Unknown",
+          "direction": "rtl",
+          "file": "editions/heb-unknown.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Hindi",
+      "slug": "hindi",
+      "code": "hin",
+      "asset": "quran-hindi.zip",
+      "size": 2579092,
+      "sha256": "acac55eb13429f2c171e0bf3de9e3ad9b406b84fb9589a91f5e484e0d47620d0",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hindi.zip",
+      "tajweed": {
+        "asset": "quran-hindi-tajweed.zip",
+        "size": 3286888,
+        "sha256": "10fa8dc033d100c02759ee8d20e12e25875c0be74ac9d0c9811626c7d00e6fc0",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hindi-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "hin-maulanaazizulha",
+          "author": "Maulana Azizul Haque Al Umari",
+          "direction": "ltr",
+          "file": "editions/hin-maulanaazizulha.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "hin-maulanaazizulha-la",
+          "author": "Maulana Azizul Haque Al Umari",
+          "direction": "ltr",
+          "file": "editions/hin-maulanaazizulha-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "hin-muhammadfarooqk",
+          "author": "Muhammad Farooq Khan And Muhammad Ahmed",
+          "direction": "ltr",
+          "file": "editions/hin-muhammadfarooqk.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "hin-muhammadfarooqk-la",
+          "author": "Muhammad Farooq Khan And Muhammad Ahmed",
+          "direction": "ltr",
+          "file": "editions/hin-muhammadfarooqk-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "hin-suhelfarooqkhan",
+          "author": "Suhel Farooq Khan And Saifur Rahman Nadwi",
+          "direction": "ltr",
+          "file": "editions/hin-suhelfarooqkhan.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "hin-suhelfarooqkhan-la",
+          "author": "Suhel Farooq Khan And Saifur Rahman Nadwi",
+          "direction": "ltr",
+          "file": "editions/hin-suhelfarooqkhan-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Hungarian",
+      "slug": "hungarian",
+      "code": "hun",
+      "asset": "quran-hungarian.zip",
+      "size": 975675,
+      "sha256": "fb5e9237e6657eabff9bcb867539b985a16a7feb1517ddfbfaeb9cbdec4d936f",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hungarian.zip",
+      "tajweed": {
+        "asset": "quran-hungarian-tajweed.zip",
+        "size": 1683471,
+        "sha256": "b46d7acaed31f1ce92b7fc0a8c909a619b569004beed416dffd63fed3d461de4",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hungarian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "hun-drahmedabdelrah",
+          "author": "Dr. Ahmed Abdel Rahman Okfat Tashaab",
+          "direction": "ltr",
+          "file": "editions/hun-drahmedabdelrah.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "hun-drahmedabdelrah-la",
+          "author": "Dr. Ahmed Abdel Rahman Okfat Tashaab",
+          "direction": "ltr",
+          "file": "editions/hun-drahmedabdelrah-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Indonesian",
+      "slug": "indonesian",
+      "code": "ind",
+      "asset": "quran-indonesian.zip",
+      "size": 3113160,
+      "sha256": "c9ca91db7fb89d25dec2dc6bccdfc1d4478bbaf2bf32e21a631579452eaa43f2",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-indonesian.zip",
+      "tajweed": {
+        "asset": "quran-indonesian-tajweed.zip",
+        "size": 3820956,
+        "sha256": "f7fd465843984a102a02bfd4934065dbd88dd4b433c545ef66ef4b6e25d9aff4",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-indonesian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "ind-indonesianislam",
+          "author": "Indonesian Islamic Affairs Ministry",
+          "direction": "ltr",
+          "file": "editions/ind-indonesianislam.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ind-jalaladdinalmah",
+          "author": "Jalal Ad Din Al Mahalli And Jalal Ad Din As Suyuti",
+          "direction": "ltr",
+          "file": "editions/ind-jalaladdinalmah.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ind-kingfahdcomplex",
+          "author": "King Fahd Complex",
+          "direction": "ltr",
+          "file": "editions/ind-kingfahdcomplex.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ind-muhammadquraish",
+          "author": "Muhammad Quraish Shihab Et Al.",
+          "direction": "ltr",
+          "file": "editions/ind-muhammadquraish.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ind-thesabiqcompany",
+          "author": "The Sabiq Company",
+          "direction": "ltr",
+          "file": "editions/ind-thesabiqcompany.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ind-unknown",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/ind-unknown.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Iranun",
+      "slug": "iranun",
+      "code": "ilp",
+      "asset": "quran-iranun.zip",
+      "size": 603483,
+      "sha256": "19352612f064c983d7e830e32406288142c62750aa950b1dfe662b0223dd5dc3",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-iranun.zip",
+      "tajweed": {
+        "asset": "quran-iranun-tajweed.zip",
+        "size": 1311279,
+        "sha256": "802a6eaf59346002d18eee175a41380c20c97bdf9321c52cfc096ac2817117af",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-iranun-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "ilp-abdulazizgroaal",
+          "author": "Abdul Aziz Gro Aalem Saromintang",
+          "direction": "ltr",
+          "file": "editions/ilp-abdulazizgroaal.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Italian",
+      "slug": "italian",
+      "code": "ita",
+      "asset": "quran-italian.zip",
+      "size": 886017,
+      "sha256": "9c85be2e7bf18a9007950b816dd39d0edeaeda9de904818f4917c9402a3a2d90",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-italian.zip",
+      "tajweed": {
+        "asset": "quran-italian-tajweed.zip",
+        "size": 1593813,
+        "sha256": "763ce9489ebc15fa468dd007e2347727463d55ba7c2d9c613745edb556cac132",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-italian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "ita-hamzarobertopic",
+          "author": "Hamza Roberto Piccardo",
+          "direction": "ltr",
+          "file": "editions/ita-hamzarobertopic.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ita-hamzarobertopic-la",
+          "author": "Hamza Roberto Piccardo",
+          "direction": "ltr",
+          "file": "editions/ita-hamzarobertopic-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Japanese",
+      "slug": "japanese",
+      "code": "jpn",
+      "asset": "quran-japanese.zip",
+      "size": 1297747,
+      "sha256": "e0a83aab2ee55b59cc9d417485c9ec23e2c25ab96577b8449ebe0436a9b5b8a2",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-japanese.zip",
+      "tajweed": {
+        "asset": "quran-japanese-tajweed.zip",
+        "size": 2005543,
+        "sha256": "c3a7deb5f5cae705cdd69980ea8deeebf4c27651ab6fea2d166b92b8261fc92f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-japanese-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "jpn-ryoichimita",
+          "author": "Ryoichi Mita",
+          "direction": "ltr",
+          "file": "editions/jpn-ryoichimita.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "jpn-ryoichimita-la",
+          "author": "Ryoichi Mita",
+          "direction": "ltr",
+          "file": "editions/jpn-ryoichimita-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "jpn-ryoichimita-lad",
+          "author": "Ryoichi Mita",
+          "direction": "ltr",
+          "file": "editions/jpn-ryoichimita-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Javanese",
+      "slug": "javanese",
+      "code": "jav",
+      "asset": "quran-javanese.zip",
+      "size": 1029122,
+      "sha256": "12ec8a5f976c52a2f8655252e0442583f48e37393742a3c2e2f80a29f5948b18",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-javanese.zip",
+      "tajweed": {
+        "asset": "quran-javanese-tajweed.zip",
+        "size": 1736918,
+        "sha256": "a46f5eaaf2644c2726a629b3662825a007628e0d0d4dfb46fb3a24f54ade2691",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-javanese-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "jav-unknown",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/jav-unknown.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "jav-unknown-la",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/jav-unknown-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Kannada",
+      "slug": "kannada",
+      "code": "kan",
+      "asset": "quran-kannada.zip",
+      "size": 1381103,
+      "sha256": "8e8a18a0149b5798021b62b731eca02999b9836ee2e3b7beb12e5d4ccd743019",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kannada.zip",
+      "tajweed": {
+        "asset": "quran-kannada-tajweed.zip",
+        "size": 2088899,
+        "sha256": "6522ee21781061233bd53606ddbdad6bdff7b4d8d81243aefea30f33b91f3a9f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kannada-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "kan-abdussalamputhi",
+          "author": "Abdussalam Puthige",
+          "direction": "ltr",
+          "file": "editions/kan-abdussalamputhi.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "kan-abdussalamputhi-la",
+          "author": "Abdussalam Puthige",
+          "direction": "ltr",
+          "file": "editions/kan-abdussalamputhi-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "kan-abdussalamputhi-lad",
+          "author": "Abdussalam Puthige",
+          "direction": "ltr",
+          "file": "editions/kan-abdussalamputhi-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Kazakh",
+      "slug": "kazakh",
+      "code": "kaz",
+      "asset": "quran-kazakh.zip",
+      "size": 2262074,
+      "sha256": "64def3f7d7573ceaed76ed280cea01e2ccc6666a55a50cc6673805db643b01ae",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kazakh.zip",
+      "tajweed": {
+        "asset": "quran-kazakh-tajweed.zip",
+        "size": 2969870,
+        "sha256": "ab6885ce36922eee508087a47bf6db38035af8a4c678eae6d865481efb8e4786",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kazakh-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "kaz-khalifahaltai",
+          "author": "Khalifah Altai",
+          "direction": "ltr",
+          "file": "editions/kaz-khalifahaltai.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "kaz-khalifahaltai-la",
+          "author": "Khalifah Altai",
+          "direction": "ltr",
+          "file": "editions/kaz-khalifahaltai-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "kaz-khalifahaltai-lad",
+          "author": "Khalifah Altai",
+          "direction": "ltr",
+          "file": "editions/kaz-khalifahaltai-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "kaz-khalifahaltaich",
+          "author": "Khalifah Altai Charity Foundation",
+          "direction": "ltr",
+          "file": "editions/kaz-khalifahaltaich.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "kaz-khalifahaltaich-la",
+          "author": "Khalifah Altai Charity Foundation",
+          "direction": "ltr",
+          "file": "editions/kaz-khalifahaltaich-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "kaz-khalifahaltaich-lad",
+          "author": "Khalifah Altai Charity Foundation",
+          "direction": "ltr",
+          "file": "editions/kaz-khalifahaltaich-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Kendayan",
+      "slug": "kendayan",
+      "code": "knx",
+      "asset": "quran-kendayan.zip",
+      "size": 641680,
+      "sha256": "6896ece0a72ce43d87f5981ea100b45fee2b5c9121a999c633460625b4acb73e",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kendayan.zip",
+      "tajweed": {
+        "asset": "quran-kendayan-tajweed.zip",
+        "size": 1349476,
+        "sha256": "a54146208440f48101f0c5009e470d97f02158f2b9b07385eeb8080b199f0160",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kendayan-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "knx-unknown",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/knx-unknown.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Khmer",
+      "slug": "khmer",
+      "code": "khm",
+      "asset": "quran-khmer.zip",
+      "size": 1121036,
+      "sha256": "b257c6fbdca5e9d0b2ff14b585ec4fd8199c4cd0050448c2d203ae5b2bb7c73e",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-khmer.zip",
+      "tajweed": {
+        "asset": "quran-khmer-tajweed.zip",
+        "size": 1828832,
+        "sha256": "22e9e51cd0f56f4bf0517351cf42ee514db8de111e7ecec12b5ae19669262a83",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-khmer-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "khm-cambodianmuslim",
+          "author": "Cambodian Muslim Community Development",
+          "direction": "ltr",
+          "file": "editions/khm-cambodianmuslim.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "khm-cambodianmuslim-la",
+          "author": "Cambodian Muslim Community Development",
+          "direction": "ltr",
+          "file": "editions/khm-cambodianmuslim-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Kinyarwanda",
+      "slug": "kinyarwanda",
+      "code": "kin",
+      "asset": "quran-kinyarwanda.zip",
+      "size": 936844,
+      "sha256": "56434d8f799dae2d93b468c353b9b6be2d990b4de17858d567efb02bdbeb5435",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kinyarwanda.zip",
+      "tajweed": {
+        "asset": "quran-kinyarwanda-tajweed.zip",
+        "size": 1644640,
+        "sha256": "f008c584fef89f51b869944e27ae60872ff6254cdbd0883cc9bb27d862a26531",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kinyarwanda-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "kin-rmcrwanda",
+          "author": "R. M. C. Rwanda",
+          "direction": "ltr",
+          "file": "editions/kin-rmcrwanda.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "kin-rwandamuslimsas",
+          "author": "Rwanda Muslims Association Team",
+          "direction": "ltr",
+          "file": "editions/kin-rwandamuslimsas.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Kirghiz",
+      "slug": "kirghiz",
+      "code": "kir",
+      "asset": "quran-kirghiz.zip",
+      "size": 1476281,
+      "sha256": "a9f49721489b63c983738f83424d138b08ae5ba13b9686fa670f616394b1987c",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kirghiz.zip",
+      "tajweed": {
+        "asset": "quran-kirghiz-tajweed.zip",
+        "size": 2184077,
+        "sha256": "cbbb43b7ffefb2fb9b5763c402c437c7961b4710ba9854a4579de1d8b1e43d9d",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kirghiz-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "kir-shamsaldinhakim",
+          "author": "Shams Al Din Hakimov",
+          "direction": "ltr",
+          "file": "editions/kir-shamsaldinhakim.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "kir-shamsaldinhakim-la",
+          "author": "Shams Al Din Hakimov",
+          "direction": "ltr",
+          "file": "editions/kir-shamsaldinhakim-la.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "kir-shamsaldinhakim-lad",
+          "author": "Shams Al Din Hakimov",
+          "direction": "ltr",
+          "file": "editions/kir-shamsaldinhakim-lad.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        }
+      ]
+    },
+    {
+      "language": "Korean",
+      "slug": "korean",
+      "code": "kor",
+      "asset": "quran-korean.zip",
+      "size": 1556170,
+      "sha256": "2ef9b8e48f6a6d4566d9960df77a247069446ac9433f5a1ea48683b78a25102f",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-korean.zip",
+      "tajweed": {
+        "asset": "quran-korean-tajweed.zip",
+        "size": 2263966,
+        "sha256": "000154baeaef2db337663e5c3bc52d1eee156a61e70ee90863dd1068b8c1d37d",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-korean-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "kor-hamidchoi",
+          "author": "Hamid Choi",
+          "direction": "ltr",
+          "file": "editions/kor-hamidchoi.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "kor-hamidchoi-la",
+          "author": "Hamid Choi",
+          "direction": "ltr",
+          "file": "editions/kor-hamidchoi-la.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "kor-unknown",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/kor-unknown.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "kor-unknown-la",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/kor-unknown-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Kurdish",
+      "slug": "kurdish",
+      "code": "kur",
+      "asset": "quran-kurdish.zip",
+      "size": 1262276,
+      "sha256": "919f96828bf1cbc56a9de0e95e7ee0e8983d662ebb8e9e65856dee1bad76b1d0",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kurdish.zip",
+      "tajweed": {
+        "asset": "quran-kurdish-tajweed.zip",
+        "size": 1970072,
+        "sha256": "25ce5910132d6472b231eafac929416db115fcb9b72678a6ecc09aaadd2bf791",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kurdish-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "kur-burhanmuhammada",
+          "author": "Burhan Muhammad Amin",
+          "direction": "rtl",
+          "file": "editions/kur-burhanmuhammada.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "kur-muhammadsalehba",
+          "author": "Muhammad Saleh Bamoki",
+          "direction": "rtl",
+          "file": "editions/kur-muhammadsalehba.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Kurmanji",
+      "slug": "kurmanji",
+      "code": "kmr",
+      "asset": "quran-kurmanji.zip",
+      "size": 1046075,
+      "sha256": "35d027147946fcdfeb80e867fd4791409e3437b801ec79d097c642f696f6a9a2",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kurmanji.zip",
+      "tajweed": {
+        "asset": "quran-kurmanji-tajweed.zip",
+        "size": 1753871,
+        "sha256": "b66a77472792cdb5113e91b564c7959cad4608ef896344848e16e9f67e3082ec",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kurmanji-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "kmr-unknown",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/kmr-unknown.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "kmr-unknown-la",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/kmr-unknown-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Latin",
+      "slug": "latin",
+      "code": "lat",
+      "asset": "quran-latin.zip",
+      "size": 527247,
+      "sha256": "207c46515427b5b1197cf8fb39c3faf108c682a51e1e03003d5b1e36c962fd64",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-latin.zip",
+      "tajweed": {
+        "asset": "quran-latin-tajweed.zip",
+        "size": 1235043,
+        "sha256": "2a448f8eeaf1947382f92d162b5c3444f5059056d4d2d3803c221ab540f546a1",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-latin-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "lat-hadiabdollahian",
+          "author": "Hadi Abdollahian",
+          "direction": "ltr",
+          "file": "editions/lat-hadiabdollahian.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Lingala",
+      "slug": "lingala",
+      "code": "lin",
+      "asset": "quran-lingala.zip",
+      "size": 555636,
+      "sha256": "bbeb68101701ed591262b896a71377fa9fd3f50f1c2436681b5fa219c9f0f150",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-lingala.zip",
+      "tajweed": {
+        "asset": "quran-lingala-tajweed.zip",
+        "size": 1263432,
+        "sha256": "3dfaf92ef64ff73681d06d59d161ed30a9ba643a8797af602bce73bd58a351ee",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-lingala-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "lin-zakariyamuhamme",
+          "author": "Zakariya Muhammed Balingongo",
+          "direction": "ltr",
+          "file": "editions/lin-zakariyamuhamme.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Luyia",
+      "slug": "luyia",
+      "code": "luy",
+      "asset": "quran-luyia.zip",
+      "size": 570778,
+      "sha256": "3c26a7185141f19fa4f5879c48268cdabc26f3cfab0e327d8d91972dbb5be5e6",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-luyia.zip",
+      "tajweed": {
+        "asset": "quran-luyia-tajweed.zip",
+        "size": 1278574,
+        "sha256": "15bfc8f37804a0a9ae2049825ba1ddf399bb926320865dff18064fd28aa79a00",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-luyia-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "luy-mohammadramadha",
+          "author": "Mohammad Ramadhan Sebwa, Ramadhan Hajj Ndeka, Ismail Were, Musa Murasi Salim Kukuya, Yusuf Shiundu Malala, Yahya Wafula Ojwang, Haroon Albert Msah",
+          "direction": "ltr",
+          "file": "editions/luy-mohammadramadha.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Macedonian",
+      "slug": "macedonian",
+      "code": "mkd",
+      "asset": "quran-macedonian.zip",
+      "size": 1542233,
+      "sha256": "cb302fdd41e897464c0e004caba385463118b7379400a71fc19c06a8694925b8",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-macedonian.zip",
+      "tajweed": {
+        "asset": "quran-macedonian-tajweed.zip",
+        "size": 2250029,
+        "sha256": "3500e963a95b8b2f5579f29eb467f4ff6a5cfc775b8e91bad0f85433b82e86f4",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-macedonian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "mkd-macedonianschol",
+          "author": "Macedonian Scholars",
+          "direction": "ltr",
+          "file": "editions/mkd-macedonianschol.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "mkd-sheikhhassangil",
+          "author": "Sheikh Hassan Gilo",
+          "direction": "ltr",
+          "file": "editions/mkd-sheikhhassangil.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "mkd-sheikhhassangil-la",
+          "author": "Sheikh Hassan Gilo",
+          "direction": "ltr",
+          "file": "editions/mkd-sheikhhassangil-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "mkd-sheikhhassangil-lad",
+          "author": "Sheikh Hassan Gilo",
+          "direction": "ltr",
+          "file": "editions/mkd-sheikhhassangil-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Malay",
+      "slug": "malay",
+      "code": "msa",
+      "asset": "quran-malay.zip",
+      "size": 709211,
+      "sha256": "98d8fbdce5a1fdafd0b7bd02109109216ac09a314949e906b554b426b1fc7250",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-malay.zip",
+      "tajweed": {
+        "asset": "quran-malay-tajweed.zip",
+        "size": 1417007,
+        "sha256": "27674758a0fab53c5638267ff6c24d769899d176cf32cee6536d36ff38c1234a",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-malay-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "msa-abdullahmuhamma",
+          "author": "Abdullah Muhammad Basmeih",
+          "direction": "ltr",
+          "file": "editions/msa-abdullahmuhamma.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Malayalam",
+      "slug": "malayalam",
+      "code": "mal",
+      "asset": "quran-malayalam.zip",
+      "size": 3724124,
+      "sha256": "4925e9fdec396597b315fa341a5fafdb2e4730bb1d0f6c3dc1c909d1d40775c7",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-malayalam.zip",
+      "tajweed": {
+        "asset": "quran-malayalam-tajweed.zip",
+        "size": 4431920,
+        "sha256": "5595f927cc8737520d27203f1b3f45eb4b79d239043f43ab7336adcba8c6881e",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-malayalam-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "mal-abdulhameedmada",
+          "author": "Abdul Hameed Madani And Kunhi Mohammed",
+          "direction": "ltr",
+          "file": "editions/mal-abdulhameedmada.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "mal-abdulhameedmada-la",
+          "author": "Abdul Hameed Madani And Kunhi Mohammed",
+          "direction": "ltr",
+          "file": "editions/mal-abdulhameedmada-la.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "mal-abdulhameedmada-lad",
+          "author": "Abdul Hameed Madani And Kunhi Mohammed",
+          "direction": "ltr",
+          "file": "editions/mal-abdulhameedmada-lad.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "mal-cheriyamundamab",
+          "author": "Cheriyamundam Abdul Hameed And Kunhi Mohammed Parappoor",
+          "direction": "ltr",
+          "file": "editions/mal-cheriyamundamab.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "mal-cheriyamundamab-la",
+          "author": "Cheriyamundam Abdul Hameed And Kunhi Mohammed Parappoor",
+          "direction": "ltr",
+          "file": "editions/mal-cheriyamundamab-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "mal-cheriyamundamab-lad",
+          "author": "Cheriyamundam Abdul Hameed And Kunhi Mohammed Parappoor",
+          "direction": "ltr",
+          "file": "editions/mal-cheriyamundamab-lad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "mal-muhammadkarakun",
+          "author": "Muhammad Karakunnu And Vanidas Elayavoor",
+          "direction": "ltr",
+          "file": "editions/mal-muhammadkarakun.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "mal-muhammadkarakun-la",
+          "author": "Muhammad Karakunnu And Vanidas Elayavoor",
+          "direction": "ltr",
+          "file": "editions/mal-muhammadkarakun-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "mal-muhammadkarakun-lad",
+          "author": "Muhammad Karakunnu And Vanidas Elayavoor",
+          "direction": "ltr",
+          "file": "editions/mal-muhammadkarakun-lad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Maltese",
+      "slug": "maltese",
+      "code": "mlt",
+      "asset": "quran-maltese.zip",
+      "size": 1016591,
+      "sha256": "b17c06b8b4e18ed9f50b5c093b0ce31cdb170e3a39ead29cbf04413ec5d715ec",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-maltese.zip",
+      "tajweed": {
+        "asset": "quran-maltese-tajweed.zip",
+        "size": 1724387,
+        "sha256": "20851a341393fa2bbad82c8cf3da8eb49d403a097301f7900ffd484788dbf3c7",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-maltese-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "mlt-martinrzammitmu",
+          "author": "Martin R. Zammit, Muhammad El Sadi",
+          "direction": "ltr",
+          "file": "editions/mlt-martinrzammitmu.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "mlt-martinrzammitmu-la",
+          "author": "Martin R. Zammit, Muhammad El Sadi",
+          "direction": "ltr",
+          "file": "editions/mlt-martinrzammitmu-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Maranao",
+      "slug": "maranao",
+      "code": "mrw",
+      "asset": "quran-maranao.zip",
+      "size": 583697,
+      "sha256": "22e78f7a8ba63e730fec596a763928b0a2c6283a72367b336f8c1b96c2b586d9",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-maranao.zip",
+      "tajweed": {
+        "asset": "quran-maranao-tajweed.zip",
+        "size": 1291493,
+        "sha256": "09c5eae47b603fd48532052dadcc30e9959f03df8397a59f63ad4f051a67b802",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-maranao-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "mrw-guroalimsaroman",
+          "author": "Guro Alim Saromantang",
+          "direction": "ltr",
+          "file": "editions/mrw-guroalimsaroman.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Marathi",
+      "slug": "marathi",
+      "code": "mar",
+      "asset": "quran-marathi.zip",
+      "size": 1480370,
+      "sha256": "852163910be82f3305fb6d66b502396a535086048b74d8f375e861213cc016b2",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-marathi.zip",
+      "tajweed": {
+        "asset": "quran-marathi-tajweed.zip",
+        "size": 2188166,
+        "sha256": "606efe8d13ca1793670950f0844a0caa1824a8b3fc34af43ea2483c5c73b1136",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-marathi-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "mar-muhammadshafiia",
+          "author": "Muhammad Shafi I Ansari",
+          "direction": "ltr",
+          "file": "editions/mar-muhammadshafiia.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "mar-muhammadshafiia-la",
+          "author": "Muhammad Shafi I Ansari",
+          "direction": "ltr",
+          "file": "editions/mar-muhammadshafiia-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "mar-muhammadshafiia-lad",
+          "author": "Muhammad Shafi I Ansari",
+          "direction": "ltr",
+          "file": "editions/mar-muhammadshafiia-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Nepali",
+      "slug": "nepali",
+      "code": "nep",
+      "asset": "quran-nepali.zip",
+      "size": 1483038,
+      "sha256": "5e7e62f74725a5ba1374167b0117fc443fc23613a6ba3b9a012ef9127cf9dbd9",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-nepali.zip",
+      "tajweed": {
+        "asset": "quran-nepali-tajweed.zip",
+        "size": 2190834,
+        "sha256": "f03d97350bea01c2235cf45e1049407a52510ed1c308a819090ab796e4428e82",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-nepali-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "nep-ahlalhadithcent",
+          "author": "Ahl Al Hadith Central Society Of Nepal",
+          "direction": "ltr",
+          "file": "editions/nep-ahlalhadithcent.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "nep-ahlalhadithcent-la",
+          "author": "Ahl Al Hadith Central Society Of Nepal",
+          "direction": "ltr",
+          "file": "editions/nep-ahlalhadithcent-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "nep-ahlalhadithcent-lad",
+          "author": "Ahl Al Hadith Central Society Of Nepal",
+          "direction": "ltr",
+          "file": "editions/nep-ahlalhadithcent-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Norwegian",
+      "slug": "norwegian",
+      "code": "nor",
+      "asset": "quran-norwegian.zip",
+      "size": 836778,
+      "sha256": "5f5d1a182593614dd1ac4c68e2d49de0835abdfad3295c5240435d82bfb7c250",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-norwegian.zip",
+      "tajweed": {
+        "asset": "quran-norwegian-tajweed.zip",
+        "size": 1544574,
+        "sha256": "30130acab26e1b4e3e47734dd76d0e93a733722bf2786ccde229a0225ace2bd9",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-norwegian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "nor-einarberg",
+          "author": "Einar Berg",
+          "direction": "ltr",
+          "file": "editions/nor-einarberg.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "nor-einarberg-la",
+          "author": "Einar Berg",
+          "direction": "ltr",
+          "file": "editions/nor-einarberg-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Oromo",
+      "slug": "oromo",
+      "code": "orm",
+      "asset": "quran-oromo.zip",
+      "size": 588890,
+      "sha256": "6033459de1815e3f9fbdbd64599701b166bb1c7f77b07741bb6413d3d864385a",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-oromo.zip",
+      "tajweed": {
+        "asset": "quran-oromo-tajweed.zip",
+        "size": 1296686,
+        "sha256": "07cc8f5f6629d028e6a442b8a9d3a048ddc38e25c9dc4581f5d7a6824872feb0",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-oromo-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "orm-ghaliapapurapag",
+          "author": "Ghali Apapur Apaghuna",
+          "direction": "ltr",
+          "file": "editions/orm-ghaliapapurapag.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Panjabi",
+      "slug": "panjabi",
+      "code": "pan",
+      "asset": "quran-panjabi.zip",
+      "size": 1349778,
+      "sha256": "dca54f0f515c2b97a14d6064d9927064619cc2ee5338369557bd00c544b7a1e8",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-panjabi.zip",
+      "tajweed": {
+        "asset": "quran-panjabi-tajweed.zip",
+        "size": 2057574,
+        "sha256": "05b67d6b8b12e23c13cfaf9adc15e909cd96dd200b4e41eb740105ca42548272",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-panjabi-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "pan-drmuhamadhabibb",
+          "author": "Dr. Muhamad Habib, Bhai Harpreet Singh, Maulana Wahiduddin Khan",
+          "direction": "ltr",
+          "file": "editions/pan-drmuhamadhabibb.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "pan-drmuhamadhabibb-la",
+          "author": "Dr. Muhamad Habib, Bhai Harpreet Singh, Maulana Wahiduddin Khan",
+          "direction": "ltr",
+          "file": "editions/pan-drmuhamadhabibb-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "pan-drmuhamadhabibb-lad",
+          "author": "Dr. Muhamad Habib, Bhai Harpreet Singh, Maulana Wahiduddin Khan",
+          "direction": "ltr",
+          "file": "editions/pan-drmuhamadhabibb-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Persian",
+      "slug": "persian",
+      "code": "fas",
+      "asset": "quran-persian.zip",
+      "size": 5996952,
+      "sha256": "f73652b258840e86282ec89d6ce431940b3360cef41f5f2072ecc9861e285c27",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-persian.zip",
+      "tajweed": {
+        "asset": "quran-persian-tajweed.zip",
+        "size": 6704748,
+        "sha256": "9310f27300b90dc05fb9b9caef3a1c31d0cfbde0eeb25bb9c2bea4ca01a278f9",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-persian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "fas-abdolmohammaday",
+          "author": "Abdolmohammad Ayati",
+          "direction": "rtl",
+          "file": "editions/fas-abdolmohammaday.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-abolfazlbahramp",
+          "author": "Abolfazl Bahrampour",
+          "direction": "rtl",
+          "file": "editions/fas-abolfazlbahramp.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-bahaoddinkhorra",
+          "author": "Baha Oddin Khorramshahi",
+          "direction": "rtl",
+          "file": "editions/fas-bahaoddinkhorra.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-drhussientagi",
+          "author": "Dr. Hussien Tagi",
+          "direction": "rtl",
+          "file": "editions/fas-drhussientagi.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "fas-hussainansarian",
+          "author": "Hussain Ansarian",
+          "direction": "rtl",
+          "file": "editions/fas-hussainansarian.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-islamhousecompe",
+          "author": "Islamhouse.com Persian Team",
+          "direction": "rtl",
+          "file": "editions/fas-islamhousecompe.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "fas-mahdielahighoms",
+          "author": "Mahdi Elahi Ghomshei",
+          "direction": "rtl",
+          "file": "editions/fas-mahdielahighoms.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-mohammadkazemmo",
+          "author": "Mohammad Kazem Moezzi",
+          "direction": "rtl",
+          "file": "editions/fas-mohammadkazemmo.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-mohammadmahdifo",
+          "author": "Mohammad Mahdi Fooladvand",
+          "direction": "rtl",
+          "file": "editions/fas-mohammadmahdifo.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-mohammadsadeqit",
+          "author": "Mohammad Sadeqi Tehrani",
+          "direction": "rtl",
+          "file": "editions/fas-mohammadsadeqit.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-mohsengharaati",
+          "author": "Mohsen Gharaati",
+          "direction": "rtl",
+          "file": "editions/fas-mohsengharaati.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-mostafakhorramd",
+          "author": "Mostafa Khorramdel",
+          "direction": "rtl",
+          "file": "editions/fas-mostafakhorramd.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-nasermakaremshi",
+          "author": "Naser Makarem Shirazi",
+          "direction": "rtl",
+          "file": "editions/fas-nasermakaremshi.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-sayyedjalaloddi",
+          "author": "Sayyed Jalaloddin Mojtabavi",
+          "direction": "rtl",
+          "file": "editions/fas-sayyedjalaloddi.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "fas-unknown",
+          "author": "Unknown",
+          "direction": "rtl",
+          "file": "editions/fas-unknown.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Polish",
+      "slug": "polish",
+      "code": "pol",
+      "asset": "quran-polish.zip",
+      "size": 907792,
+      "sha256": "123d38842fb6a3d57ab7812b2edeca88fb69168e0490328e20fd20daa074a640",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-polish.zip",
+      "tajweed": {
+        "asset": "quran-polish-tajweed.zip",
+        "size": 1615588,
+        "sha256": "0abaf40c16c8745c06f8bb63de3aa79b369f5262a31557ef987f798d640f3418",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-polish-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "pol-jozefabielawski",
+          "author": "Jozefa Bielawskiego",
+          "direction": "ltr",
+          "file": "editions/pol-jozefabielawski.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "pol-jozefabielawski-la",
+          "author": "Jozefa Bielawskiego",
+          "direction": "ltr",
+          "file": "editions/pol-jozefabielawski-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Portuguese",
+      "slug": "portuguese",
+      "code": "por",
+      "asset": "quran-portuguese.zip",
+      "size": 1460601,
+      "sha256": "6c92bc0d07def9373c2f7affe4a6fd71914a76d57754f328c01ca9069ea37ad0",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-portuguese.zip",
+      "tajweed": {
+        "asset": "quran-portuguese-tajweed.zip",
+        "size": 2168397,
+        "sha256": "bc630cadf51836828aedbcef41ca2abc44cf6860e6efbcfc115f622b1e7aac34",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-portuguese-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "por-helminasr",
+          "author": "Helmi Nasr",
+          "direction": "ltr",
+          "file": "editions/por-helminasr.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "por-helminasr-la",
+          "author": "Helmi Nasr",
+          "direction": "ltr",
+          "file": "editions/por-helminasr-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "por-samirelhayek",
+          "author": "Samir El Hayek",
+          "direction": "ltr",
+          "file": "editions/por-samirelhayek.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "por-samirelhayek-la",
+          "author": "Samir El Hayek",
+          "direction": "ltr",
+          "file": "editions/por-samirelhayek-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Pushto",
+      "slug": "pushto",
+      "code": "pus",
+      "asset": "quran-pushto.zip",
+      "size": 1048882,
+      "sha256": "95287707952bf5d30ced67c071ced82a8da1d3c836c07b39e134091703cac53d",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-pushto.zip",
+      "tajweed": {
+        "asset": "quran-pushto-tajweed.zip",
+        "size": 1756678,
+        "sha256": "74954411eefdc8a83b4d387bd8744e153420e85cc6d76753a96d6e28becc98c6",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-pushto-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "pus-abdulwalikhan",
+          "author": "Abdulwali Khan",
+          "direction": "rtl",
+          "file": "editions/pus-abdulwalikhan.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "pus-zakariaabulsala",
+          "author": "Zakaria Abulsalam",
+          "direction": "rtl",
+          "file": "editions/pus-zakariaabulsala.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Romanian",
+      "slug": "romanian",
+      "code": "ron",
+      "asset": "quran-romanian.zip",
+      "size": 1647993,
+      "sha256": "9ab73f471d72a9a6e64a52cc3405972e580ec8ad5c86c06d8707f1a12db96fbc",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-romanian.zip",
+      "tajweed": {
+        "asset": "quran-romanian-tajweed.zip",
+        "size": 2355789,
+        "sha256": "439a19b3ad601d9dfc40c84de3ec413b1ca8ecd4825c8bd44414549b071dd31f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-romanian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "ron-georgegrigore",
+          "author": "George Grigore",
+          "direction": "ltr",
+          "file": "editions/ron-georgegrigore.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ron-georgegrigore-la",
+          "author": "George Grigore",
+          "direction": "ltr",
+          "file": "editions/ron-georgegrigore-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "ron-hadiabdollahian",
+          "author": "Hadi Abdollahian",
+          "direction": "ltr",
+          "file": "editions/ron-hadiabdollahian.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ron-unknown",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/ron-unknown.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ron-unknown-la",
+          "author": "Unknown",
+          "direction": "ltr",
+          "file": "editions/ron-unknown-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Rundi",
+      "slug": "rundi",
+      "code": "run",
+      "asset": "quran-rundi.zip",
+      "size": 599185,
+      "sha256": "9f24349961be4e1617c6312e7667f2bd7906f243c915cba4144f4819a05a7525",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-rundi.zip",
+      "tajweed": {
+        "asset": "quran-rundi-tajweed.zip",
+        "size": 1306981,
+        "sha256": "c4d709586dd78e2d4842b1f56c260b450555d17dc34c579f49644afe8b8eaa40",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-rundi-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "run-sheikhamissirad",
+          "author": "Sheikh Amissi Radjabu Ntamba",
+          "direction": "ltr",
+          "file": "editions/run-sheikhamissirad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Russian",
+      "slug": "russian",
+      "code": "rus",
+      "asset": "quran-russian.zip",
+      "size": 5978095,
+      "sha256": "4737ddb5e8fa97267c34adc35e869be19851054dc9c0a882569696149c49f2b7",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-russian.zip",
+      "tajweed": {
+        "asset": "quran-russian-tajweed.zip",
+        "size": 6685891,
+        "sha256": "696e463aad568c8ccf4972e9179f192bcc02a264fca6a7866ebdbb4cabb4d608",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-russian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "rus-abuadel",
+          "author": "Abu Adel",
+          "direction": "ltr",
+          "file": "editions/rus-abuadel.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-abuadel-la",
+          "author": "Abu Adel",
+          "direction": "ltr",
+          "file": "editions/rus-abuadel-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-elmirkuliev",
+          "author": "Elmir Kuliev",
+          "direction": "ltr",
+          "file": "editions/rus-elmirkuliev.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-elmirkuliev-la",
+          "author": "Elmir Kuliev",
+          "direction": "ltr",
+          "file": "editions/rus-elmirkuliev-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-gordysemyonovic",
+          "author": "Gordy Semyonovich Sablukov",
+          "direction": "ltr",
+          "file": "editions/rus-gordysemyonovic.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-gordysemyonovic-la",
+          "author": "Gordy Semyonovich Sablukov",
+          "direction": "ltr",
+          "file": "editions/rus-gordysemyonovic-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-ignatyyulianovi",
+          "author": "Ignaty Yulianovich Krachkovsky",
+          "direction": "ltr",
+          "file": "editions/rus-ignatyyulianovi.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-ignatyyulianovi-la",
+          "author": "Ignaty Yulianovich Krachkovsky",
+          "direction": "ltr",
+          "file": "editions/rus-ignatyyulianovi-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-magomednuriosma",
+          "author": "Magomed Nuri Osmanovich Osmanov",
+          "direction": "ltr",
+          "file": "editions/rus-magomednuriosma.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-magomednuriosma-la",
+          "author": "Magomed Nuri Osmanovich Osmanov",
+          "direction": "ltr",
+          "file": "editions/rus-magomednuriosma-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-ministryofawqaf",
+          "author": "Ministry Of Awqaf, Egypt",
+          "direction": "ltr",
+          "file": "editions/rus-ministryofawqaf.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-ministryofawqaf-la",
+          "author": "Ministry Of Awqaf, Egypt",
+          "direction": "ltr",
+          "file": "editions/rus-ministryofawqaf-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-vporokhova",
+          "author": "V. Porokhova",
+          "direction": "ltr",
+          "file": "editions/rus-vporokhova.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "rus-vporokhova-la",
+          "author": "V. Porokhova",
+          "direction": "ltr",
+          "file": "editions/rus-vporokhova-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Serbian",
+      "slug": "serbian",
+      "code": "srp",
+      "asset": "quran-serbian.zip",
+      "size": 635916,
+      "sha256": "97207a725d7c5ad6f48db59e714a722c88390f237bac25d75884909dd057db32",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-serbian.zip",
+      "tajweed": {
+        "asset": "quran-serbian-tajweed.zip",
+        "size": 1343712,
+        "sha256": "483b547d4cb2bd96a3e0eff9f9ef2c024ea96cef042b327fc39b7d42611c5989",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-serbian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "srp-rowwadtranslati",
+          "author": "Rowwad Translation Center Islamhouse",
+          "direction": "ltr",
+          "file": "editions/srp-rowwadtranslati.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Shona",
+      "slug": "shona",
+      "code": "sna",
+      "asset": "quran-shona.zip",
+      "size": 627881,
+      "sha256": "c50dbf92a68e5594cec9c8818aa135be46f9ad52d6e161a66ae30dbf7329ca56",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-shona.zip",
+      "tajweed": {
+        "asset": "quran-shona-tajweed.zip",
+        "size": 1335677,
+        "sha256": "20e8d1da2fc502d4801232c1a70fced728beef0d7203f89ebff6125821710e86",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-shona-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "sna-abdullahjmadini",
+          "author": "Abdullah J. M. Adini And Students",
+          "direction": "ltr",
+          "file": "editions/sna-abdullahjmadini.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Sindhi",
+      "slug": "sindhi",
+      "code": "snd",
+      "asset": "quran-sindhi.zip",
+      "size": 638318,
+      "sha256": "a04f15ef97c8e5f51ed02a33b97281f236e473b2066aabd81391698774067313",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sindhi.zip",
+      "tajweed": {
+        "asset": "quran-sindhi-tajweed.zip",
+        "size": 1346114,
+        "sha256": "e6835759435244ab6c6c6a7417c04816fddd1d97262c012e1a7ac422ab95bbde",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sindhi-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "snd-tajmehmoodamrot",
+          "author": "Taj Mehmood Amroti",
+          "direction": "rtl",
+          "file": "editions/snd-tajmehmoodamrot.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Sinhala",
+      "slug": "sinhala",
+      "code": "sin",
+      "asset": "quran-sinhala.zip",
+      "size": 2744177,
+      "sha256": "ddde3155820ccccad3cda74c93c7124d02337d853d13c25b9ce32471dc0e9ae4",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sinhala.zip",
+      "tajweed": {
+        "asset": "quran-sinhala-tajweed.zip",
+        "size": 3451973,
+        "sha256": "15adbbffce670929791f24c7fc7f732cab91b36f798fcbbf8df24354f23e7e33",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sinhala-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "sin-naseemismailand",
+          "author": "Naseem Ismail And Masoor Maulana, Kaleel",
+          "direction": "ltr",
+          "file": "editions/sin-naseemismailand.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "sin-naseemismailand-la",
+          "author": "Naseem Ismail And Masoor Maulana, Kaleel",
+          "direction": "ltr",
+          "file": "editions/sin-naseemismailand-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "sin-naseemismailand-lad",
+          "author": "Naseem Ismail And Masoor Maulana, Kaleel",
+          "direction": "ltr",
+          "file": "editions/sin-naseemismailand-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "sin-wwwislamhouseco",
+          "author": "Www.islamhouse.com",
+          "direction": "ltr",
+          "file": "editions/sin-wwwislamhouseco.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "sin-wwwislamhouseco-la",
+          "author": "Www.islamhouse.com",
+          "direction": "ltr",
+          "file": "editions/sin-wwwislamhouseco-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "sin-wwwislamhouseco-lad",
+          "author": "Www.islamhouse.com",
+          "direction": "ltr",
+          "file": "editions/sin-wwwislamhouseco-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Slovak",
+      "slug": "slovak",
+      "code": "slk",
+      "asset": "quran-slovak.zip",
+      "size": 529282,
+      "sha256": "c2c79f3d70a46d2e78b82bc6e986b31ce51df41ad1efd83024e2ca2270b45e53",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-slovak.zip",
+      "tajweed": {
+        "asset": "quran-slovak-tajweed.zip",
+        "size": 1237078,
+        "sha256": "61af817bddee12fb39f9f16e8846daf6457d9d431d3fe51734819e86a25541b3",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-slovak-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "slk-hadiabdollahian",
+          "author": "Hadi Abdollahian",
+          "direction": "ltr",
+          "file": "editions/slk-hadiabdollahian.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Somali",
+      "slug": "somali",
+      "code": "som",
+      "asset": "quran-somali.zip",
+      "size": 1197102,
+      "sha256": "52b51fbe8e41f59e497811cfff869434a348d471715583a9652ab1067d5039f2",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-somali.zip",
+      "tajweed": {
+        "asset": "quran-somali-tajweed.zip",
+        "size": 1904898,
+        "sha256": "a88aa2a9a9554849b7e41113f6348543129284e85dd928b38f2f3b0d22e0035d",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-somali-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "som-abdullahhasanja",
+          "author": "Abdullah Hasan Jacob",
+          "direction": "ltr",
+          "file": "editions/som-abdullahhasanja.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "som-mahmudmuhammada",
+          "author": "Mahmud Muhammad Abduh",
+          "direction": "ltr",
+          "file": "editions/som-mahmudmuhammada.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "som-shaykhmahmoodmu",
+          "author": "Shaykh Mahmood Muhammad Abdu",
+          "direction": "ltr",
+          "file": "editions/som-shaykhmahmoodmu.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Sotho",
+      "slug": "sotho",
+      "code": "sot",
+      "asset": "quran-sotho.zip",
+      "size": 599003,
+      "sha256": "3fcc674f477863919d537619572851e1bca2c28bb7d16d185a8ff0fd5930f6f7",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sotho.zip",
+      "tajweed": {
+        "asset": "quran-sotho-tajweed.zip",
+        "size": 1306799,
+        "sha256": "b389eeb61dcb475f0fad3784a87689d2c437d7802f4e3bb4e46dc404ff9d460e",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sotho-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "sot-sheikheliaskeke",
+          "author": "Sheikh Elias Keketso Lelia",
+          "direction": "ltr",
+          "file": "editions/sot-sheikheliaskeke.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Spanish",
+      "slug": "spanish",
+      "code": "spa",
+      "asset": "quran-spanish.zip",
+      "size": 4983726,
+      "sha256": "b98b97b9afcdb0ea74630fb12c60cd8167decac6ee82f8225eb93fc4383e4f41",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-spanish.zip",
+      "tajweed": {
+        "asset": "quran-spanish-tajweed.zip",
+        "size": 5691522,
+        "sha256": "77d12eceb2384f0cca95459695a35946b5dc2b385bc1c364378838d4a6020610",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-spanish-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "spa-abdulqadermouhe",
+          "author": "Abdul Qader Mouheddine, Sirhan Ali Sanchez.",
+          "direction": "ltr",
+          "file": "editions/spa-abdulqadermouhe.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "spa-abdulqadermouhe-la",
+          "author": "Abdul Qader Mouheddine, Sirhan Ali Sanchez.",
+          "direction": "ltr",
+          "file": "editions/spa-abdulqadermouhe-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "spa-islamicfoundati",
+          "author": "Islamic Foundation",
+          "direction": "ltr",
+          "file": "editions/spa-islamicfoundati.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "spa-islamicfoundati-la",
+          "author": "Islamic Foundation",
+          "direction": "ltr",
+          "file": "editions/spa-islamicfoundati-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "spa-islamicfoundati1",
+          "author": "Islamic Foundation",
+          "direction": "ltr",
+          "file": "editions/spa-islamicfoundati1.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "spa-islamicfoundati1-la",
+          "author": "Islamic Foundation",
+          "direction": "ltr",
+          "file": "editions/spa-islamicfoundati1-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "spa-juliocortes",
+          "author": "Julio Cortes",
+          "direction": "ltr",
+          "file": "editions/spa-juliocortes.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "spa-juliocortes-la",
+          "author": "Julio Cortes",
+          "direction": "ltr",
+          "file": "editions/spa-juliocortes-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "spa-muhammadasadabd",
+          "author": "Muhammad Asad Abdurrasak Perez",
+          "direction": "ltr",
+          "file": "editions/spa-muhammadasadabd.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "spa-muhammadasadabd-la",
+          "author": "Muhammad Asad Abdurrasak Perez",
+          "direction": "ltr",
+          "file": "editions/spa-muhammadasadabd-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "spa-muhammadisagarc",
+          "author": "Muhammad Isa Garcia",
+          "direction": "ltr",
+          "file": "editions/spa-muhammadisagarc.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "spa-muhammadisagarc-la",
+          "author": "Muhammad Isa Garcia",
+          "direction": "ltr",
+          "file": "editions/spa-muhammadisagarc-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "spa-raulgonzalezbor",
+          "author": "Raul Gonzalez Bornez",
+          "direction": "ltr",
+          "file": "editions/spa-raulgonzalezbor.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "spa-raulgonzalezbor-la",
+          "author": "Raul Gonzalez Bornez",
+          "direction": "ltr",
+          "file": "editions/spa-raulgonzalezbor-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Swahili",
+      "slug": "swahili",
+      "code": "swa",
+      "asset": "quran-swahili.zip",
+      "size": 1137061,
+      "sha256": "dc45707b232007fd86663ecb154d1a88c56688cb387a6edf39f47ac41dabbfc0",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-swahili.zip",
+      "tajweed": {
+        "asset": "quran-swahili-tajweed.zip",
+        "size": 1844857,
+        "sha256": "8846bbec44af8ccf48313dd7e31abc4ea4538908329d7ee3480ad4c8d7ec004e",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-swahili-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "swa-abdullahmuhamma",
+          "author": "Abdullah Muhammad Abu Bakr",
+          "direction": "ltr",
+          "file": "editions/swa-abdullahmuhamma.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "swa-alimuhsinalbarw",
+          "author": "Ali Muhsin Al Barwani",
+          "direction": "ltr",
+          "file": "editions/swa-alimuhsinalbarw.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Swedish",
+      "slug": "swedish",
+      "code": "swe",
+      "asset": "quran-swedish.zip",
+      "size": 1018160,
+      "sha256": "d87cbeaeaba64f4b81c31dd21fa4a912ec1aec997feb3c2557ed2e0ea5e9fd4a",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-swedish.zip",
+      "tajweed": {
+        "asset": "quran-swedish-tajweed.zip",
+        "size": 1725956,
+        "sha256": "e84241e7562d80727de49c1702a395085627b23b6db717c1ca08b6f6bab57bd1",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-swedish-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "swe-knutbernstrom",
+          "author": "Knut Bernstrom",
+          "direction": "ltr",
+          "file": "editions/swe-knutbernstrom.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "swe-knutbernstrom-la",
+          "author": "Knut Bernstrom",
+          "direction": "ltr",
+          "file": "editions/swe-knutbernstrom-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Tajik",
+      "slug": "tajik",
+      "code": "tgk",
+      "asset": "quran-tajik.zip",
+      "size": 3732864,
+      "sha256": "63493942b0173ba080fde0449f7d0485de9d868793cc0524a55991a5dc98a647",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tajik.zip",
+      "tajweed": {
+        "asset": "quran-tajik-tajweed.zip",
+        "size": 4440660,
+        "sha256": "d171f42ba1b52ea1d6a9f5c56b1e246bac09b2e870a0399e73fd4e39c5d30d54",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tajik-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "tgk-abdolmohammaday",
+          "author": "Abdolmohammad Ayati",
+          "direction": "ltr",
+          "file": "editions/tgk-abdolmohammaday.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tgk-abdolmohammaday-la",
+          "author": "Abdolmohammad Ayati",
+          "direction": "ltr",
+          "file": "editions/tgk-abdolmohammaday-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tgk-abdolmohammaday-lad",
+          "author": "Abdolmohammad Ayati",
+          "direction": "ltr",
+          "file": "editions/tgk-abdolmohammaday-lad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tgk-khojamirov",
+          "author": "Khoja Mirov",
+          "direction": "ltr",
+          "file": "editions/tgk-khojamirov.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tgk-khojamirov-la",
+          "author": "Khoja Mirov",
+          "direction": "ltr",
+          "file": "editions/tgk-khojamirov-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tgk-khojamirov-lad",
+          "author": "Khoja Mirov",
+          "direction": "ltr",
+          "file": "editions/tgk-khojamirov-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tgk-wwwislamhouseco",
+          "author": "Www.islamhouse.com",
+          "direction": "ltr",
+          "file": "editions/tgk-wwwislamhouseco.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tgk-wwwislamhouseco-la",
+          "author": "Www.islamhouse.com",
+          "direction": "ltr",
+          "file": "editions/tgk-wwwislamhouseco-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tgk-wwwislamhouseco-lad",
+          "author": "Www.islamhouse.com",
+          "direction": "ltr",
+          "file": "editions/tgk-wwwislamhouseco-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Tamil",
+      "slug": "tamil",
+      "code": "tam",
+      "asset": "quran-tamil.zip",
+      "size": 3027909,
+      "sha256": "80879940cc5e2795d5091c451ec48e1daceb6b6a10672fe9e13af07f67271fed",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tamil.zip",
+      "tajweed": {
+        "asset": "quran-tamil-tajweed.zip",
+        "size": 3735705,
+        "sha256": "1e0c1df68328395485c69874596f193c1748ea7440e09696eb642a50cf7386a7",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tamil-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "tam-abdulhameedbaqa",
+          "author": "Abdulhameed Baqavi",
+          "direction": "ltr",
+          "file": "editions/tam-abdulhameedbaqa.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tam-abdulhameedbaqa-la",
+          "author": "Abdulhameed Baqavi",
+          "direction": "ltr",
+          "file": "editions/tam-abdulhameedbaqa-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tam-abdulhameedbaqa-lad",
+          "author": "Abdulhameed Baqavi",
+          "direction": "ltr",
+          "file": "editions/tam-abdulhameedbaqa-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tam-janturstfoundat",
+          "author": "Jan Turst Foundation",
+          "direction": "ltr",
+          "file": "editions/tam-janturstfoundat.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tam-janturstfoundat-la",
+          "author": "Jan Turst Foundation",
+          "direction": "ltr",
+          "file": "editions/tam-janturstfoundat-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tam-janturstfoundat-lad",
+          "author": "Jan Turst Foundation",
+          "direction": "ltr",
+          "file": "editions/tam-janturstfoundat-lad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Tatar",
+      "slug": "tatar",
+      "code": "tat",
+      "asset": "quran-tatar.zip",
+      "size": 798539,
+      "sha256": "ee66cb30ec93e6af1d6b210265943992d74a310837cc5371def310ea534699db",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tatar.zip",
+      "tajweed": {
+        "asset": "quran-tatar-tajweed.zip",
+        "size": 1506335,
+        "sha256": "28e67e158b77050997726191d79ed6ca1b195d1d786217e3192fb329b2e79c2b",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tatar-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "tat-yakubibnnugman",
+          "author": "Yakub Ibn Nugman",
+          "direction": "ltr",
+          "file": "editions/tat-yakubibnnugman.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Telugu",
+      "slug": "telugu",
+      "code": "tel",
+      "asset": "quran-telugu.zip",
+      "size": 1969968,
+      "sha256": "50e47b968d3e428c93a70b03481bc566f447860d1ef994dc28c53d0fc648191d",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-telugu.zip",
+      "tajweed": {
+        "asset": "quran-telugu-tajweed.zip",
+        "size": 2677764,
+        "sha256": "231b8ff5681a57d15c56fdd191ea5c19827c5f14ccb356009c2f69b0686ef72d",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-telugu-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "tel-abdulraheemmoha",
+          "author": "Abdul Raheem Mohammad Moulana",
+          "direction": "ltr",
+          "file": "editions/tel-abdulraheemmoha.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "tel-abdulraheemmoha-la",
+          "author": "Abdul Raheem Mohammad Moulana",
+          "direction": "ltr",
+          "file": "editions/tel-abdulraheemmoha-la.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "tel-abdulraheemmoha-lad",
+          "author": "Abdul Raheem Mohammad Moulana",
+          "direction": "ltr",
+          "file": "editions/tel-abdulraheemmoha-lad.json",
+          "commercial": "unknown",
+          "terms_source": "qurancomplex"
+        },
+        {
+          "name": "tel-muhammadazizurr",
+          "author": "Muhammad Aziz Ur Rehman",
+          "direction": "ltr",
+          "file": "editions/tel-muhammadazizurr.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Thai",
+      "slug": "thai",
+      "code": "tha",
+      "asset": "quran-thai.zip",
+      "size": 2481151,
+      "sha256": "6a4b05f4f558e699ee582e9bcb3323815c19411af0f20e3236fa38bfd97729bf",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-thai.zip",
+      "tajweed": {
+        "asset": "quran-thai-tajweed.zip",
+        "size": 3188947,
+        "sha256": "97ed44fafc02e918a4111bec40a4e5251ce2f64e2c4c9445972040c9a519c1b6",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-thai-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "tha-groupfromthesoc",
+          "author": "Group From The Society Of Graduates Of Thai Universities And Institutes",
+          "direction": "ltr",
+          "file": "editions/tha-groupfromthesoc.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tha-groupfromthesoc-la",
+          "author": "Group From The Society Of Graduates Of Thai Universities And Institutes",
+          "direction": "ltr",
+          "file": "editions/tha-groupfromthesoc-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tha-groupfromthesoc-lad",
+          "author": "Group From The Society Of Graduates Of Thai Universities And Institutes",
+          "direction": "ltr",
+          "file": "editions/tha-groupfromthesoc-lad.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tha-kingfahadquranc",
+          "author": "King Fahad Quran Complex",
+          "direction": "ltr",
+          "file": "editions/tha-kingfahadquranc.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tha-kingfahadquranc-la",
+          "author": "King Fahad Quran Complex",
+          "direction": "ltr",
+          "file": "editions/tha-kingfahadquranc-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tha-kingfahadquranc-lad",
+          "author": "King Fahad Quran Complex",
+          "direction": "ltr",
+          "file": "editions/tha-kingfahadquranc-lad.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Turkish",
+      "slug": "turkish",
+      "code": "tur",
+      "asset": "quran-turkish.zip",
+      "size": 20303040,
+      "sha256": "74f59b7d74fe1ac239f69f192b67362687c4aad6c3fd87e5078a301da83bd6c6",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-turkish.zip",
+      "tajweed": {
+        "asset": "quran-turkish-tajweed.zip",
+        "size": 21010836,
+        "sha256": "0479807cbbe1e0a0463040d8df287dde0e371f27c512cdf4b342ccc2210df39c",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-turkish-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "tur-abdulbakigolpin",
+          "author": "Abdulbaki Golpinarli",
+          "direction": "ltr",
+          "file": "editions/tur-abdulbakigolpin.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-abdulbakigolpin-la",
+          "author": "Abdulbaki Golpinarli",
+          "direction": "ltr",
+          "file": "editions/tur-abdulbakigolpin-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-ademugur",
+          "author": "Adem Ugur",
+          "direction": "ltr",
+          "file": "editions/tur-ademugur.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-ademugur-la",
+          "author": "Adem Ugur",
+          "direction": "ltr",
+          "file": "editions/tur-ademugur-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-alibulac",
+          "author": "Ali Bulac",
+          "direction": "ltr",
+          "file": "editions/tur-alibulac.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-alibulac-la",
+          "author": "Ali Bulac",
+          "direction": "ltr",
+          "file": "editions/tur-alibulac-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-alifikriyavuz",
+          "author": "Ali Fikri Yavuz",
+          "direction": "ltr",
+          "file": "editions/tur-alifikriyavuz.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-alifikriyavuz-la",
+          "author": "Ali Fikri Yavuz",
+          "direction": "ltr",
+          "file": "editions/tur-alifikriyavuz-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-celalyldrm",
+          "author": "Celal Y Ld R M",
+          "direction": "ltr",
+          "file": "editions/tur-celalyldrm.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-celalyldrm-la",
+          "author": "Celal Y Ld R M",
+          "direction": "ltr",
+          "file": "editions/tur-celalyldrm-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-diyanetisleri",
+          "author": "Diyanet Isleri",
+          "direction": "ltr",
+          "file": "editions/tur-diyanetisleri.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-diyanetisleri-la",
+          "author": "Diyanet Isleri",
+          "direction": "ltr",
+          "file": "editions/tur-diyanetisleri-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-diyanetisleri1",
+          "author": "Diyanet Isleri",
+          "direction": "ltr",
+          "file": "editions/tur-diyanetisleri1.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-diyanetisleri1-la",
+          "author": "Diyanet Isleri",
+          "direction": "ltr",
+          "file": "editions/tur-diyanetisleri1-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-diyanetvakfi",
+          "author": "Diyanet Vakfi",
+          "direction": "ltr",
+          "file": "editions/tur-diyanetvakfi.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-diyanetvakfi-la",
+          "author": "Diyanet Vakfi",
+          "direction": "ltr",
+          "file": "editions/tur-diyanetvakfi-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-edipyuksel",
+          "author": "Edip Yuksel",
+          "direction": "ltr",
+          "file": "editions/tur-edipyuksel.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-edipyuksel-la",
+          "author": "Edip Yuksel",
+          "direction": "ltr",
+          "file": "editions/tur-edipyuksel-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-elmalilihamdiya",
+          "author": "Elmalili Hamdi Yazir",
+          "direction": "ltr",
+          "file": "editions/tur-elmalilihamdiya.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-elmalilihamdiya-la",
+          "author": "Elmalili Hamdi Yazir",
+          "direction": "ltr",
+          "file": "editions/tur-elmalilihamdiya-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-elmallsadelesti",
+          "author": "Elmal L Sadelestirilmis",
+          "direction": "ltr",
+          "file": "editions/tur-elmallsadelesti.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-elmallsadelesti-la",
+          "author": "Elmal L Sadelestirilmis",
+          "direction": "ltr",
+          "file": "editions/tur-elmallsadelesti-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-elmallsadelesti1",
+          "author": "Elmal L Sadelestirilmis",
+          "direction": "ltr",
+          "file": "editions/tur-elmallsadelesti1.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-elmallsadelesti1-la",
+          "author": "Elmal L Sadelestirilmis",
+          "direction": "ltr",
+          "file": "editions/tur-elmallsadelesti1-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-fizilalilkuran",
+          "author": "Fizilal Il Kuran",
+          "direction": "ltr",
+          "file": "editions/tur-fizilalilkuran.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-fizilalilkuran-la",
+          "author": "Fizilal Il Kuran",
+          "direction": "ltr",
+          "file": "editions/tur-fizilalilkuran-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-gultekinonan",
+          "author": "Gultekin Onan",
+          "direction": "ltr",
+          "file": "editions/tur-gultekinonan.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-gultekinonan-la",
+          "author": "Gultekin Onan",
+          "direction": "ltr",
+          "file": "editions/tur-gultekinonan-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-hasanbasricanta",
+          "author": "Hasan Basri Cantay",
+          "direction": "ltr",
+          "file": "editions/tur-hasanbasricanta.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-hasanbasricanta-la",
+          "author": "Hasan Basri Cantay",
+          "direction": "ltr",
+          "file": "editions/tur-hasanbasricanta-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-ibnikesir",
+          "author": "Ibni Kesir",
+          "direction": "ltr",
+          "file": "editions/tur-ibnikesir.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-ibnikesir-la",
+          "author": "Ibni Kesir",
+          "direction": "ltr",
+          "file": "editions/tur-ibnikesir-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-iskenderalimihr",
+          "author": "Iskender Ali Mihr",
+          "direction": "ltr",
+          "file": "editions/tur-iskenderalimihr.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-iskenderalimihr-la",
+          "author": "Iskender Ali Mihr",
+          "direction": "ltr",
+          "file": "editions/tur-iskenderalimihr-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-latinalphabet",
+          "author": "Latin Alphabet",
+          "direction": "ltr",
+          "file": "editions/tur-latinalphabet.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-latinalphabet-la",
+          "author": "Latin Alphabet",
+          "direction": "ltr",
+          "file": "editions/tur-latinalphabet-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-latinalphabet1",
+          "author": "Latin Alphabet",
+          "direction": "ltr",
+          "file": "editions/tur-latinalphabet1.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-latinalphabet1-la",
+          "author": "Latin Alphabet",
+          "direction": "ltr",
+          "file": "editions/tur-latinalphabet1-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-muhammedesed",
+          "author": "Muhammed Esed",
+          "direction": "ltr",
+          "file": "editions/tur-muhammedesed.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-muhammedesed-la",
+          "author": "Muhammed Esed",
+          "direction": "ltr",
+          "file": "editions/tur-muhammedesed-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-muhammetabay",
+          "author": "Muhammet Abay",
+          "direction": "ltr",
+          "file": "editions/tur-muhammetabay.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-muhammetabay-la",
+          "author": "Muhammet Abay",
+          "direction": "ltr",
+          "file": "editions/tur-muhammetabay-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-muslimshahin",
+          "author": "Muslim Shahin",
+          "direction": "ltr",
+          "file": "editions/tur-muslimshahin.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-muslimshahin-la",
+          "author": "Muslim Shahin",
+          "direction": "ltr",
+          "file": "editions/tur-muslimshahin-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-sabanpiris",
+          "author": "Saban Piris",
+          "direction": "ltr",
+          "file": "editions/tur-sabanpiris.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-sabanpiris-la",
+          "author": "Saban Piris",
+          "direction": "ltr",
+          "file": "editions/tur-sabanpiris-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-shabanbritch",
+          "author": "Shaban Britch",
+          "direction": "ltr",
+          "file": "editions/tur-shabanbritch.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-shabanbritch-la",
+          "author": "Shaban Britch",
+          "direction": "ltr",
+          "file": "editions/tur-shabanbritch-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-suatyildirim",
+          "author": "Suat Yildirim",
+          "direction": "ltr",
+          "file": "editions/tur-suatyildirim.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-suatyildirim-la",
+          "author": "Suat Yildirim",
+          "direction": "ltr",
+          "file": "editions/tur-suatyildirim-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-suleymanates",
+          "author": "Suleyman Ates",
+          "direction": "ltr",
+          "file": "editions/tur-suleymanates.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-suleymanates-la",
+          "author": "Suleyman Ates",
+          "direction": "ltr",
+          "file": "editions/tur-suleymanates-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-tefhimulkuran",
+          "author": "Tefhim Ul Kuran",
+          "direction": "ltr",
+          "file": "editions/tur-tefhimulkuran.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-tefhimulkuran-la",
+          "author": "Tefhim Ul Kuran",
+          "direction": "ltr",
+          "file": "editions/tur-tefhimulkuran-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-wwwislamhouseco",
+          "author": "Www.islamhouse.com",
+          "direction": "ltr",
+          "file": "editions/tur-wwwislamhouseco.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-wwwislamhouseco-la",
+          "author": "Www.islamhouse.com",
+          "direction": "ltr",
+          "file": "editions/tur-wwwislamhouseco-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-yasarnuriozturk",
+          "author": "Yasar Nuri Ozturk",
+          "direction": "ltr",
+          "file": "editions/tur-yasarnuriozturk.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-yasarnuriozturk-la",
+          "author": "Yasar Nuri Ozturk",
+          "direction": "ltr",
+          "file": "editions/tur-yasarnuriozturk-la.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "tur-yasarnuriozturk1",
+          "author": "Yasar Nuri Ozturk",
+          "direction": "ltr",
+          "file": "editions/tur-yasarnuriozturk1.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-yasarnuriozturk1-la",
+          "author": "Yasar Nuri Ozturk",
+          "direction": "ltr",
+          "file": "editions/tur-yasarnuriozturk1-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-ynozturk",
+          "author": "Y. N. Ozturk",
+          "direction": "ltr",
+          "file": "editions/tur-ynozturk.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "tur-ynozturk-la",
+          "author": "Y. N. Ozturk",
+          "direction": "ltr",
+          "file": "editions/tur-ynozturk-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Twi",
+      "slug": "twi",
+      "code": "twi",
+      "asset": "quran-twi.zip",
+      "size": 612314,
+      "sha256": "fc975b74490fb0b3028507b0adef5fc1bf30caf2a25c956b63cab1c4017a6205",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-twi.zip",
+      "tajweed": {
+        "asset": "quran-twi-tajweed.zip",
+        "size": 1320110,
+        "sha256": "14dd4c1da12dccf4f9f8ba0d9c8fbb7b6d7754fc9c23e37f69b99caef6595b97",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-twi-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "twi-sheikhharounism",
+          "author": "Sheikh Haroun Ismaeel",
+          "direction": "ltr",
+          "file": "editions/twi-sheikhharounism.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Uighur",
+      "slug": "uighur",
+      "code": "uig",
+      "asset": "quran-uighur.zip",
+      "size": 1176669,
+      "sha256": "95f162829e4cfdf8609b6eff1f08155d9770f1b0eece5c943e36a04453b22a73",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-uighur.zip",
+      "tajweed": {
+        "asset": "quran-uighur-tajweed.zip",
+        "size": 1884465,
+        "sha256": "0ad7b499e7f49d805b1ef745112ac2d025bf759eeab582aa1127dbfb8e801e04",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-uighur-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "uig-muhammadsaleh",
+          "author": "Muhammad Saleh",
+          "direction": "rtl",
+          "file": "editions/uig-muhammadsaleh.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "uig-shaykhmuhammads",
+          "author": "Shaykh Muhammad Saleh",
+          "direction": "rtl",
+          "file": "editions/uig-shaykhmuhammads.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Ukrainian",
+      "slug": "ukrainian",
+      "code": "ukr",
+      "asset": "quran-ukrainian.zip",
+      "size": 2528130,
+      "sha256": "e687db978ab18707b196a1c2309b85b6fb8c7f5fa28fe8dd48757d9d4225b81a",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-ukrainian.zip",
+      "tajweed": {
+        "asset": "quran-ukrainian-tajweed.zip",
+        "size": 3235926,
+        "sha256": "c32ddb1dc8620ad058db60f5d53f5284e78eb1cd7e85ab93c6f82c780f147985",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-ukrainian-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "ukr-drmikhailoyaqub",
+          "author": "Dr. Mikhailo Yaqubovic",
+          "direction": "ltr",
+          "file": "editions/ukr-drmikhailoyaqub.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ukr-hadiabdollahian",
+          "author": "Hadi Abdollahian",
+          "direction": "ltr",
+          "file": "editions/ukr-hadiabdollahian.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ukr-hadiabdollahian-la",
+          "author": "Hadi Abdollahian",
+          "direction": "ltr",
+          "file": "editions/ukr-hadiabdollahian-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ukr-mykhayloyakubov",
+          "author": "Mykhaylo Yakubovych",
+          "direction": "ltr",
+          "file": "editions/ukr-mykhayloyakubov.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ukr-mykhayloyakubov-la",
+          "author": "Mykhaylo Yakubovych",
+          "direction": "ltr",
+          "file": "editions/ukr-mykhayloyakubov-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ukr-yakubovych",
+          "author": "Yakubovych",
+          "direction": "ltr",
+          "file": "editions/ukr-yakubovych.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "ukr-yakubovych-la",
+          "author": "Yakubovych",
+          "direction": "ltr",
+          "file": "editions/ukr-yakubovych-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Urdu",
+      "slug": "urdu",
+      "code": "urd",
+      "asset": "quran-urdu.zip",
+      "size": 5124782,
+      "sha256": "b37955f1daf3873e94436ae48cd52263ef8ce3f297cae5de9b025054d264a89f",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-urdu.zip",
+      "tajweed": {
+        "asset": "quran-urdu-tajweed.zip",
+        "size": 5832578,
+        "sha256": "7826bee69cbd1f6bf7603c2269dad0a083d54e849113df1c727c64cd91fa1fe0",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-urdu-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "urd-abulaalamaududi",
+          "author": "Abul A Ala Maududi",
+          "direction": "rtl",
+          "file": "editions/urd-abulaalamaududi.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "urd-abulaalamaududi-la",
+          "author": "Abul Ala Maududi",
+          "direction": "ltr",
+          "file": "editions/urd-abulaalamaududi-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "urd-ahmedali",
+          "author": "Ahmed Ali",
+          "direction": "rtl",
+          "file": "editions/urd-ahmedali.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "urd-fatehmuhammadja",
+          "author": "Fateh Muhammad Jalandhry",
+          "direction": "rtl",
+          "file": "editions/urd-fatehmuhammadja.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "urd-mahmoodulhassan",
+          "author": "Mahmood Ul Hassan",
+          "direction": "rtl",
+          "file": "editions/urd-mahmoodulhassan.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "urd-muhammadhussain",
+          "author": "Muhammad Hussain Najafi",
+          "direction": "rtl",
+          "file": "editions/urd-muhammadhussain.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "urd-muhammadjunagar",
+          "author": "Muhammad Junagarhi",
+          "direction": "rtl",
+          "file": "editions/urd-muhammadjunagar.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        },
+        {
+          "name": "urd-muhammadjunagar-la",
+          "author": "Muhammad Junagarhi",
+          "direction": "ltr",
+          "file": "editions/urd-muhammadjunagar-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "urd-muhammadjunagar1",
+          "author": "Muhammad Junagarhi, Muhammad Kazim",
+          "direction": "ltr",
+          "file": "editions/urd-muhammadjunagar1.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "urd-muhammadkaramsh",
+          "author": "Muhammad Karam Shah Al Azhari",
+          "direction": "rtl",
+          "file": "editions/urd-muhammadkaramsh.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "urd-muhammadtahirul",
+          "author": "Muhammad Tahir Ul Qadri",
+          "direction": "rtl",
+          "file": "editions/urd-muhammadtahirul.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "urd-muhammadtaqiusm",
+          "author": "Muhammad Taqi Usmani",
+          "direction": "rtl",
+          "file": "editions/urd-muhammadtaqiusm.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "urd-syedzeeshanhaid",
+          "author": "Syed Zeeshan Haider Jawadi",
+          "direction": "rtl",
+          "file": "editions/urd-syedzeeshanhaid.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Uzbek",
+      "slug": "uzbek",
+      "code": "uzb",
+      "asset": "quran-uzbek.zip",
+      "size": 1656766,
+      "sha256": "d46628d965202a42ea088028078dd8003fa8b93825206c74877f8ea360df2d34",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-uzbek.zip",
+      "tajweed": {
+        "asset": "quran-uzbek-tajweed.zip",
+        "size": 2364562,
+        "sha256": "aa6572d00db4794c7d682c87bdb5955a4d16f79ad0a78f2e33496de696974305",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-uzbek-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "uzb-alaaudeenmansou",
+          "author": "Alaaudeen Mansour",
+          "direction": "ltr",
+          "file": "editions/uzb-alaaudeenmansou.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "uzb-alauddinmansour",
+          "author": "Alauddin Mansour",
+          "direction": "ltr",
+          "file": "editions/uzb-alauddinmansour.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "uzb-muhammadsodikmu",
+          "author": "Muhammad Sodik Muhammad Yusuf",
+          "direction": "ltr",
+          "file": "editions/uzb-muhammadsodikmu.json",
+          "commercial": false,
+          "terms_source": "tanzil"
+        }
+      ]
+    },
+    {
+      "language": "Vietnamese",
+      "slug": "vietnamese",
+      "code": "vie",
+      "asset": "quran-vietnamese.zip",
+      "size": 1755008,
+      "sha256": "831ec72b59df900ca78af881a36270699d5b9802a7acdd2f0b3484599d52f14e",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-vietnamese.zip",
+      "tajweed": {
+        "asset": "quran-vietnamese-tajweed.zip",
+        "size": 2462804,
+        "sha256": "5886c7e4c795a6b41072af804f1d472047e0ccbd188bc27f4f8a04ed54574070",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-vietnamese-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "vie-hassanabdulkari",
+          "author": "Hassan Abdulkarim",
+          "direction": "ltr",
+          "file": "editions/vie-hassanabdulkari.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "vie-hassanabdulkari-la",
+          "author": "Hassan Abdulkarim",
+          "direction": "ltr",
+          "file": "editions/vie-hassanabdulkari-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "vie-rowwadtranslati",
+          "author": "Rowwad Translation Center",
+          "direction": "ltr",
+          "file": "editions/vie-rowwadtranslati.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "vie-rowwadtranslati-la",
+          "author": "Rowwad Translation Center",
+          "direction": "ltr",
+          "file": "editions/vie-rowwadtranslati-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Xhosa",
+      "slug": "xhosa",
+      "code": "xho",
+      "asset": "quran-xhosa.zip",
+      "size": 634229,
+      "sha256": "7f793d0de29c9e90a29fd08c232de841b9056c8728e0011911851f8052c3940b",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-xhosa.zip",
+      "tajweed": {
+        "asset": "quran-xhosa-tajweed.zip",
+        "size": 1342025,
+        "sha256": "9090330782460aacd76b358a3e2a788bd4992310348a253dde9e809dc2ace6a8",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-xhosa-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "xho-imaamismaaeelng",
+          "author": "Imaam Ismaaeel Ngqoyiyana",
+          "direction": "ltr",
+          "file": "editions/xho-imaamismaaeelng.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Yau",
+      "slug": "yau",
+      "code": "yuw",
+      "asset": "quran-yau.zip",
+      "size": 1001052,
+      "sha256": "d5ecf3e9a69fd56e20774cbcea093a382caf59f69da9f2e58a013099ca12ae72",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-yau.zip",
+      "tajweed": {
+        "asset": "quran-yau-tajweed.zip",
+        "size": 1708848,
+        "sha256": "a8e4e5316675e7f2ed9d28432780647bd8838014a1ccd8499f89b4e94ae5aa83",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-yau-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "yuw-muhammadbinabdu",
+          "author": "Muhammad Bin Abdul Hamid Silika",
+          "direction": "ltr",
+          "file": "editions/yuw-muhammadbinabdu.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "yuw-muhammadbinabdu-la",
+          "author": "Muhammad Bin Abdul Hamid Silika",
+          "direction": "ltr",
+          "file": "editions/yuw-muhammadbinabdu-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Yoruba",
+      "slug": "yoruba",
+      "code": "yor",
+      "asset": "quran-yoruba.zip",
+      "size": 925736,
+      "sha256": "368ddd5b2cdf29897a423ce51b2f9a9a8eb423ec8613fd916cf597b90a5ffa3d",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-yoruba.zip",
+      "tajweed": {
+        "asset": "quran-yoruba-tajweed.zip",
+        "size": 1633532,
+        "sha256": "37a3e5677468676f58bc45c6f71a2d649a25940a6b5d09ddfbc39524191d8b83",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-yoruba-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "yor-shaykhaburahima",
+          "author": "Shaykh Abu Rahimah Mikael Aykyuni",
+          "direction": "ltr",
+          "file": "editions/yor-shaykhaburahima.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        },
+        {
+          "name": "yor-shaykhaburahima-la",
+          "author": "Shaykh Abu Rahimah Mikael Aykyuni",
+          "direction": "ltr",
+          "file": "editions/yor-shaykhaburahima-la.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    },
+    {
+      "language": "Zulu",
+      "slug": "zulu",
+      "code": "zul",
+      "asset": "quran-zulu.zip",
+      "size": 584567,
+      "sha256": "07d0243366188b6a1f0ea47db32840cfc90ac02b5292bca28fb5eca59eb9ad94",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-zulu.zip",
+      "tajweed": {
+        "asset": "quran-zulu-tajweed.zip",
+        "size": 1292363,
+        "sha256": "22c9fb3b52566f65d1d7be66016a5cc606fc9a728297087198767be1f7c9327e",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-zulu-tajweed.zip"
+      },
+      "editions": [
+        {
+          "name": "zul-iqembulezifundi",
+          "author": "Iqembu Lezifundiswa, Mussa Muhammad Telela , Uthman Mfanafuthi Msomi, Moulana Abdur Rahman Chilipa, Haji Ibrahim Mondli Japhet Mthembu, Moulana Imran Ngcobo, Moulana Eshaaq Osman",
+          "direction": "ltr",
+          "file": "editions/zul-iqembulezifundi.json",
+          "commercial": "unknown",
+          "terms_source": "other"
+        }
+      ]
+    }
+  ]
+}
