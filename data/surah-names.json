@@ -1,0 +1,2779 @@
+{
+ "description": "Surah names and meanings per language. Each value is copied from its source; th has a Thai transliterated name only (its source has no meanings).",
+ "license": "CC BY-SA 4.0 for the id, ms, zh and th values (Wikipedia); en and ar come from info.json",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "sources": {
+  "id": {
+   "title": "Daftar surah dalam Al Quran",
+   "revid": 30096049,
+   "url": "https://id.wikipedia.org/w/index.php?title=Daftar%20surah%20dalam%20Al%20Quran&oldid=30096049",
+   "columns": {
+    "name": "Judul Bahasa Arab",
+    "meaning": "Judul Bahasa Indonesia"
+   }
+  },
+  "ms": {
+   "title": "Senarai Surah Al-Quran",
+   "revid": 6675297,
+   "url": "https://ms.wikipedia.org/w/index.php?title=Senarai%20Surah%20Al-Quran&oldid=6675297",
+   "columns": {
+    "name": "Tajuk Bahasa Arab",
+    "meaning": "Tajuk Bahasa Melayu"
+   }
+  },
+  "zh": {
+   "title": "蘇拉",
+   "revid": 92224199,
+   "url": "https://zh.wikipedia.org/w/index.php?title=%E8%98%87%E6%8B%89&oldid=92224199",
+   "columns": {
+    "meaning": "中文名"
+   }
+  },
+  "th": {
+   "title": "รายชื่อซูเราะฮ์ในอัลกุรอาน",
+   "revid": 13245292,
+   "url": "https://th.wikipedia.org/w/index.php?title=%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AE%E0%B9%8C%E0%B9%83%E0%B8%99%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%81%E0%B8%B8%E0%B8%A3%E0%B8%AD%E0%B8%B2%E0%B8%99&oldid=13245292",
+   "columns": {
+    "name": "ชื่อไทย"
+   }
+  }
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "ar": {
+    "name": "سُوْرَةُ الْفَاتِحَةِ"
+   },
+   "en": {
+    "name": "Al-Faatiha",
+    "meaning": "The Opening"
+   },
+   "id": {
+    "name": "Al-Fatihah",
+    "meaning": "Pembukaan"
+   },
+   "ms": {
+    "name": "Al-Fatihah",
+    "meaning": "Pembukaan"
+   },
+   "zh": {
+    "meaning": "开端"
+   },
+   "th": {
+    "name": "อัลฟาติหะฮฺ"
+   }
+  },
+  {
+   "chapter": 2,
+   "ar": {
+    "name": "سُوْرَةُ البَقَرَةِ"
+   },
+   "en": {
+    "name": "Al-Baqara",
+    "meaning": "The Cow"
+   },
+   "id": {
+    "name": "Al-Baqarah",
+    "meaning": "Sapi Betina, Lembu"
+   },
+   "ms": {
+    "name": "Al-Baqarah",
+    "meaning": "Lembu, Sapi Betina"
+   },
+   "zh": {
+    "meaning": "黄牛"
+   },
+   "th": {
+    "name": "อัล-บะเกาะเราะฮฺ"
+   }
+  },
+  {
+   "chapter": 3,
+   "ar": {
+    "name": "سُوْرَةُ اٰلِ عِمْرٰنَ"
+   },
+   "en": {
+    "name": "Aal-i-Imraan",
+    "meaning": "The Family of Imraan"
+   },
+   "id": {
+    "name": "Ali Imran",
+    "meaning": "Keluarga Imran, Kediaman Imran"
+   },
+   "ms": {
+    "name": "Ali Imran",
+    "meaning": "Keluarga Imran"
+   },
+   "zh": {
+    "meaning": "仪姆兰的家属"
+   },
+   "th": {
+    "name": "อาละอิมรอน"
+   }
+  },
+  {
+   "chapter": 4,
+   "ar": {
+    "name": "سُوْرَةُ النِّسَآءِ"
+   },
+   "en": {
+    "name": "An-Nisaa",
+    "meaning": "The Women"
+   },
+   "id": {
+    "name": "An-Nisa’",
+    "meaning": "Wanita"
+   },
+   "ms": {
+    "name": "An-Nisaa’",
+    "meaning": "Wanita"
+   },
+   "zh": {
+    "meaning": "妇女"
+   },
+   "th": {
+    "name": "อัน-นิซาอฺ"
+   }
+  },
+  {
+   "chapter": 5,
+   "ar": {
+    "name": "سُوْرَةُ المَآئِدَةِ"
+   },
+   "en": {
+    "name": "Al-Maaida",
+    "meaning": "The Table"
+   },
+   "id": {
+    "name": "Al-Ma'idah",
+    "meaning": "Hidangan, Jamuan Makanan"
+   },
+   "ms": {
+    "name": "Al-Ma'idah",
+    "meaning": "Hidangan, Jamuan Makanan"
+   },
+   "zh": {
+    "meaning": "筵席"
+   },
+   "th": {
+    "name": "อัล-มาอิดะฮฺ"
+   }
+  },
+  {
+   "chapter": 6,
+   "ar": {
+    "name": "سُوْرَةُ الْاَنْعَامِ"
+   },
+   "en": {
+    "name": "Al-An'aam",
+    "meaning": "The Cattle"
+   },
+   "id": {
+    "name": "Al-An'am",
+    "meaning": "Binatang Ternak"
+   },
+   "ms": {
+    "name": "Al-An'am",
+    "meaning": "Binatang Ternakan"
+   },
+   "zh": {
+    "meaning": "牲畜"
+   },
+   "th": {
+    "name": "อัล-อันอาม"
+   }
+  },
+  {
+   "chapter": 7,
+   "ar": {
+    "name": "سُوْرَةُ الْاَعْرَافِ"
+   },
+   "en": {
+    "name": "Al-A'raaf",
+    "meaning": "The Heights"
+   },
+   "id": {
+    "name": "Al-A’raf",
+    "meaning": "Tempat Tinggi"
+   },
+   "ms": {
+    "name": "Al-A’raaf",
+    "meaning": "Tempat Tinggi"
+   },
+   "zh": {
+    "meaning": "高处"
+   },
+   "th": {
+    "name": "อัล-อะอฺรอฟ"
+   }
+  },
+  {
+   "chapter": 8,
+   "ar": {
+    "name": "سُوْرَةُ الْاَنْفَالِ"
+   },
+   "en": {
+    "name": "Al-Anfaal",
+    "meaning": "The Spoils of War"
+   },
+   "id": {
+    "name": "Al-Anfal",
+    "meaning": "Rampasan Perang"
+   },
+   "ms": {
+    "name": "Al-Anfaal",
+    "meaning": "Rampasan Perang"
+   },
+   "zh": {
+    "meaning": "战利品"
+   },
+   "th": {
+    "name": "อัล-อันฟาล"
+   }
+  },
+  {
+   "chapter": 9,
+   "ar": {
+    "name": "سُوْرَةُ التَّوْبَةِ"
+   },
+   "en": {
+    "name": "At-Tawba",
+    "meaning": "The Repentance"
+   },
+   "id": {
+    "name": "At-Taubah",
+    "meaning": "Pengampunan, Taubah"
+   },
+   "ms": {
+    "name": "At-Taubah",
+    "meaning": "Taubat"
+   },
+   "zh": {
+    "meaning": "忏悔"
+   },
+   "th": {
+    "name": "อัต-เตาบะฮฺ"
+   }
+  },
+  {
+   "chapter": 10,
+   "ar": {
+    "name": "سُوْرَةُ يُوْنُسَ"
+   },
+   "en": {
+    "name": "Yunus",
+    "meaning": "Jonas"
+   },
+   "id": {
+    "name": "Yunus",
+    "meaning": "Yunus"
+   },
+   "ms": {
+    "name": "Yunus",
+    "meaning": "Nabi Yunus a.s."
+   },
+   "zh": {
+    "meaning": "优努斯"
+   },
+   "th": {
+    "name": "ยูนุส"
+   }
+  },
+  {
+   "chapter": 11,
+   "ar": {
+    "name": "سُوْرَةُ هُوْدٍ"
+   },
+   "en": {
+    "name": "Hud",
+    "meaning": "Hud"
+   },
+   "id": {
+    "name": "Hud",
+    "meaning": "Hud"
+   },
+   "ms": {
+    "name": "Hud",
+    "meaning": "Nabi Hud a.s."
+   },
+   "zh": {
+    "meaning": "呼德"
+   },
+   "th": {
+    "name": "ฮูด"
+   }
+  },
+  {
+   "chapter": 12,
+   "ar": {
+    "name": "سُوْرَةُ يُوسُفَ"
+   },
+   "en": {
+    "name": "Yusuf",
+    "meaning": "Joseph"
+   },
+   "id": {
+    "name": "Yusuf",
+    "meaning": "Yusuf"
+   },
+   "ms": {
+    "name": "Yusuf",
+    "meaning": "Nabi Yusuf a.s."
+   },
+   "zh": {
+    "meaning": "优素福"
+   },
+   "th": {
+    "name": "ยูซุฟ"
+   }
+  },
+  {
+   "chapter": 13,
+   "ar": {
+    "name": "سُوْرَةُ الرَّعْدِ"
+   },
+   "en": {
+    "name": "Ar-Ra'd",
+    "meaning": "The Thunder"
+   },
+   "id": {
+    "name": "Ar-Ra’d",
+    "meaning": "Guruh, Petir"
+   },
+   "ms": {
+    "name": "Ar-Ra’d",
+    "meaning": "Guruh"
+   },
+   "zh": {
+    "meaning": "雷霆"
+   },
+   "th": {
+    "name": "อัรเราะอฺดฺ"
+   }
+  },
+  {
+   "chapter": 14,
+   "ar": {
+    "name": "سُوْرَةُ اِبْرَاهِيْمَ"
+   },
+   "en": {
+    "name": "Ibrahim",
+    "meaning": "Abraham"
+   },
+   "id": {
+    "name": "Ibrahim",
+    "meaning": "Ibrahim"
+   },
+   "ms": {
+    "name": "Ibrahim",
+    "meaning": "Nabi Ibrahim a.s."
+   },
+   "zh": {
+    "meaning": "易卜拉欣"
+   },
+   "th": {
+    "name": "อิบรอฮีม"
+   }
+  },
+  {
+   "chapter": 15,
+   "ar": {
+    "name": "سُوْرَةُ الْحِجْرِ"
+   },
+   "en": {
+    "name": "Al-Hijr",
+    "meaning": "The Rock"
+   },
+   "id": {
+    "name": "Al-Hijr",
+    "meaning": "Kawasan Berbatu, Al-Hijr, Hijrah"
+   },
+   "ms": {
+    "name": "Al-Hijr",
+    "meaning": "Kawasan Berbatu, Al-Hijr"
+   },
+   "zh": {
+    "meaning": "石谷"
+   },
+   "th": {
+    "name": "อัลฮิจรฺ"
+   }
+  },
+  {
+   "chapter": 16,
+   "ar": {
+    "name": "سُوْرَةُ النَّحْلِ"
+   },
+   "en": {
+    "name": "An-Nahl",
+    "meaning": "The Bee"
+   },
+   "id": {
+    "name": "An-Nahl",
+    "meaning": "Lebah"
+   },
+   "ms": {
+    "name": "An-Nahl",
+    "meaning": "Lebah"
+   },
+   "zh": {
+    "meaning": "蜜蜂"
+   },
+   "th": {
+    "name": "อันนะหฺลฺ"
+   }
+  },
+  {
+   "chapter": 17,
+   "ar": {
+    "name": "سُوْرَةُ الإِسۡرَاءِ"
+   },
+   "en": {
+    "name": "Al-Israa",
+    "meaning": "The Night Journey"
+   },
+   "id": {
+    "name": "Al-Isra’",
+    "meaning": "Perjalanan Malam, Bani Israil"
+   },
+   "ms": {
+    "name": "Al-Israa’",
+    "meaning": "Perjalanan Malam"
+   },
+   "zh": {
+    "meaning": "夜行"
+   },
+   "th": {
+    "name": "อัลอิสรออฺ"
+   }
+  },
+  {
+   "chapter": 18,
+   "ar": {
+    "name": "سُوْرَةُ الْكَهْفِ"
+   },
+   "en": {
+    "name": "Al-Kahf",
+    "meaning": "The Cave"
+   },
+   "id": {
+    "name": "Al-Kahfi",
+    "meaning": "Gua"
+   },
+   "ms": {
+    "name": "Al-Kahfi",
+    "meaning": "Gua"
+   },
+   "zh": {
+    "meaning": "山洞"
+   },
+   "th": {
+    "name": "อัลกะฮฺฟฺ"
+   }
+  },
+  {
+   "chapter": 19,
+   "ar": {
+    "name": "سُوْرَةُ مَرْيَمَ"
+   },
+   "en": {
+    "name": "Maryam",
+    "meaning": "Mary"
+   },
+   "id": {
+    "name": "Maryam",
+    "meaning": "Siti Maryam"
+   },
+   "ms": {
+    "name": "Maryam",
+    "meaning": "Siti Maryam"
+   },
+   "zh": {
+    "meaning": "麦尔彦"
+   },
+   "th": {
+    "name": "มัรยัม"
+   }
+  },
+  {
+   "chapter": 20,
+   "ar": {
+    "name": "سُوْرَةُ طٰهٰ"
+   },
+   "en": {
+    "name": "Taa-Haa",
+    "meaning": "Taa-Haa"
+   },
+   "id": {
+    "name": "Ṭaha",
+    "meaning": "Ta Ha"
+   },
+   "ms": {
+    "name": "Taahaa",
+    "meaning": "طه‎, To-Ha"
+   },
+   "zh": {
+    "meaning": "塔哈"
+   },
+   "th": {
+    "name": "ฏอฮา"
+   }
+  },
+  {
+   "chapter": 21,
+   "ar": {
+    "name": "سُوْرَةُ الْاَنْۣبِيَآءِ"
+   },
+   "en": {
+    "name": "Al-Anbiyaa",
+    "meaning": "The Prophets"
+   },
+   "id": {
+    "name": "Al-Anbiya’",
+    "meaning": "Para Nabi"
+   },
+   "ms": {
+    "name": "Al-Anbiyaa’",
+    "meaning": "Para Nabi"
+   },
+   "zh": {
+    "meaning": "众先知"
+   },
+   "th": {
+    "name": "อัลอัมบิยาอฺ"
+   }
+  },
+  {
+   "chapter": 22,
+   "ar": {
+    "name": "سُوْرَةُ الْحَجِّ"
+   },
+   "en": {
+    "name": "Al-Hajj",
+    "meaning": "The Pilgrimage"
+   },
+   "id": {
+    "name": "Al-Hajj",
+    "meaning": "Haji, Perjalanan Suci"
+   },
+   "ms": {
+    "name": "Al-Hajj",
+    "meaning": "Haji"
+   },
+   "zh": {
+    "meaning": "朝觐"
+   },
+   "th": {
+    "name": "อัลฮัจยฺ"
+   }
+  },
+  {
+   "chapter": 23,
+   "ar": {
+    "name": "سُوْرَةُ الْمُؤْمِنُوْنَ"
+   },
+   "en": {
+    "name": "Al-Muminoon",
+    "meaning": "The Believers"
+   },
+   "id": {
+    "name": "Al-Mu’minun",
+    "meaning": "Golongan yang Beriman, Golongan yang Percaya"
+   },
+   "ms": {
+    "name": "Al-Mu’minun",
+    "meaning": "Golongan yang Beriman/Percaya"
+   },
+   "zh": {
+    "meaning": "信士"
+   },
+   "th": {
+    "name": "อัลมุอฺมินูน"
+   }
+  },
+  {
+   "chapter": 24,
+   "ar": {
+    "name": "سُوْرَةُ النُّوْرِ"
+   },
+   "en": {
+    "name": "An-Noor",
+    "meaning": "The Light"
+   },
+   "id": {
+    "name": "An-Nur",
+    "meaning": "Cahaya"
+   },
+   "ms": {
+    "name": "An-Nuur",
+    "meaning": "Cahaya"
+   },
+   "zh": {
+    "meaning": "光明"
+   },
+   "th": {
+    "name": "อันนูรฺ"
+   }
+  },
+  {
+   "chapter": 25,
+   "ar": {
+    "name": "سُوْرَةُ الْفُرْقَانِ"
+   },
+   "en": {
+    "name": "Al-Furqaan",
+    "meaning": "The Criterion"
+   },
+   "id": {
+    "name": "Al-Furqan",
+    "meaning": "Pembeda Kebenaran dan Kebatilan"
+   },
+   "ms": {
+    "name": "Al-Furqaan",
+    "meaning": "Pembeza Kebenaran dan Kebatilan"
+   },
+   "zh": {
+    "meaning": "准则"
+   },
+   "th": {
+    "name": "อัลฟุรกอน"
+   }
+  },
+  {
+   "chapter": 26,
+   "ar": {
+    "name": "سُوْرَةُ الشُّعَرَآءِ"
+   },
+   "en": {
+    "name": "Ash-Shu'araa",
+    "meaning": "The Poets"
+   },
+   "id": {
+    "name": "Asy-Syu’ara",
+    "meaning": "Para Penyair"
+   },
+   "ms": {
+    "name": "Asy-Syu’araa",
+    "meaning": "Para Penyair"
+   },
+   "zh": {
+    "meaning": "众诗人"
+   },
+   "th": {
+    "name": "อัชชุอะรออฺ"
+   }
+  },
+  {
+   "chapter": 27,
+   "ar": {
+    "name": "سُوْرَةُ النَّمْلِ"
+   },
+   "en": {
+    "name": "An-Naml",
+    "meaning": "The Ant"
+   },
+   "id": {
+    "name": "An-Naml",
+    "meaning": "Semut"
+   },
+   "ms": {
+    "name": "An-Naml",
+    "meaning": "Semut"
+   },
+   "zh": {
+    "meaning": "蚂蚁"
+   },
+   "th": {
+    "name": "อันนัมลฺ"
+   }
+  },
+  {
+   "chapter": 28,
+   "ar": {
+    "name": "سُوْرَةُ الْقَصَصِ"
+   },
+   "en": {
+    "name": "Al-Qasas",
+    "meaning": "The Stories"
+   },
+   "id": {
+    "name": "Al-Qasas",
+    "meaning": "Kisah-Kisah, Cerita-Cerita, Narasi"
+   },
+   "ms": {
+    "name": "Al-Qasas",
+    "meaning": "Cerita-cerita"
+   },
+   "zh": {
+    "meaning": "故事"
+   },
+   "th": {
+    "name": "อัลเกาะศ็อศ"
+   }
+  },
+  {
+   "chapter": 29,
+   "ar": {
+    "name": "سُوْرَةُ الْعَنْكَبُوْتِ"
+   },
+   "en": {
+    "name": "Al-Ankaboot",
+    "meaning": "The Spider"
+   },
+   "id": {
+    "name": "Al-‘Ankabut",
+    "meaning": "Laba-laba"
+   },
+   "ms": {
+    "name": "Al-‘Ankabut",
+    "meaning": "Labah-labah"
+   },
+   "zh": {
+    "meaning": "蜘蛛"
+   },
+   "th": {
+    "name": "อัลอังกะบูต"
+   }
+  },
+  {
+   "chapter": 30,
+   "ar": {
+    "name": "سُوْرَةُ الرُّوْمِ"
+   },
+   "en": {
+    "name": "Ar-Room",
+    "meaning": "The Romans"
+   },
+   "id": {
+    "name": "Ar-Rum",
+    "meaning": "Bangsa Romawi, Bizantium, Bangsa Yunani"
+   },
+   "ms": {
+    "name": "Ar-Rum",
+    "meaning": "Masyarakat Rom"
+   },
+   "zh": {
+    "meaning": "罗马人"
+   },
+   "th": {
+    "name": "อัรฺรูม"
+   }
+  },
+  {
+   "chapter": 31,
+   "ar": {
+    "name": "سُوْرَةُ لُقْمَانَ"
+   },
+   "en": {
+    "name": "Luqman",
+    "meaning": "Luqman"
+   },
+   "id": {
+    "name": "Luqman",
+    "meaning": "Keluarga Luqman"
+   },
+   "ms": {
+    "name": "Luqman",
+    "meaning": "Luqman"
+   },
+   "zh": {
+    "meaning": "鲁格曼"
+   },
+   "th": {
+    "name": "ลุกมาน"
+   }
+  },
+  {
+   "chapter": 32,
+   "ar": {
+    "name": "سُوْرَةُ السَّجْدَةِ"
+   },
+   "en": {
+    "name": "As-Sajda",
+    "meaning": "The Prostration"
+   },
+   "id": {
+    "name": "As-Sajdah",
+    "meaning": "Sujud"
+   },
+   "ms": {
+    "name": "As-Sajdah",
+    "meaning": "Sujud"
+   },
+   "zh": {
+    "meaning": "叩头"
+   },
+   "th": {
+    "name": "อัซซัจญดะฮฺ"
+   }
+  },
+  {
+   "chapter": 33,
+   "ar": {
+    "name": "سُوْرَةُ الْاَحْزَابِ"
+   },
+   "en": {
+    "name": "Al-Ahzaab",
+    "meaning": "The Clans"
+   },
+   "id": {
+    "name": "Al-Ahzab",
+    "meaning": "Golongan yang Bersekutu"
+   },
+   "ms": {
+    "name": "Al-Ahzab",
+    "meaning": "Golongan yang Bersekutu"
+   },
+   "zh": {
+    "meaning": "同盟军"
+   },
+   "th": {
+    "name": "อัลอะหฺซาบ"
+   }
+  },
+  {
+   "chapter": 34,
+   "ar": {
+    "name": "سُوْرَةُ سَبَاٍ"
+   },
+   "en": {
+    "name": "Saba",
+    "meaning": "Sheba"
+   },
+   "id": {
+    "name": "Saba’",
+    "meaning": "Kaum Saba’"
+   },
+   "ms": {
+    "name": "Saba’",
+    "meaning": "Kaum Saba’"
+   },
+   "zh": {
+    "meaning": "赛伯邑"
+   },
+   "th": {
+    "name": "สะบะอฺ"
+   }
+  },
+  {
+   "chapter": 35,
+   "ar": {
+    "name": "سُوْرَةُ فَاطِرٍ"
+   },
+   "en": {
+    "name": "Faatir",
+    "meaning": "The Originator"
+   },
+   "id": {
+    "name": "Fatir",
+    "meaning": "Pencipta"
+   },
+   "ms": {
+    "name": "Faatir",
+    "meaning": "Pencipta"
+   },
+   "zh": {
+    "meaning": "创造者"
+   },
+   "th": {
+    "name": "ฟาฏิร"
+   }
+  },
+  {
+   "chapter": 36,
+   "ar": {
+    "name": "سُوْرَةُ يٰسٓ"
+   },
+   "en": {
+    "name": "Yaseen",
+    "meaning": "Yaseen"
+   },
+   "id": {
+    "name": "Yasin",
+    "meaning": "Ya Sin"
+   },
+   "ms": {
+    "name": "Yaasin",
+    "meaning": "Ya Siiin"
+   },
+   "zh": {
+    "meaning": "雅辛"
+   },
+   "th": {
+    "name": "ยาซีน"
+   }
+  },
+  {
+   "chapter": 37,
+   "ar": {
+    "name": "سُوْرَةُ الصَّافَّاتِ"
+   },
+   "en": {
+    "name": "As-Saaffaat",
+    "meaning": "Those drawn up in Ranks"
+   },
+   "id": {
+    "name": "As-Saffat",
+    "meaning": "Yang Berbaris Dengan Teratur, Barisan"
+   },
+   "ms": {
+    "name": "As-Saaffat",
+    "meaning": "Yang Berbaris Dengan Teratur"
+   },
+   "zh": {
+    "meaning": "列班者"
+   },
+   "th": {
+    "name": "อัศศ็อฟฟาต"
+   }
+  },
+  {
+   "chapter": 38,
+   "ar": {
+    "name": "سُوْرَةُ صٓ"
+   },
+   "en": {
+    "name": "Saad",
+    "meaning": "The letter Saad"
+   },
+   "id": {
+    "name": "Ṣad",
+    "meaning": "Sad"
+   },
+   "ms": {
+    "name": "Saad",
+    "meaning": "Sad"
+   },
+   "zh": {
+    "meaning": "萨德"
+   },
+   "th": {
+    "name": "ศอด"
+   }
+  },
+  {
+   "chapter": 39,
+   "ar": {
+    "name": "سُوْرَةُ الزُّمَرِ"
+   },
+   "en": {
+    "name": "Az-Zumar",
+    "meaning": "The Groups"
+   },
+   "id": {
+    "name": "Az-Zumar",
+    "meaning": "Rombongan, Golongan"
+   },
+   "ms": {
+    "name": "Az-Zumar",
+    "meaning": "Rombongan"
+   },
+   "zh": {
+    "meaning": "队伍"
+   },
+   "th": {
+    "name": "อัซซุมัร"
+   }
+  },
+  {
+   "chapter": 40,
+   "ar": {
+    "name": "سُوْرَةُ الْمُؤْمِنِ"
+   },
+   "en": {
+    "name": "Ghafir",
+    "meaning": "The Forgiver"
+   },
+   "id": {
+    "name": "Al-Mu’min, Surah Ghafir",
+    "meaning": "Orang Beriman, Pengampun"
+   },
+   "ms": {
+    "name": "Al-Mu’min/Surah Ghafir",
+    "meaning": "Orang Beriman, Pengampun"
+   },
+   "zh": {
+    "meaning": "赦宥者"
+   },
+   "th": {
+    "name": "ฆอฟิร"
+   }
+  },
+  {
+   "chapter": 41,
+   "ar": {
+    "name": "سُوْرَةُ فُصِّلَتۡ"
+   },
+   "en": {
+    "name": "Fussilat",
+    "meaning": "Explained in detail"
+   },
+   "id": {
+    "name": "Fussilat",
+    "meaning": "Yang Dijelaskan, Yang Diterangkan, Yang Dijelaskan Dengan Rinci"
+   },
+   "ms": {
+    "name": "Fussilat",
+    "meaning": "Dijelaskan"
+   },
+   "zh": {
+    "meaning": "奉绥来特"
+   },
+   "th": {
+    "name": "ฟุศศิลัต"
+   }
+  },
+  {
+   "chapter": 42,
+   "ar": {
+    "name": "سُوْرَةُ الشُّوْرٰي"
+   },
+   "en": {
+    "name": "Ash-Shura",
+    "meaning": "Consultation"
+   },
+   "id": {
+    "name": "Asy-Syura",
+    "meaning": "Musyawarah"
+   },
+   "ms": {
+    "name": "Asy-Syuraa",
+    "meaning": "Permesyuaratan"
+   },
+   "zh": {
+    "meaning": "协商"
+   },
+   "th": {
+    "name": "อัซซูรอ"
+   }
+  },
+  {
+   "chapter": 43,
+   "ar": {
+    "name": "سُوْرَةُ الزُّخْرُفِ"
+   },
+   "en": {
+    "name": "Az-Zukhruf",
+    "meaning": "Ornaments of gold"
+   },
+   "id": {
+    "name": "Az-Zukhruf",
+    "meaning": "Perhiasan, Perhiasan Dari Emas"
+   },
+   "ms": {
+    "name": "Az-Zukhruf",
+    "meaning": "Perhiasan Emas"
+   },
+   "zh": {
+    "meaning": "金饰"
+   },
+   "th": {
+    "name": "อัซซุครุฟ"
+   }
+  },
+  {
+   "chapter": 44,
+   "ar": {
+    "name": "سُوْرَةُ الدُّخَانِ"
+   },
+   "en": {
+    "name": "Ad-Dukhaan",
+    "meaning": "The Smoke"
+   },
+   "id": {
+    "name": "Ad-Dukhan",
+    "meaning": "Asap, Kabut"
+   },
+   "ms": {
+    "name": "Ad-Dukhaan",
+    "meaning": "Asap, kabut"
+   },
+   "zh": {
+    "meaning": "烟雾"
+   },
+   "th": {
+    "name": "อัดดุคอน"
+   }
+  },
+  {
+   "chapter": 45,
+   "ar": {
+    "name": "سُوْرَةُ الْجَاثِيَةِ"
+   },
+   "en": {
+    "name": "Al-Jaathiya",
+    "meaning": "Crouching"
+   },
+   "id": {
+    "name": "Al-Jatsiyah",
+    "meaning": "Yang Berlutut"
+   },
+   "ms": {
+    "name": "Al-Jatsiyah",
+    "meaning": "Yang Berlutut"
+   },
+   "zh": {
+    "meaning": "屈膝"
+   },
+   "th": {
+    "name": "อัลญาซียะอฺ"
+   }
+  },
+  {
+   "chapter": 46,
+   "ar": {
+    "name": "سُوْرَةُ الْاَحْقَافِ"
+   },
+   "en": {
+    "name": "Al-Ahqaf",
+    "meaning": "The Dunes"
+   },
+   "id": {
+    "name": "Al-Ahqaf",
+    "meaning": "Bukit-Bukit Pasir"
+   },
+   "ms": {
+    "name": "Al-Ahqaaf",
+    "meaning": "Bukit-bukit Pasir"
+   },
+   "zh": {
+    "meaning": "沙丘"
+   },
+   "th": {
+    "name": "อัลอะฮฺก็อฟ"
+   }
+  },
+  {
+   "chapter": 47,
+   "ar": {
+    "name": "سُوْرَةُ مُحَمَّدٍ"
+   },
+   "en": {
+    "name": "Muhammad",
+    "meaning": "Muhammad"
+   },
+   "id": {
+    "name": "Muhammad",
+    "meaning": "Muhammad"
+   },
+   "ms": {
+    "name": "Muhammad",
+    "meaning": "Nabi Muhammad SAW"
+   },
+   "zh": {
+    "meaning": "穆罕默德"
+   },
+   "th": {
+    "name": "มุฮัมมัด"
+   }
+  },
+  {
+   "chapter": 48,
+   "ar": {
+    "name": "سُوْرَةُ الْفَتْحِ"
+   },
+   "en": {
+    "name": "Al-Fath",
+    "meaning": "The Victory"
+   },
+   "id": {
+    "name": "Al-Fath",
+    "meaning": "Kemenangan"
+   },
+   "ms": {
+    "name": "Al-Fath",
+    "meaning": "Kemenangan"
+   },
+   "zh": {
+    "meaning": "胜利"
+   },
+   "th": {
+    "name": "อัลฟัตฮฺ"
+   }
+  },
+  {
+   "chapter": 49,
+   "ar": {
+    "name": "سُوْرَةُ الْحُجُراتِ"
+   },
+   "en": {
+    "name": "Al-Hujuraat",
+    "meaning": "The Inner Apartments"
+   },
+   "id": {
+    "name": "Al-Hujurat",
+    "meaning": "Kamar-Kamar, Ruangan"
+   },
+   "ms": {
+    "name": "Al-Hujurat",
+    "meaning": "Bilik-bilik"
+   },
+   "zh": {
+    "meaning": "寝室"
+   },
+   "th": {
+    "name": "อัลหุญร๊อต"
+   }
+  },
+  {
+   "chapter": 50,
+   "ar": {
+    "name": "سُوْرَةُ قٓ"
+   },
+   "en": {
+    "name": "Qaaf",
+    "meaning": "The letter Qaaf"
+   },
+   "id": {
+    "name": "Qaf",
+    "meaning": "Qaf"
+   },
+   "ms": {
+    "name": "Qaf",
+    "meaning": "Qaf"
+   },
+   "zh": {
+    "meaning": "戛弗"
+   },
+   "th": {
+    "name": "ก็อฟ"
+   }
+  },
+  {
+   "chapter": 51,
+   "ar": {
+    "name": "سُوْرَةُ الذَّارِياتِ"
+   },
+   "en": {
+    "name": "Adh-Dhaariyat",
+    "meaning": "The Winnowing Winds"
+   },
+   "id": {
+    "name": "Az-Zariyat",
+    "meaning": "Angin yang Menerbangkan"
+   },
+   "ms": {
+    "name": "Adz-Dzariyaat",
+    "meaning": "Angin yang Menerbangkan"
+   },
+   "zh": {
+    "meaning": "播种者"
+   },
+   "th": {
+    "name": "อัซซาริยาต"
+   }
+  },
+  {
+   "chapter": 52,
+   "ar": {
+    "name": "سُوْرَةُ الطُّوْرِ"
+   },
+   "en": {
+    "name": "At-Tur",
+    "meaning": "The Mount"
+   },
+   "id": {
+    "name": "At-Tur",
+    "meaning": "Gunung, Gunung Sinai"
+   },
+   "ms": {
+    "name": "At-Tur",
+    "meaning": "Gunung"
+   },
+   "zh": {
+    "meaning": "山岳"
+   },
+   "th": {
+    "name": "อัฎฏูร"
+   }
+  },
+  {
+   "chapter": 53,
+   "ar": {
+    "name": "سُوْرَةُ النَّجْمِ"
+   },
+   "en": {
+    "name": "An-Najm",
+    "meaning": "The Star"
+   },
+   "id": {
+    "name": "An-Najm",
+    "meaning": "Bintang"
+   },
+   "ms": {
+    "name": "An-Najm",
+    "meaning": "Bintang"
+   },
+   "zh": {
+    "meaning": "星宿"
+   },
+   "th": {
+    "name": "อันนัจมฺ"
+   }
+  },
+  {
+   "chapter": 54,
+   "ar": {
+    "name": "سُوْرَةُ الْقَمَرِ"
+   },
+   "en": {
+    "name": "Al-Qamar",
+    "meaning": "The Moon"
+   },
+   "id": {
+    "name": "Al-Qamar",
+    "meaning": "Bulan"
+   },
+   "ms": {
+    "name": "Al-Qamar",
+    "meaning": "Bulan"
+   },
+   "zh": {
+    "meaning": "月亮"
+   },
+   "th": {
+    "name": "อัลเกาะมัร"
+   }
+  },
+  {
+   "chapter": 55,
+   "ar": {
+    "name": "سُوْرَةُ الرَّحْمٰنِ"
+   },
+   "en": {
+    "name": "Ar-Rahmaan",
+    "meaning": "The Beneficent"
+   },
+   "id": {
+    "name": "Ar-Rahman",
+    "meaning": "Yang Maha Pemurah, Yang Maha Pengasih"
+   },
+   "ms": {
+    "name": "Ar-Rahman",
+    "meaning": "Yang Maha Pemurah"
+   },
+   "zh": {
+    "meaning": "至仁主"
+   },
+   "th": {
+    "name": "อัรรอหฺมาน"
+   }
+  },
+  {
+   "chapter": 56,
+   "ar": {
+    "name": "سُوْرَةُ الْوَاقِعَةِ"
+   },
+   "en": {
+    "name": "Al-Waaqia",
+    "meaning": "The Inevitable"
+   },
+   "id": {
+    "name": "Al-Waqi’ah",
+    "meaning": "Peristiwa Yang Tak Terelakkan, Peristiwa Besar, Hari Kiamat"
+   },
+   "ms": {
+    "name": "Al-Waqi’ah",
+    "meaning": "Peristiwa yang Tidak Dapat Dielakkan"
+   },
+   "zh": {
+    "meaning": "大事"
+   },
+   "th": {
+    "name": "อัลวากิอะฮฺ"
+   }
+  },
+  {
+   "chapter": 57,
+   "ar": {
+    "name": "سُوْرَةُ الْحَدِيْدِ"
+   },
+   "en": {
+    "name": "Al-Hadid",
+    "meaning": "The Iron"
+   },
+   "id": {
+    "name": "Al-Hadid",
+    "meaning": "Besi"
+   },
+   "ms": {
+    "name": "Al-Hadid",
+    "meaning": "Besi"
+   },
+   "zh": {
+    "meaning": "铁"
+   },
+   "th": {
+    "name": "อัลหะดีด"
+   }
+  },
+  {
+   "chapter": 58,
+   "ar": {
+    "name": "سُوْرَةُ الْمُجَادَلَةِ"
+   },
+   "en": {
+    "name": "Al-Mujaadila",
+    "meaning": "The Pleading Woman"
+   },
+   "id": {
+    "name": "Al-Mujadilah",
+    "meaning": "Wanita yang Mengajukan Gugatan, Zihar"
+   },
+   "ms": {
+    "name": "Al-Mujadilah",
+    "meaning": "Perempuan yang Merayu"
+   },
+   "zh": {
+    "meaning": "辩诉者"
+   },
+   "th": {
+    "name": "อัลมุญาดะละฮฺ"
+   }
+  },
+  {
+   "chapter": 59,
+   "ar": {
+    "name": "سُوْرَةُ الْحَشْرِ"
+   },
+   "en": {
+    "name": "Al-Hashr",
+    "meaning": "The Exile"
+   },
+   "id": {
+    "name": "Al-Hasyr",
+    "meaning": "Pengusiran"
+   },
+   "ms": {
+    "name": "Al-Hasyr",
+    "meaning": "Pengusiran"
+   },
+   "zh": {
+    "meaning": "放逐"
+   },
+   "th": {
+    "name": "อัลหัซรฺ"
+   }
+  },
+  {
+   "chapter": 60,
+   "ar": {
+    "name": "سُوْرَةُ الْمُمْتَحِنَةِ"
+   },
+   "en": {
+    "name": "Al-Mumtahana",
+    "meaning": "She that is to be examined"
+   },
+   "id": {
+    "name": "Al-Mumtahanah",
+    "meaning": "Perempuan yang Diuji"
+   },
+   "ms": {
+    "name": "Al-Mumtahanah",
+    "meaning": "Perempuan yang Diuji"
+   },
+   "zh": {
+    "meaning": "受考验的妇人"
+   },
+   "th": {
+    "name": "อัลมุมตะฮินะฮฺ"
+   }
+  },
+  {
+   "chapter": 61,
+   "ar": {
+    "name": "سُوْرَةُ الصَّفِّ"
+   },
+   "en": {
+    "name": "As-Saff",
+    "meaning": "The Ranks"
+   },
+   "id": {
+    "name": "As-Saff",
+    "meaning": "Barisan"
+   },
+   "ms": {
+    "name": "As-Saff",
+    "meaning": "Barisan"
+   },
+   "zh": {
+    "meaning": "列阵"
+   },
+   "th": {
+    "name": "อัศศ็อฟ"
+   }
+  },
+  {
+   "chapter": 62,
+   "ar": {
+    "name": "سُوْرَةُ الْجُمُعَةِ"
+   },
+   "en": {
+    "name": "Al-Jumu'a",
+    "meaning": "Friday"
+   },
+   "id": {
+    "name": "Al-Jumu'ah",
+    "meaning": "Hari Jumat, Hari Perkumpulan"
+   },
+   "ms": {
+    "name": "Al-Jumua",
+    "meaning": "Hari Jumaat"
+   },
+   "zh": {
+    "meaning": "聚礼"
+   },
+   "th": {
+    "name": "อัลญุมุอะฮฺ"
+   }
+  },
+  {
+   "chapter": 63,
+   "ar": {
+    "name": "سُوْرَةُ الْمُنَافِقُوْنَ"
+   },
+   "en": {
+    "name": "Al-Munaafiqoon",
+    "meaning": "The Hypocrites"
+   },
+   "id": {
+    "name": "Al-Munafiqun",
+    "meaning": "Golongan Munafik, Yang Berbuat Munafik"
+   },
+   "ms": {
+    "name": "Al-Munafiqun",
+    "meaning": "Golongan Munafik"
+   },
+   "zh": {
+    "meaning": "伪信者"
+   },
+   "th": {
+    "name": "อัลมุนาฟิกูน"
+   }
+  },
+  {
+   "chapter": 64,
+   "ar": {
+    "name": "سُوْرَةُ التَّغَابُنِ"
+   },
+   "en": {
+    "name": "At-Taghaabun",
+    "meaning": "Mutual Disillusion"
+   },
+   "id": {
+    "name": "At-Taghabun",
+    "meaning": "Hari Ditampakkannya Kesalahan"
+   },
+   "ms": {
+    "name": "At-Taghabun",
+    "meaning": "Dinampakkan Kesalahan"
+   },
+   "zh": {
+    "meaning": "相欺"
+   },
+   "th": {
+    "name": "อัตตะฆอบุน"
+   }
+  },
+  {
+   "chapter": 65,
+   "ar": {
+    "name": "سُوْرَةُ الطَّلَاقِ"
+   },
+   "en": {
+    "name": "At-Talaaq",
+    "meaning": "Divorce"
+   },
+   "id": {
+    "name": "At-Talaq",
+    "meaning": "Perceraian, Talak"
+   },
+   "ms": {
+    "name": "At-Talaq",
+    "meaning": "Cerai/Talak"
+   },
+   "zh": {
+    "meaning": "离婚"
+   },
+   "th": {
+    "name": "อัฎเฎาะล๊าก"
+   }
+  },
+  {
+   "chapter": 66,
+   "ar": {
+    "name": "سُوْرَةُ التَّحْرِيْمِ"
+   },
+   "en": {
+    "name": "At-Tahrim",
+    "meaning": "The Prohibition"
+   },
+   "id": {
+    "name": "At-Tahrim",
+    "meaning": "Mengharamkan"
+   },
+   "ms": {
+    "name": "At-Tahrim",
+    "meaning": "Mengharamkan"
+   },
+   "zh": {
+    "meaning": "禁戒"
+   },
+   "th": {
+    "name": "อัตตะหฺรีม"
+   }
+  },
+  {
+   "chapter": 67,
+   "ar": {
+    "name": "سُوْرَةُ الْمُلْكِ"
+   },
+   "en": {
+    "name": "Al-Mulk",
+    "meaning": "The Sovereignty"
+   },
+   "id": {
+    "name": "Al-Mulk",
+    "meaning": "Kerajaan, Kekuasaan"
+   },
+   "ms": {
+    "name": "Al-Mulk",
+    "meaning": "Kerajaan"
+   },
+   "zh": {
+    "meaning": "国权"
+   },
+   "th": {
+    "name": "อัลมุลกฺ"
+   }
+  },
+  {
+   "chapter": 68,
+   "ar": {
+    "name": "سُوْرَةُ الْقَلَمِ"
+   },
+   "en": {
+    "name": "Al-Qalam",
+    "meaning": "The Pen"
+   },
+   "id": {
+    "name": "Al-Qalam",
+    "meaning": "Pena"
+   },
+   "ms": {
+    "name": "Al-Qalam",
+    "meaning": "Pena/Kalam"
+   },
+   "zh": {
+    "meaning": "笔"
+   },
+   "th": {
+    "name": "อัลก้อลัม"
+   }
+  },
+  {
+   "chapter": 69,
+   "ar": {
+    "name": "سُوْرَةُ الْحَآقَّةِ"
+   },
+   "en": {
+    "name": "Al-Haaqqa",
+    "meaning": "The Reality"
+   },
+   "id": {
+    "name": "Al-Haqqah",
+    "meaning": "Kenyataan"
+   },
+   "ms": {
+    "name": "Al-Haaqqah",
+    "meaning": "Keadaan Sebenar/Hari Kiamat"
+   },
+   "zh": {
+    "meaning": "真灾"
+   },
+   "th": {
+    "name": "อัลหากเกาะฮฺ"
+   }
+  },
+  {
+   "chapter": 70,
+   "ar": {
+    "name": "سُوْرَةُ الْمَعَارِجِ"
+   },
+   "en": {
+    "name": "Al-Ma'aarij",
+    "meaning": "The Ascending Stairways"
+   },
+   "id": {
+    "name": "Al-Ma'arij",
+    "meaning": "Tempat-tempat Naik"
+   },
+   "ms": {
+    "name": "Al-Ma'arij",
+    "meaning": "Tempat-tempat Naik"
+   },
+   "zh": {
+    "meaning": "天梯"
+   },
+   "th": {
+    "name": "อัลมาอาริจญ์"
+   }
+  },
+  {
+   "chapter": 71,
+   "ar": {
+    "name": "سُوْرَةُ نُوْحٍ"
+   },
+   "en": {
+    "name": "Nooh",
+    "meaning": "Noah"
+   },
+   "id": {
+    "name": "Nūh",
+    "meaning": "Nuh"
+   },
+   "ms": {
+    "name": "Nuh",
+    "meaning": "Nabi Nuh a.s"
+   },
+   "zh": {
+    "meaning": "努哈"
+   },
+   "th": {
+    "name": "นูหฺ"
+   }
+  },
+  {
+   "chapter": 72,
+   "ar": {
+    "name": "سُوْرَةُ الْجِنِّ"
+   },
+   "en": {
+    "name": "Al-Jinn",
+    "meaning": "The Jinn"
+   },
+   "id": {
+    "name": "Al-Jinn",
+    "meaning": "Bangsa Jin"
+   },
+   "ms": {
+    "name": "Al-Jin",
+    "meaning": "Jin"
+   },
+   "zh": {
+    "meaning": "精灵"
+   },
+   "th": {
+    "name": "อัลญิน"
+   }
+  },
+  {
+   "chapter": 73,
+   "ar": {
+    "name": "سُوْرَةُ الْمُزَّمِّلِ"
+   },
+   "en": {
+    "name": "Al-Muzzammil",
+    "meaning": "The Enshrouded One"
+   },
+   "id": {
+    "name": "Al-Muzzammil",
+    "meaning": "Yang Berselimut"
+   },
+   "ms": {
+    "name": "Al-Muzzammil",
+    "meaning": "Yang Berselimut"
+   },
+   "zh": {
+    "meaning": "披衣的人"
+   },
+   "th": {
+    "name": "อัลมุซซัมมิล"
+   }
+  },
+  {
+   "chapter": 74,
+   "ar": {
+    "name": "سُوْرَةُ الْمُدَّثِّرِ"
+   },
+   "en": {
+    "name": "Al-Muddaththir",
+    "meaning": "The Cloaked One"
+   },
+   "id": {
+    "name": "Al-Muddassir",
+    "meaning": "Yang Berselubung"
+   },
+   "ms": {
+    "name": "Al-Muddathir",
+    "meaning": "Yang Berselubung"
+   },
+   "zh": {
+    "meaning": "盖被的人"
+   },
+   "th": {
+    "name": "อัลมุดดัซซิร"
+   }
+  },
+  {
+   "chapter": 75,
+   "ar": {
+    "name": "سُوْرَةُ الْقِيَامَةِ"
+   },
+   "en": {
+    "name": "Al-Qiyaama",
+    "meaning": "The Resurrection"
+   },
+   "id": {
+    "name": "Al-Qiyamah",
+    "meaning": "Hari Kebangkitan, Hari Kiamat"
+   },
+   "ms": {
+    "name": "Al-Qiyamah",
+    "meaning": "Hari Kebangkitan/Kiamat"
+   },
+   "zh": {
+    "meaning": "复活"
+   },
+   "th": {
+    "name": "อัลกิยามะฮฺ"
+   }
+  },
+  {
+   "chapter": 76,
+   "ar": {
+    "name": "سُوْرَةُ الدَّهْرِ"
+   },
+   "en": {
+    "name": "Al-Insaan",
+    "meaning": "Man"
+   },
+   "id": {
+    "name": "Al-Insan",
+    "meaning": "Manusia"
+   },
+   "ms": {
+    "name": "Al-Insan",
+    "meaning": "Manusia"
+   },
+   "zh": {
+    "meaning": "人"
+   },
+   "th": {
+    "name": "อัลอินซาน"
+   }
+  },
+  {
+   "chapter": 77,
+   "ar": {
+    "name": "سُوْرَةُ الْمُرْسَلَاتِ"
+   },
+   "en": {
+    "name": "Al-Mursalaat",
+    "meaning": "The Emissaries"
+   },
+   "id": {
+    "name": "Al-Mursalat",
+    "meaning": "Malaikat yang Diutus"
+   },
+   "ms": {
+    "name": "Al-Mursalat",
+    "meaning": "Malaikat Yang Diutus"
+   },
+   "zh": {
+    "meaning": "天使"
+   },
+   "th": {
+    "name": "อัลมุรซะล้าต"
+   }
+  },
+  {
+   "chapter": 78,
+   "ar": {
+    "name": "سُوْرَةُ النَّبَاِ"
+   },
+   "en": {
+    "name": "An-Naba",
+    "meaning": "The Announcement"
+   },
+   "id": {
+    "name": "An-Naba'",
+    "meaning": "Berita Besar"
+   },
+   "ms": {
+    "name": "An-Naba",
+    "meaning": "Berita Besar"
+   },
+   "zh": {
+    "meaning": "消息"
+   },
+   "th": {
+    "name": "อันนะบะอฺ"
+   }
+  },
+  {
+   "chapter": 79,
+   "ar": {
+    "name": "سُوْرَةُ النَّازِعَاتِ"
+   },
+   "en": {
+    "name": "An-Naazi'aat",
+    "meaning": "Those who drag forth"
+   },
+   "id": {
+    "name": "Surab An-Nazi'at",
+    "meaning": "Malaikat-Malaikat yang Mencabut"
+   },
+   "ms": {
+    "name": "An-Naziat",
+    "meaning": "Malaikat Yang Mencabut"
+   },
+   "zh": {
+    "meaning": "急掣的"
+   },
+   "th": {
+    "name": "อันนาซิอ๊าต"
+   }
+  },
+  {
+   "chapter": 80,
+   "ar": {
+    "name": "سُوْرَةُ عَبَسَ"
+   },
+   "en": {
+    "name": "Abasa",
+    "meaning": "He frowned"
+   },
+   "id": {
+    "name": "'Abasa",
+    "meaning": "(Ia) Bermuka Masam"
+   },
+   "ms": {
+    "name": "Abasa",
+    "meaning": "Dia Bermasam Muka"
+   },
+   "zh": {
+    "meaning": "皱眉"
+   },
+   "th": {
+    "name": "อะบะซะ"
+   }
+  },
+  {
+   "chapter": 81,
+   "ar": {
+    "name": "سُوْرَةُ التَّكْوِيْرِ"
+   },
+   "en": {
+    "name": "At-Takwir",
+    "meaning": "The Overthrowing"
+   },
+   "id": {
+    "name": "At-Takwir",
+    "meaning": "Menggulung"
+   },
+   "ms": {
+    "name": "At-Takwir",
+    "meaning": "Menggulung"
+   },
+   "zh": {
+    "meaning": "黯黮"
+   },
+   "th": {
+    "name": "อัตตักวีร"
+   }
+  },
+  {
+   "chapter": 82,
+   "ar": {
+    "name": "سُوْرَةُ الْاِنْفِطَارِ"
+   },
+   "en": {
+    "name": "Al-Infitaar",
+    "meaning": "The Cleaving"
+   },
+   "id": {
+    "name": "Al-Infitar",
+    "meaning": "Terpecah, Terbelah"
+   },
+   "ms": {
+    "name": "Al-Infitar",
+    "meaning": "Terpecah & Terbelah"
+   },
+   "zh": {
+    "meaning": "破裂"
+   },
+   "th": {
+    "name": "อัลอิมฟิฏอร"
+   }
+  },
+  {
+   "chapter": 83,
+   "ar": {
+    "name": "سُوْرَةُ المُطَفِّفِيْنَ"
+   },
+   "en": {
+    "name": "Al-Mutaffifin",
+    "meaning": "Defrauding"
+   },
+   "id": {
+    "name": "Al-Mutaffifin",
+    "meaning": "Golongan yang Curang"
+   },
+   "ms": {
+    "name": "Al-Mutaffifin",
+    "meaning": "Golongan yang Curang"
+   },
+   "zh": {
+    "meaning": "称量不公"
+   },
+   "th": {
+    "name": "อัลมุฏ็อฟฟิฟีน"
+   }
+  },
+  {
+   "chapter": 84,
+   "ar": {
+    "name": "سُوْرَةُ الاِنْشِقَاقِ"
+   },
+   "en": {
+    "name": "Al-Inshiqaaq",
+    "meaning": "The Splitting Open"
+   },
+   "id": {
+    "name": "Al-Insyiqaq",
+    "meaning": "Terbelah"
+   },
+   "ms": {
+    "name": "Al-Inshiqaq",
+    "meaning": "Terbelah"
+   },
+   "zh": {
+    "meaning": "绽裂"
+   },
+   "th": {
+    "name": "อัลอินชิก๊อก"
+   }
+  },
+  {
+   "chapter": 85,
+   "ar": {
+    "name": "سُوْرَةُ الْبُرُوْجِ"
+   },
+   "en": {
+    "name": "Al-Burooj",
+    "meaning": "The Constellations"
+   },
+   "id": {
+    "name": "Al-Buruj",
+    "meaning": "Gugusan Bintang, Konstelasi"
+   },
+   "ms": {
+    "name": "Al-Buruj",
+    "meaning": "Gugusan Bintang"
+   },
+   "zh": {
+    "meaning": "十二宫"
+   },
+   "th": {
+    "name": "อัลบุรู๊จญ์"
+   }
+  },
+  {
+   "chapter": 86,
+   "ar": {
+    "name": "سُوْرَةُ الطَّارِقِ"
+   },
+   "en": {
+    "name": "At-Taariq",
+    "meaning": "The Morning Star"
+   },
+   "id": {
+    "name": "At-Taariq",
+    "meaning": "Pengunjung Malam, Bintang Pagi, Yang Datang Pada Malam Hari"
+   },
+   "ms": {
+    "name": "At-Tariq",
+    "meaning": "Pengunjung Malam"
+   },
+   "zh": {
+    "meaning": "启明星"
+   },
+   "th": {
+    "name": "อัฏฏอริก"
+   }
+  },
+  {
+   "chapter": 87,
+   "ar": {
+    "name": "سُوْرَةُ الْاَعْلٰي"
+   },
+   "en": {
+    "name": "Al-A'laa",
+    "meaning": "The Most High"
+   },
+   "id": {
+    "name": "Al-A’la",
+    "meaning": "Yang Mahatinggi"
+   },
+   "ms": {
+    "name": "Al-A’laa",
+    "meaning": "Yang Tertinggi"
+   },
+   "zh": {
+    "meaning": "至尊"
+   },
+   "th": {
+    "name": "อัลอะอฺลา"
+   }
+  },
+  {
+   "chapter": 88,
+   "ar": {
+    "name": "سُوْرَةُ الْغَاشِيَةِ"
+   },
+   "en": {
+    "name": "Al-Ghaashiya",
+    "meaning": "The Overwhelming"
+   },
+   "id": {
+    "name": "Al-Ghasyiyah",
+    "meaning": "Peristiwa yang Menggelisahkan, Hari Pembalasan"
+   },
+   "ms": {
+    "name": "Al-Ghashiya",
+    "meaning": "Peristiwa Menggelisahkan/Hari Pembalasan"
+   },
+   "zh": {
+    "meaning": "大灾"
+   },
+   "th": {
+    "name": "อัลฆอซิยะฮฺ"
+   }
+  },
+  {
+   "chapter": 89,
+   "ar": {
+    "name": "سُوْرَةُ الْفَجْرِ"
+   },
+   "en": {
+    "name": "Al-Fajr",
+    "meaning": "The Dawn"
+   },
+   "id": {
+    "name": "Al-Fajr",
+    "meaning": "Fajar"
+   },
+   "ms": {
+    "name": "Al-Fajr",
+    "meaning": "Fajar/Sinar Mentari"
+   },
+   "zh": {
+    "meaning": "黎明"
+   },
+   "th": {
+    "name": "อัลฟัจญรฺ"
+   }
+  },
+  {
+   "chapter": 90,
+   "ar": {
+    "name": "سُوْرَةُ الْبَلَدِ"
+   },
+   "en": {
+    "name": "Al-Balad",
+    "meaning": "The City"
+   },
+   "id": {
+    "name": "Al-Balad",
+    "meaning": "Negeri, Kota"
+   },
+   "ms": {
+    "name": "Al-Balad",
+    "meaning": "Negeri"
+   },
+   "zh": {
+    "meaning": "地方"
+   },
+   "th": {
+    "name": "อัลบะลัด"
+   }
+  },
+  {
+   "chapter": 91,
+   "ar": {
+    "name": "سُوْرَةُ الشَّمْسِ"
+   },
+   "en": {
+    "name": "Ash-Shams",
+    "meaning": "The Sun"
+   },
+   "id": {
+    "name": "Asy-Syams",
+    "meaning": "Matahari"
+   },
+   "ms": {
+    "name": "Asy-Syams",
+    "meaning": "Matahari"
+   },
+   "zh": {
+    "meaning": "太阳"
+   },
+   "th": {
+    "name": "อัชชัมซฺ"
+   }
+  },
+  {
+   "chapter": 92,
+   "ar": {
+    "name": "سُوْرَةُ الَّيْلِ"
+   },
+   "en": {
+    "name": "Al-Lail",
+    "meaning": "The Night"
+   },
+   "id": {
+    "name": "Al-Lail",
+    "meaning": "Malam"
+   },
+   "ms": {
+    "name": "Al-Lail",
+    "meaning": "Malam"
+   },
+   "zh": {
+    "meaning": "黑夜"
+   },
+   "th": {
+    "name": "อัลลัยลฺ"
+   }
+  },
+  {
+   "chapter": 93,
+   "ar": {
+    "name": "سُوْرَةُ الضُّحٰي"
+   },
+   "en": {
+    "name": "Ad-Dhuhaa",
+    "meaning": "The Morning Hours"
+   },
+   "id": {
+    "name": "Ad-Duha",
+    "meaning": "Pagi yang Cemerlang, Matahari Terbit Sepenggal Tangan"
+   },
+   "ms": {
+    "name": "Ad-Dhuha",
+    "meaning": "Pagi yang Cemerlang/Matahari Meninggi"
+   },
+   "zh": {
+    "meaning": "上午"
+   },
+   "th": {
+    "name": "อัฎฎุฮา"
+   }
+  },
+  {
+   "chapter": 94,
+   "ar": {
+    "name": "سُوْرَةُ الشَّرْحِ"
+   },
+   "en": {
+    "name": "Ash-Sharh",
+    "meaning": "The Consolation"
+   },
+   "id": {
+    "name": "Al-Insyirah, Surah As-Syarh",
+    "meaning": "Melapangkan, Kelapangan"
+   },
+   "ms": {
+    "name": "Al-Insyirah",
+    "meaning": "Melapangkan"
+   },
+   "zh": {
+    "meaning": "开拓"
+   },
+   "th": {
+    "name": "อัลอินซิรอฮฺ"
+   }
+  },
+  {
+   "chapter": 95,
+   "ar": {
+    "name": "سُوْرَةُ التِّيْنِ"
+   },
+   "en": {
+    "name": "At-Tin",
+    "meaning": "The Fig"
+   },
+   "id": {
+    "name": "At-Tin",
+    "meaning": "Buah Tin, Pohon Tin"
+   },
+   "ms": {
+    "name": "At-Tin",
+    "meaning": "Buah Tin/Buah Ara"
+   },
+   "zh": {
+    "meaning": "无花果"
+   },
+   "th": {
+    "name": "อัตตีน"
+   }
+  },
+  {
+   "chapter": 96,
+   "ar": {
+    "name": "سُوْرَةُ الْعَلَقِ"
+   },
+   "en": {
+    "name": "Al-Alaq",
+    "meaning": "The Clot"
+   },
+   "id": {
+    "name": "Al-'Alaq",
+    "meaning": "Segumpal Darah, Gumpalan Yang Melekat"
+   },
+   "ms": {
+    "name": "Al-Alaq",
+    "meaning": "Segumpal Darah"
+   },
+   "zh": {
+    "meaning": "血块"
+   },
+   "th": {
+    "name": "อัลอะลัก"
+   }
+  },
+  {
+   "chapter": 97,
+   "ar": {
+    "name": "سُوْرَةُ الْقَدْرِ"
+   },
+   "en": {
+    "name": "Al-Qadr",
+    "meaning": "The Power, Fate"
+   },
+   "id": {
+    "name": "Al-Qadr",
+    "meaning": "Kemuliaan, Malam Kemuliaan"
+   },
+   "ms": {
+    "name": "Al-Qadr",
+    "meaning": "Kemuliaan"
+   },
+   "zh": {
+    "meaning": "高贵"
+   },
+   "th": {
+    "name": "อัลก็อดร"
+   }
+  },
+  {
+   "chapter": 98,
+   "ar": {
+    "name": "سُوْرَةُ الْبَيِّنَةِ"
+   },
+   "en": {
+    "name": "Al-Bayyina",
+    "meaning": "The Evidence"
+   },
+   "id": {
+    "name": "Al-Bayyinah",
+    "meaning": "Bukti Nyata"
+   },
+   "ms": {
+    "name": "Al-Bayyinah",
+    "meaning": "Bukti yang Nyata"
+   },
+   "zh": {
+    "meaning": "明证"
+   },
+   "th": {
+    "name": "อัลบัยยินะฮฺ"
+   }
+  },
+  {
+   "chapter": 99,
+   "ar": {
+    "name": "سُوْرَةُ الزِّلْزَالِ"
+   },
+   "en": {
+    "name": "Az-Zalzala",
+    "meaning": "The Earthquake"
+   },
+   "id": {
+    "name": "Az-Zalzalah",
+    "meaning": "Gempa, Guncangan"
+   },
+   "ms": {
+    "name": "Az-Zalzalah",
+    "meaning": "Gempa, Kegoncangan"
+   },
+   "zh": {
+    "meaning": "地震"
+   },
+   "th": {
+    "name": "อัลซัลซะละฮฺ"
+   }
+  },
+  {
+   "chapter": 100,
+   "ar": {
+    "name": "سُوْرَةُ العٰدِيٰتِ"
+   },
+   "en": {
+    "name": "Al-Aadiyaat",
+    "meaning": "The Chargers"
+   },
+   "id": {
+    "name": "Al-'Adiyat",
+    "meaning": "Kuda Perang yang Berlari Kencang"
+   },
+   "ms": {
+    "name": "Al-Adiyat",
+    "meaning": "Yang Berlari Kencang"
+   },
+   "zh": {
+    "meaning": "奔驰的马队"
+   },
+   "th": {
+    "name": "อัลอาดิยาต"
+   }
+  },
+  {
+   "chapter": 101,
+   "ar": {
+    "name": "سُوْرَةُ الْقَارِعَةِ"
+   },
+   "en": {
+    "name": "Al-Qaari'a",
+    "meaning": "The Calamity"
+   },
+   "id": {
+    "name": "Al-Qari'ah",
+    "meaning": "Hari yang Hingar Bingar, Hari yang Menggoncangkan Hati"
+   },
+   "ms": {
+    "name": "Al-Qaria",
+    "meaning": "Hari Yang Hingar Bingar"
+   },
+   "zh": {
+    "meaning": "大难"
+   },
+   "th": {
+    "name": "อัลกอริอะฮฺ"
+   }
+  },
+  {
+   "chapter": 102,
+   "ar": {
+    "name": "سُوْرَةُ التَّكَاثُرِ"
+   },
+   "en": {
+    "name": "At-Takaathur",
+    "meaning": "Competition"
+   },
+   "id": {
+    "name": "At-Takasur",
+    "meaning": "Bermegah-megahan, Memperbanyak Harta"
+   },
+   "ms": {
+    "name": "At-Takathur",
+    "meaning": "Bermegah-megah"
+   },
+   "zh": {
+    "meaning": "竞赛富庶"
+   },
+   "th": {
+    "name": "อัตตะกาซุร"
+   }
+  },
+  {
+   "chapter": 103,
+   "ar": {
+    "name": "سُوْرَةُ الْعَصْرِ"
+   },
+   "en": {
+    "name": "Al-Asr",
+    "meaning": "The Declining Day, Epoch"
+   },
+   "id": {
+    "name": "Al-'Asr",
+    "meaning": "Masa, Waktu"
+   },
+   "ms": {
+    "name": "Al-Asr",
+    "meaning": "Masa, Waktu"
+   },
+   "zh": {
+    "meaning": "时光"
+   },
+   "th": {
+    "name": "อัลอัศรฺ"
+   }
+  },
+  {
+   "chapter": 104,
+   "ar": {
+    "name": "سُوْرَةُ الْهُمَزَةِ"
+   },
+   "en": {
+    "name": "Al-Humaza",
+    "meaning": "The Traducer"
+   },
+   "id": {
+    "name": "Al-Humazah",
+    "meaning": "Pengumpat"
+   },
+   "ms": {
+    "name": "Al-Humaza",
+    "meaning": "Pengumpat"
+   },
+   "zh": {
+    "meaning": "诽谤者"
+   },
+   "th": {
+    "name": "อัลฮุมะซะฮฺ"
+   }
+  },
+  {
+   "chapter": 105,
+   "ar": {
+    "name": "سُوْرَةُ الْفِيْلِ"
+   },
+   "en": {
+    "name": "Al-Fil",
+    "meaning": "The Elephant"
+   },
+   "id": {
+    "name": "Al-Fil",
+    "meaning": "Gajah"
+   },
+   "ms": {
+    "name": "Al-Fil",
+    "meaning": "Gajah"
+   },
+   "zh": {
+    "meaning": "象"
+   },
+   "th": {
+    "name": "อัลฟีล"
+   }
+  },
+  {
+   "chapter": 106,
+   "ar": {
+    "name": "سُوْرَةُ قُرَيْشٍ"
+   },
+   "en": {
+    "name": "Quraish",
+    "meaning": "Quraysh"
+   },
+   "id": {
+    "name": "Quraisy",
+    "meaning": "Kaum Quraisy"
+   },
+   "ms": {
+    "name": "Quraysh",
+    "meaning": "Kaum Quraisy"
+   },
+   "zh": {
+    "meaning": "古来氏"
+   },
+   "th": {
+    "name": "อัลกุรอยซฺ"
+   }
+  },
+  {
+   "chapter": 107,
+   "ar": {
+    "name": "سُوْرَةُ الْمَاعُوْنِ"
+   },
+   "en": {
+    "name": "Al-Maa'un",
+    "meaning": "Almsgiving"
+   },
+   "id": {
+    "name": "Al-Ma'un",
+    "meaning": "Barangan Berguna"
+   },
+   "ms": {
+    "name": "Al-Ma'un",
+    "meaning": "Barangan Berguna"
+   },
+   "zh": {
+    "meaning": "什物"
+   },
+   "th": {
+    "name": "อัลมาอูน"
+   }
+  },
+  {
+   "chapter": 108,
+   "ar": {
+    "name": "سُوْرَةُ الْكَوْثَرِ"
+   },
+   "en": {
+    "name": "Al-Kawthar",
+    "meaning": "Abundance"
+   },
+   "id": {
+    "name": "Al-Kausar",
+    "meaning": "Sungai Di Surga, Kelimpahan, Nikmat Yang Berlimpah"
+   },
+   "ms": {
+    "name": "Al-Kawthar",
+    "meaning": "Sungai Di Syurga"
+   },
+   "zh": {
+    "meaning": "多福"
+   },
+   "th": {
+    "name": "อัลเกาซัร"
+   }
+  },
+  {
+   "chapter": 109,
+   "ar": {
+    "name": "سُوْرَةُ الْكَافِرُوْنَ"
+   },
+   "en": {
+    "name": "Al-Kaafiroon",
+    "meaning": "The Disbelievers"
+   },
+   "id": {
+    "name": "Al-Kafirun",
+    "meaning": "Golongan Kafir"
+   },
+   "ms": {
+    "name": "Al-Kafirun",
+    "meaning": "Golongan Kafir"
+   },
+   "zh": {
+    "meaning": "不信道的人们"
+   },
+   "th": {
+    "name": "อัลกาฟิรูน"
+   }
+  },
+  {
+   "chapter": 110,
+   "ar": {
+    "name": "سُوْرَةُ النَّصْرِ"
+   },
+   "en": {
+    "name": "An-Nasr",
+    "meaning": "Divine Support"
+   },
+   "id": {
+    "name": "An-Nasr",
+    "meaning": "Pertolongan"
+   },
+   "ms": {
+    "name": "An-Nasr",
+    "meaning": "Pertolongan"
+   },
+   "zh": {
+    "meaning": "援助"
+   },
+   "th": {
+    "name": "อัลนัศรฺ"
+   }
+  },
+  {
+   "chapter": 111,
+   "ar": {
+    "name": "سُوْرَةُ المَسَدِ"
+   },
+   "en": {
+    "name": "Al-Masad",
+    "meaning": "The Palm Fibre"
+   },
+   "id": {
+    "name": "Al-Lahab, Al-Masad",
+    "meaning": "Gejolak Api, Sabut yang Terpilin"
+   },
+   "ms": {
+    "name": "Al-Masadd",
+    "meaning": "Al-Masad: Anyaman Tali, Al-Lahab: Nyalaan Api"
+   },
+   "zh": {
+    "meaning": "火焰"
+   },
+   "th": {
+    "name": "อัลมะซัด"
+   }
+  },
+  {
+   "chapter": 112,
+   "ar": {
+    "name": "سُوْرَةُ الْاِخْلَاصِ"
+   },
+   "en": {
+    "name": "Al-Ikhlaas",
+    "meaning": "Sincerity"
+   },
+   "id": {
+    "name": "Al-Ikhlas",
+    "meaning": "Yang Ikhlas"
+   },
+   "ms": {
+    "name": "Al-Ikhlas",
+    "meaning": "Yang Ikhlas"
+   },
+   "zh": {
+    "meaning": "忠诚"
+   },
+   "th": {
+    "name": "อัลอิคลาส"
+   }
+  },
+  {
+   "chapter": 113,
+   "ar": {
+    "name": "سُوْرَةُ الْفَلَقِ"
+   },
+   "en": {
+    "name": "Al-Falaq",
+    "meaning": "The Dawn"
+   },
+   "id": {
+    "name": "Al-Falaq",
+    "meaning": "Subuh, Dini Hari"
+   },
+   "ms": {
+    "name": "Al-Falaq",
+    "meaning": "Subuh/Dinihari"
+   },
+   "zh": {
+    "meaning": "曙光"
+   },
+   "th": {
+    "name": "อัลฟะลัก"
+   }
+  },
+  {
+   "chapter": 114,
+   "ar": {
+    "name": "سُوْرَةُ النَّاسِ"
+   },
+   "en": {
+    "name": "An-Naas",
+    "meaning": "Mankind"
+   },
+   "id": {
+    "name": "An-Nas",
+    "meaning": "Manusia, Umat Manusia"
+   },
+   "ms": {
+    "name": "An-Nas",
+    "meaning": "Manusia"
+   },
+   "zh": {
+    "meaning": "世人"
+   },
+   "th": {
+    "name": "อันนาส"
+   }
+  }
+ ]
+}

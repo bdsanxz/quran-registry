@@ -1,10 +1,10 @@
 {
   "name": "quran-registry",
-  "tag": "v1.0.0",
+  "tag": "v1.0.1",
   "repository": "https://github.com/bdsanxz/quran-registry",
   "license": "Apache-2.0",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
-  "license_scope": "Apache 2.0 covers quran-registry's own work: packaging, indexes, metadata, tajweed annotations and scripts. The Qur'an text itself is not claimed. Each translation keeps its translator's or publisher's rights: see `terms` in editions.json (`commercial`: false = non-commercial only, \"unknown\" = check the source). Fonts keep their own licenses.",
+  "license_scope": "Apache 2.0 covers quran-registry's own work: packaging, indexes, metadata, tajweed annotations and scripts. The Qur'an text itself is not claimed. Each translation keeps its translator's or publisher's rights: see `terms` in editions.json (`commercial`: false = non-commercial only, \"unknown\" = check the source). Fonts keep their own licenses. surah-names.json takes its id, ms, zh and th values from Wikipedia and is CC BY-SA 4.0.",
   "edition_terms": {
     "tanzil": {
       "commercial": false,
@@ -43,20 +43,21 @@
   },
   "base": {
     "asset": "quran-base.zip",
-    "size": 10424786,
-    "sha256": "71d47bf9ae3d4fb260f74445ed4eeb7adc61dd0605268dd066c3e960a40a6249",
-    "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-base.zip",
+    "size": 10433425,
+    "sha256": "c90667232cebf70590b6c825ede9d742d8515c1009a6a400d5c1e608bc92b5b6",
+    "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-base.zip",
     "tajweed": {
       "asset": "quran-base-tajweed.zip",
-      "size": 11076434,
-      "sha256": "ef68ebe560e872bbe9b343cf68b3582a0969c0dd2af6a6eb1b0730e98c8ee41d",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-base-tajweed.zip"
+      "size": 11084816,
+      "sha256": "d5f87c063c247178418993eb89def87a5b38e9a96a5e84349a7ee38822b357bd",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-base-tajweed.zip"
     },
     "contents": [
       "info.json",
       "editions.json",
       "editions/ara-*.json",
-      "mushaf/madani-15-lines.json"
+      "mushaf/madani-15-lines.json",
+      "surah-names.json"
     ],
     "editions": [
       {
@@ -331,14 +332,14 @@
       "slug": "achinese",
       "code": "ace",
       "asset": "quran-achinese.zip",
-      "size": 650948,
-      "sha256": "3c516c5fbebd5ecfba94e1c76cc77fe80e07005a0282a9a5744f67625568b5d8",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-achinese.zip",
+      "size": 651618,
+      "sha256": "aeae4f668c8085e5009395471550ff2c6a3ff591e5c5cb0a5254d99d05066a94",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-achinese.zip",
       "tajweed": {
         "asset": "quran-achinese-tajweed.zip",
-        "size": 1358744,
-        "sha256": "d6656e6611eb61884f12087966ba98d3589e96cc85e6a27c118df1c4144cdd17",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-achinese-tajweed.zip"
+        "size": 1359157,
+        "sha256": "931062caaefcee68c441d6e4da8260142b1246e360f9ea06a79fe6a68091e468",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-achinese-tajweed.zip"
       },
       "editions": [
         {
@@ -356,14 +357,14 @@
       "slug": "afar",
       "code": "aar",
       "asset": "quran-afar.zip",
-      "size": 695673,
-      "sha256": "ce44a383f244df40c9a592859667826ec8db9fd62cb3782bab988d71de5fb6b8",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-afar.zip",
+      "size": 696343,
+      "sha256": "4d32f7e8c0416b4ee7c16a8bcb05bd054f0911f200933ee8889d56423aeb43fd",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-afar.zip",
       "tajweed": {
         "asset": "quran-afar-tajweed.zip",
-        "size": 1403469,
-        "sha256": "a80c01c52d58526ba432aca701b7c1075f043b62b04782fb377880c2ebd37754",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-afar-tajweed.zip"
+        "size": 1403882,
+        "sha256": "dcc777b88bba6ac53e7a19ab96519e57cb6b96dd5b9e9978ed6c8f31a5963780",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-afar-tajweed.zip"
       },
       "editions": [
         {
@@ -381,14 +382,14 @@
       "slug": "afrikaans",
       "code": "afr",
       "asset": "quran-afrikaans.zip",
-      "size": 592087,
-      "sha256": "5f31dcfabffc24079b42780a328416e0832c5c6339121f8281e6de45783d1da1",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-afrikaans.zip",
+      "size": 592757,
+      "sha256": "a87654b9b2275d142cc1d3b58198c873d1364cdd7d1774b9b104200efcb29fda",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-afrikaans.zip",
       "tajweed": {
         "asset": "quran-afrikaans-tajweed.zip",
-        "size": 1299883,
-        "sha256": "7f0cdd2bb7decf51bbfe824dfb1ef51e9bec59caa49adfa04857f2c4af54464b",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-afrikaans-tajweed.zip"
+        "size": 1300296,
+        "sha256": "8b207c967d3d1c5f600dce95a0fa1b2030f7c03f8faf6990b2ca177c3f493e19",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-afrikaans-tajweed.zip"
       },
       "editions": [
         {
@@ -406,14 +407,14 @@
       "slug": "albanian",
       "code": "sqi",
       "asset": "quran-albanian.zip",
-      "size": 3495499,
-      "sha256": "fa6f76866a971a0344372a18ed8a995184eb7d5c15400b7f9469100bc612cf62",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-albanian.zip",
+      "size": 3496169,
+      "sha256": "2424c26af10461ab1fc4dd4a191a5e4ed8feade258945a6d71dda68887d05b45",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-albanian.zip",
       "tajweed": {
         "asset": "quran-albanian-tajweed.zip",
-        "size": 4203295,
-        "sha256": "fa08e1b807caf983e6ed047a9e15c4bda479048cb8c6081ab9fd549483b2ef9b",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-albanian-tajweed.zip"
+        "size": 4203708,
+        "sha256": "c45a347dd65753fc439b24f3c2975985f4f9b747f1e680416e45b8c6ea08c6a0",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-albanian-tajweed.zip"
       },
       "editions": [
         {
@@ -503,14 +504,14 @@
       "slug": "amharic",
       "code": "amh",
       "asset": "quran-amharic.zip",
-      "size": 1268022,
-      "sha256": "d569b733d431c75b3ea663e61fdc87a0bfe7a84dbcab6ef0a2a7e6df5a75546a",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-amharic.zip",
+      "size": 1268692,
+      "sha256": "45778dcee50f1875eed710ce93b79725f6e4f3c8ca79ef54eabbe23ef090391d",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-amharic.zip",
       "tajweed": {
         "asset": "quran-amharic-tajweed.zip",
-        "size": 1975818,
-        "sha256": "cc01d88c6c9e8f2d2d48ab1ce3eaf8ee0cdf65e2b472c9bf898a4be7cd6e18ed",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-amharic-tajweed.zip"
+        "size": 1976231,
+        "sha256": "212697d29b3ae9b4a2a38073adee310e0617e8b2b203f01c836c22183fa1542f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-amharic-tajweed.zip"
       },
       "editions": [
         {
@@ -544,14 +545,14 @@
       "slug": "assamese",
       "code": "asm",
       "asset": "quran-assamese.zip",
-      "size": 1363942,
-      "sha256": "0d3350cf4b967e23ed4d5725c5afbd81733a439681069bd71ef04c86ec95c7c4",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-assamese.zip",
+      "size": 1364612,
+      "sha256": "a16b5f8bc50e183457182730b00f91f181a872f342a09bf8abcc1e45b49868b7",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-assamese.zip",
       "tajweed": {
         "asset": "quran-assamese-tajweed.zip",
-        "size": 2071738,
-        "sha256": "87f2ea6b5a472e00cc499b7e4d252f7eac65b24995f61a2cefe9d89353575040",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-assamese-tajweed.zip"
+        "size": 2072151,
+        "sha256": "db74325824920162206adb29a4a92362ca1b782bc0b6c827ef85d8c6c96a365c",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-assamese-tajweed.zip"
       },
       "editions": [
         {
@@ -585,14 +586,14 @@
       "slug": "azerbaijani",
       "code": "aze",
       "asset": "quran-azerbaijani.zip",
-      "size": 2500526,
-      "sha256": "4feb96ea32b01b37dc0b80d7545132d03640b870b9c4508ffdfe2c291afe22d7",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-azerbaijani.zip",
+      "size": 2501196,
+      "sha256": "4d7b331c84f7ad061b84b84c4a503fcb3956aa43209a29d91a47015b5cefaa4c",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-azerbaijani.zip",
       "tajweed": {
         "asset": "quran-azerbaijani-tajweed.zip",
-        "size": 3208322,
-        "sha256": "e576b1511d933c19620ced0260f7f9a853ef90433d4a5145428c789d247f3de8",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-azerbaijani-tajweed.zip"
+        "size": 3208735,
+        "sha256": "d0477d0e493449898ec7c5ed2aa180540cfae94fec1570db54990a4eac11992e",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-azerbaijani-tajweed.zip"
       },
       "editions": [
         {
@@ -650,14 +651,14 @@
       "slug": "bambara",
       "code": "bam",
       "asset": "quran-bambara.zip",
-      "size": 1337854,
-      "sha256": "c9c0bfa1ce7bc84ec1728ed1a821a77f17de367f6f9f376ee01f7b0253a5fa06",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bambara.zip",
+      "size": 1338524,
+      "sha256": "aecacd92168bd6019d522a40dea9ca396cd76b13b18f0a388da75f304a99c8ec",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-bambara.zip",
       "tajweed": {
         "asset": "quran-bambara-tajweed.zip",
-        "size": 2045650,
-        "sha256": "a43f583d875652949a24d9d2f98921dc9e5b1d8a11d65ede3ff868ac7a7b30b6",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bambara-tajweed.zip"
+        "size": 2046063,
+        "sha256": "6c4c863406c6fefc62dd9a56600c28affed011dde1260c3d0395b3d0b804746f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-bambara-tajweed.zip"
       },
       "editions": [
         {
@@ -691,14 +692,14 @@
       "slug": "bengali",
       "code": "ben",
       "asset": "quran-bengali.zip",
-      "size": 3442642,
-      "sha256": "e02e1c6496a95e56fe0d0f02375bce32c53fcafa1645772043195a96c2909762",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bengali.zip",
+      "size": 3443312,
+      "sha256": "5a21cfd68293e0ebf3b4f5070b4297d3c04908dc47895011819ee330cb688488",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-bengali.zip",
       "tajweed": {
         "asset": "quran-bengali-tajweed.zip",
-        "size": 4150438,
-        "sha256": "1de3471cd8bf69af0d3ed6c3bb5b5db46afa4da13da7c0f18d0dad53dd954c52",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bengali-tajweed.zip"
+        "size": 4150851,
+        "sha256": "f14e284e70589470f09225684c38a77345e2b01078271a4684357263e1bbbeb4",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-bengali-tajweed.zip"
       },
       "editions": [
         {
@@ -780,14 +781,14 @@
       "slug": "berber",
       "code": "ber",
       "asset": "quran-berber.zip",
-      "size": 776748,
-      "sha256": "d50b23ebabf2fe887f9d01b6856dd12fe8cd01e51fa54ee6e1a2087ccb2c272a",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-berber.zip",
+      "size": 777418,
+      "sha256": "57f0da9fcd456a0d15abdc046784af4a96ac7ea53240668759b337c4396fd9bb",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-berber.zip",
       "tajweed": {
         "asset": "quran-berber-tajweed.zip",
-        "size": 1484544,
-        "sha256": "3cc4b863ef094c3df740e5ae13de2f39208afc7303340bc25e69d0eab48f8154",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-berber-tajweed.zip"
+        "size": 1484957,
+        "sha256": "0848b83f243713bf370112b7fd56ebbb2470165d47540740f96069802c859c36",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-berber-tajweed.zip"
       },
       "editions": [
         {
@@ -813,14 +814,14 @@
       "slug": "bosnian",
       "code": "bos",
       "asset": "quran-bosnian.zip",
-      "size": 3394788,
-      "sha256": "e2dd7f2446a01defc3372dbc190aca892d45f2e8c6b34da507e0fec607f9e7e8",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bosnian.zip",
+      "size": 3395458,
+      "sha256": "94f7dab8833e4edcbd003517aca110885bdda1c53c78e62ff926e20de06a2339",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-bosnian.zip",
       "tajweed": {
         "asset": "quran-bosnian-tajweed.zip",
-        "size": 4102584,
-        "sha256": "f9ef7f66207e649b58d9a8bf0915e55fa981d9e03206b52c3ad9e7f22f13aac4",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bosnian-tajweed.zip"
+        "size": 4102997,
+        "sha256": "e66c58ad87c0a7878750b4d8008ec7ed0b05b1066981b7142bf1f55e1402060f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-bosnian-tajweed.zip"
       },
       "editions": [
         {
@@ -918,14 +919,14 @@
       "slug": "bulgarian",
       "code": "bul",
       "asset": "quran-bulgarian.zip",
-      "size": 1143866,
-      "sha256": "c7cbef68a97913d22dca2a06bf481cc2fd00176a620ca482719c8dbd8af7dad6",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bulgarian.zip",
+      "size": 1144536,
+      "sha256": "b1451ba939c7a2593c53bf97bd7ce758eff359c9fcfb1d39c10ce1e9e6d8ba46",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-bulgarian.zip",
       "tajweed": {
         "asset": "quran-bulgarian-tajweed.zip",
-        "size": 1851662,
-        "sha256": "8a06e33aaa721aaf5bf8a4b115a14d575dfe29faa38990bfaf3fdecc38644adb",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-bulgarian-tajweed.zip"
+        "size": 1852075,
+        "sha256": "6ab3b2736666ccbe487866aafd09ef8a032f54f0e2141bc97a9ebc681dbb2fc5",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-bulgarian-tajweed.zip"
       },
       "editions": [
         {
@@ -959,14 +960,14 @@
       "slug": "burmese",
       "code": "mya",
       "asset": "quran-burmese.zip",
-      "size": 3060463,
-      "sha256": "471d5a723a51ef745bc66c0815e1f826ea54e3c8838fd49b7aa3006a40e854af",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-burmese.zip",
+      "size": 3061133,
+      "sha256": "2ef6295ead1ee55d9cefcc737b8a9fe5618aadbadc979553c8ebf16c2cc65f33",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-burmese.zip",
       "tajweed": {
         "asset": "quran-burmese-tajweed.zip",
-        "size": 3768259,
-        "sha256": "bbaab3e7dd81fdc321fe9a86342225d97dc8dc905da179cbeb40408211770bac",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-burmese-tajweed.zip"
+        "size": 3768672,
+        "sha256": "ec419526fb39d5e6b1016285f174b73e08b02da96976b3e633a7aead1f41c6fc",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-burmese-tajweed.zip"
       },
       "editions": [
         {
@@ -1008,14 +1009,14 @@
       "slug": "catalan",
       "code": "cat",
       "asset": "quran-catalan.zip",
-      "size": 848450,
-      "sha256": "609df077eb882fa7e94cc7dc17120f4d13e70bff1ff4b47e59382ad546c33e75",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-catalan.zip",
+      "size": 849120,
+      "sha256": "a91ed821149abad6dd859b40dcf969fd7ce49486aec286a29bfb43f48cd31403",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-catalan.zip",
       "tajweed": {
         "asset": "quran-catalan-tajweed.zip",
-        "size": 1556246,
-        "sha256": "f6fe5eb1ba64d4ba383078d75d7f50a1082e86a87f9d991228e177c1cda8caee",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-catalan-tajweed.zip"
+        "size": 1556659,
+        "sha256": "b2f04813de0edf6575d2673af52f32451c5a40381a4124d6f65d29c511e919fe",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-catalan-tajweed.zip"
       },
       "editions": [
         {
@@ -1041,14 +1042,14 @@
       "slug": "chichewa",
       "code": "nya",
       "asset": "quran-chichewa.zip",
-      "size": 935822,
-      "sha256": "87a2c2bd6e80a9a546c74e2e42d2d84abe82cf604163321b515c9f1fddbc58db",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chichewa.zip",
+      "size": 936492,
+      "sha256": "3a1353b790316ce394b425fae28cadaeb662317157ce30882ea773d8bc3fc1df",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-chichewa.zip",
       "tajweed": {
         "asset": "quran-chichewa-tajweed.zip",
-        "size": 1643618,
-        "sha256": "3f0278722909f8d9aa1727a1c621a142676ed0115a724e467693803a4d8c483c",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chichewa-tajweed.zip"
+        "size": 1644031,
+        "sha256": "de464e43e84185a300649f4a469f77ce7d9997d16bcc0db6a21b3ea62cdf2c14",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-chichewa-tajweed.zip"
       },
       "editions": [
         {
@@ -1074,14 +1075,14 @@
       "slug": "chinese-simplified",
       "code": "zho",
       "asset": "quran-chinese-simplified.zip",
-      "size": 2908829,
-      "sha256": "c9926f1b5c46171e399da180b5f6ffbf2c8180358ac77098ee1aecdfccf69e95",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chinese-simplified.zip",
+      "size": 2909499,
+      "sha256": "19908eb99d400a3d0ebd571f338e186481feb705852e1348f829ff2f5ce6337d",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-chinese-simplified.zip",
       "tajweed": {
         "asset": "quran-chinese-simplified-tajweed.zip",
-        "size": 3616625,
-        "sha256": "03a6f1d2332a6d5f356045c147e828f783811e03cd991fcc8c73315a6c2dc92c",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chinese-simplified-tajweed.zip"
+        "size": 3617038,
+        "sha256": "decff7058259241fd0208f5f80c79215fe50c429a15ad0bd27cb4e105d284f04",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-chinese-simplified-tajweed.zip"
       },
       "editions": [
         {
@@ -1163,14 +1164,14 @@
       "slug": "chinese-traditional",
       "code": "zho",
       "asset": "quran-chinese-traditional.zip",
-      "size": 1996738,
-      "sha256": "ceab191520b4481282cb6b229ef747472fd5640833311737b282f558bc07fdf4",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chinese-traditional.zip",
+      "size": 1997408,
+      "sha256": "128139a9e2ec645f1e1fd68a1c36cf05b4a776062e9deb1a9585e8c8225f8b12",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-chinese-traditional.zip",
       "tajweed": {
         "asset": "quran-chinese-traditional-tajweed.zip",
-        "size": 2704534,
-        "sha256": "8794e4b68994d3509f19af08bce523a05bc8286797e5cd1e6ceccc575e7d1944",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-chinese-traditional-tajweed.zip"
+        "size": 2704947,
+        "sha256": "8feffacd28bb582a65ac9dad423628a952267a5765030acc27145c3bacb0b7dd",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-chinese-traditional-tajweed.zip"
       },
       "editions": [
         {
@@ -1228,14 +1229,14 @@
       "slug": "croatian",
       "code": "hrv",
       "asset": "quran-croatian.zip",
-      "size": 833181,
-      "sha256": "cfa446260b91d589d1a3bf31d70734395cc1df7f6336f74a04ef9f4e67cb7c54",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-croatian.zip",
+      "size": 833851,
+      "sha256": "f7b88c4f770f6f977071a5e970273be66e97e4b063508bc53e623ad01e579123",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-croatian.zip",
       "tajweed": {
         "asset": "quran-croatian-tajweed.zip",
-        "size": 1540977,
-        "sha256": "78e3c0d1997d8d1103873bc9c4145371aea1b0313018b5fd93afd5520b97586f",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-croatian-tajweed.zip"
+        "size": 1541390,
+        "sha256": "bbdbbb6d86392be800813d4a2f6fb8b1fa853c2a7ceefef99e739325c9d539bb",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-croatian-tajweed.zip"
       },
       "editions": [
         {
@@ -1261,14 +1262,14 @@
       "slug": "czech",
       "code": "ces",
       "asset": "quran-czech.zip",
-      "size": 2029553,
-      "sha256": "ada3fdad1619f582bef6186e1432beba3ce5faa86962c58da84cc8349fd4bc31",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-czech.zip",
+      "size": 2030223,
+      "sha256": "7ac5a57ead7e6455f7f2bd53009281eace53adf869a70c9de2fc82e8d15cf108",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-czech.zip",
       "tajweed": {
         "asset": "quran-czech-tajweed.zip",
-        "size": 2737349,
-        "sha256": "b00920347b538b198bace2cf0d29cbfca3a1249ccfb0fd559922fca5b5b361ec",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-czech-tajweed.zip"
+        "size": 2737762,
+        "sha256": "5839c15c286a4881bf4594deaacde6fc756b3de0a452b58d09f309d4e507ad0d",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-czech-tajweed.zip"
       },
       "editions": [
         {
@@ -1326,14 +1327,14 @@
       "slug": "dagbani",
       "code": "dag",
       "asset": "quran-dagbani.zip",
-      "size": 612501,
-      "sha256": "630d433c95d666a99526f743cfa867d3be8a42ad1abc4762cf76e5f3246e1c22",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dagbani.zip",
+      "size": 613171,
+      "sha256": "eccd6faf00ddca4f9b30a9b4e90a17fad17ff88632f0527f6cd410366f0e9673",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-dagbani.zip",
       "tajweed": {
         "asset": "quran-dagbani-tajweed.zip",
-        "size": 1320297,
-        "sha256": "8a4a3a8ab8c09c7ee48db32041a20c294307e2a429f49220df9772fffb4b6f38",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dagbani-tajweed.zip"
+        "size": 1320710,
+        "sha256": "7511bdcf120b902f0b8f607703f2658bf8ef4b9bbdd80f6f0e78421052bb20ab",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-dagbani-tajweed.zip"
       },
       "editions": [
         {
@@ -1351,14 +1352,14 @@
       "slug": "danish",
       "code": "dan",
       "asset": "quran-danish.zip",
-      "size": 848203,
-      "sha256": "1f7247e3cc8012c13290f07f5e8ec33aacc162cd927dbb73dd95ffbcf27032b6",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-danish.zip",
+      "size": 848873,
+      "sha256": "ff6f6467cb31c17446444eb6b5c87e5e4eee0ebeff2c0e307e344b69ea816838",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-danish.zip",
       "tajweed": {
         "asset": "quran-danish-tajweed.zip",
-        "size": 1555999,
-        "sha256": "e154f406cab47509b9fdcc3051a0a8ba738f2091ddd057e23cc3b7c1c8aa1b22",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-danish-tajweed.zip"
+        "size": 1556412,
+        "sha256": "79194b677a696608cda630bac1ee09a1b491489d400cf7488faea3dbe30d90af",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-danish-tajweed.zip"
       },
       "editions": [
         {
@@ -1384,14 +1385,14 @@
       "slug": "dari",
       "code": "prs",
       "asset": "quran-dari.zip",
-      "size": 662210,
-      "sha256": "aba9caba823d6c5192de0bf2bea8974116b7929c9cb5aedadd3ef6c260f90707",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dari.zip",
+      "size": 662880,
+      "sha256": "c4cc95df9295f9906e13f6be3f2b1430438d0f40a1f53206d2c925ca30e9473a",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-dari.zip",
       "tajweed": {
         "asset": "quran-dari-tajweed.zip",
-        "size": 1370006,
-        "sha256": "24957875eeeb715745b96ac2e88a9f073ff214092c0260116ba66afafbf58bde",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dari-tajweed.zip"
+        "size": 1370419,
+        "sha256": "20f3905564ebbb718c0dccb14992b705b8aed0b7d793bd92d526e9e992e84a10",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-dari-tajweed.zip"
       },
       "editions": [
         {
@@ -1409,14 +1410,14 @@
       "slug": "divehi",
       "code": "div",
       "asset": "quran-divehi.zip",
-      "size": 731903,
-      "sha256": "9bce83cd70a137aff1d95ebe42cbd0314fd7d76574d237c2410679fe2c383c8e",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-divehi.zip",
+      "size": 732573,
+      "sha256": "e094e9999c4a80f02e9356ef223d8c53103b647844386084f5d1d7213aa4285b",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-divehi.zip",
       "tajweed": {
         "asset": "quran-divehi-tajweed.zip",
-        "size": 1439699,
-        "sha256": "0447cb5add93916869c66912c38c8eefc9e1b892026dde544aae46ea6a61c0bd",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-divehi-tajweed.zip"
+        "size": 1440112,
+        "sha256": "dfb1f7b0ccc81035a0bba27a948c3cb39debc8c677fa415313d46ae761382424",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-divehi-tajweed.zip"
       },
       "editions": [
         {
@@ -1434,14 +1435,14 @@
       "slug": "dutch",
       "code": "nld",
       "asset": "quran-dutch.zip",
-      "size": 1540894,
-      "sha256": "825c62b4718ac363a06e4a6311ca952bc9df060b5a2e61c89599d2b1ec432b94",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dutch.zip",
+      "size": 1541564,
+      "sha256": "c1ba4589e12f2330cca50e918bffa5511b7228ccaf439928df366d55dbbcae6f",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-dutch.zip",
       "tajweed": {
         "asset": "quran-dutch-tajweed.zip",
-        "size": 2248690,
-        "sha256": "ecad437c90eac230d726d573cce668e4343767c32158cac568e145e000c60c21",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-dutch-tajweed.zip"
+        "size": 2249103,
+        "sha256": "07e56a5db95af084abfa2507211c397c238fb425bb73b393317d2138780ae46b",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-dutch-tajweed.zip"
       },
       "editions": [
         {
@@ -1483,14 +1484,14 @@
       "slug": "english",
       "code": "eng",
       "asset": "quran-english.zip",
-      "size": 16740690,
-      "sha256": "9ed53d431f5904e689e74312b84a1c32cfabb58c21b8507a153c5bbb59614876",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-english.zip",
+      "size": 16741360,
+      "sha256": "b405b8ab2f4b3d2534d4d59f97c30e58f0318fb584d25f78752fbdad849df4d5",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-english.zip",
       "tajweed": {
         "asset": "quran-english-tajweed.zip",
-        "size": 17448486,
-        "sha256": "18d6287135dc3dc40343254a0a2bacd68204af96fd7418f8a9f2a9a2a4df0595",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-english-tajweed.zip"
+        "size": 17448899,
+        "sha256": "10d252a9830f0a0bb62b378bc5ef61ca45bd957918f673140974ba921003f235",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-english-tajweed.zip"
       },
       "editions": [
         {
@@ -1916,14 +1917,14 @@
       "slug": "esperanto",
       "code": "epo",
       "asset": "quran-esperanto.zip",
-      "size": 519671,
-      "sha256": "2536ee972f268d0d4757d7c04746660d3083962c82751d05a7ea869b9f87c1c6",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-esperanto.zip",
+      "size": 520341,
+      "sha256": "329c34912df1790466191b50f434873d80ae4359a6644ec432ce82d20a47cdb1",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-esperanto.zip",
       "tajweed": {
         "asset": "quran-esperanto-tajweed.zip",
-        "size": 1227467,
-        "sha256": "4cca4640884b19e56f6d87526407642c597dd776e7292fa41d2928707128ea5d",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-esperanto-tajweed.zip"
+        "size": 1227880,
+        "sha256": "17c4c3a6b0b7ad976a9e97ba78604ade2da727203608b97f12310a2905838f16",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-esperanto-tajweed.zip"
       },
       "editions": [
         {
@@ -1941,14 +1942,14 @@
       "slug": "filipino",
       "code": "fil",
       "asset": "quran-filipino.zip",
-      "size": 1010135,
-      "sha256": "c681c65b8e32febb306a534382b273915f4f0d8148e64f3ce50a8ed1058fc89a",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-filipino.zip",
+      "size": 1010805,
+      "sha256": "7819c17e4c9f136e2a742a56cc3850f43802a3d6f7d5439f4dff66825ad0ec6d",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-filipino.zip",
       "tajweed": {
         "asset": "quran-filipino-tajweed.zip",
-        "size": 1717931,
-        "sha256": "985399493750c615278ac9b0755695daab81108f17669b25de6889738bb7b8ab",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-filipino-tajweed.zip"
+        "size": 1718344,
+        "sha256": "8d76b875246d8e3476ae7e47588163cd363a539bf70f5796d5783df841a28325",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-filipino-tajweed.zip"
       },
       "editions": [
         {
@@ -1974,14 +1975,14 @@
       "slug": "finnish",
       "code": "fin",
       "asset": "quran-finnish.zip",
-      "size": 951975,
-      "sha256": "fde146b1802bdeab5de5af44c4cebbaf4ca9adb2e196ea990324dcdcdb80a4d3",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-finnish.zip",
+      "size": 952645,
+      "sha256": "b367fad1f9124e10e4778b40a3d63e32ad714345f9703263bc36c348248cbcfa",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-finnish.zip",
       "tajweed": {
         "asset": "quran-finnish-tajweed.zip",
-        "size": 1659771,
-        "sha256": "4e1800979308488c7f1ab40b01d6424fca75c91e732ccc8eaa0d2fa0a7ecc5a0",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-finnish-tajweed.zip"
+        "size": 1660184,
+        "sha256": "bff579b03df3ebd14c0ce0fbc4967bd47159c269774f8a5f63acced8f7d2cd3f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-finnish-tajweed.zip"
       },
       "editions": [
         {
@@ -2007,14 +2008,14 @@
       "slug": "french",
       "code": "fra",
       "asset": "quran-french.zip",
-      "size": 3707394,
-      "sha256": "1a15052922740958bb26041b8487c5599b9fe5a6a68d623dc2e5dcb10b3abdb7",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-french.zip",
+      "size": 3708064,
+      "sha256": "759a0013f60a781a9cecb75b60f4aac88658effe92d7c5d8c10cd6c4d38b2950",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-french.zip",
       "tajweed": {
         "asset": "quran-french-tajweed.zip",
-        "size": 4415190,
-        "sha256": "80611a40965075695290dc02cd5f0966f519c39b3b72c58198877827b1f33f4e",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-french-tajweed.zip"
+        "size": 4415603,
+        "sha256": "c9047fc8eca99cb7a89cf45adeba82afb357384d5f923650d44e28cca8f5433a",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-french-tajweed.zip"
       },
       "editions": [
         {
@@ -2104,14 +2105,14 @@
       "slug": "fulah",
       "code": "ful",
       "asset": "quran-fulah.zip",
-      "size": 571026,
-      "sha256": "6454c0f3782791d7eec8946c36dd6307b87b2c84e3ebbcf6f1f75842acb4bf82",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-fulah.zip",
+      "size": 571696,
+      "sha256": "c6db576347b055bcac28b4c445b96b3ce06a59df0d9b9a0173c6cc4b51c038b3",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-fulah.zip",
       "tajweed": {
         "asset": "quran-fulah-tajweed.zip",
-        "size": 1278822,
-        "sha256": "35fae6a779b55d46ca2876d8ba10250efffc29390265459cae91645bd4af29f8",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-fulah-tajweed.zip"
+        "size": 1279235,
+        "sha256": "3c8bdfa829ff61e4c282e82eb9e21fa351b0bc164d96cb5ddb24f7676f47d160",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-fulah-tajweed.zip"
       },
       "editions": [
         {
@@ -2129,14 +2130,14 @@
       "slug": "ganda",
       "code": "lug",
       "asset": "quran-ganda.zip",
-      "size": 611559,
-      "sha256": "4215516225deb243ea5389988afcccc776196ff87d366a08b2984ec35493e523",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-ganda.zip",
+      "size": 612229,
+      "sha256": "7f1fe9b4c038c4ce67b9a589c49f8960cc0764851bef0d0eac28b12176bfc385",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-ganda.zip",
       "tajweed": {
         "asset": "quran-ganda-tajweed.zip",
-        "size": 1319355,
-        "sha256": "cbab02cd39eeba75ee22968dde5641bb798a58a4c8dfe8cffa2dbec1dd598d1e",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-ganda-tajweed.zip"
+        "size": 1319768,
+        "sha256": "ec516d916bb3528848362e68a0acfa7e6d2c1467a057d2808f93fafbfa4580b4",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-ganda-tajweed.zip"
       },
       "editions": [
         {
@@ -2154,14 +2155,14 @@
       "slug": "german",
       "code": "deu",
       "asset": "quran-german.zip",
-      "size": 3511328,
-      "sha256": "d622f2fe882d4444053103bee9d706a0a3a27136865e0861724606ba5086fbea",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-german.zip",
+      "size": 3511998,
+      "sha256": "5f7453d8038adf8e64ada0a33a8ae0ea6aacf9eed5168b6c6fd5dd2a9e002f2a",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-german.zip",
       "tajweed": {
         "asset": "quran-german-tajweed.zip",
-        "size": 4219124,
-        "sha256": "ce9df70563c7898c30b7646cfeb7828fc17b158bf30bd3c2f2601163b40fb080",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-german-tajweed.zip"
+        "size": 4219537,
+        "sha256": "5b98eaa6d6265e1055ca2b26e96a1737f537caa017ba72784175ef75fdec253a",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-german-tajweed.zip"
       },
       "editions": [
         {
@@ -2251,14 +2252,14 @@
       "slug": "gujarati",
       "code": "guj",
       "asset": "quran-gujarati.zip",
-      "size": 1323651,
-      "sha256": "d0eb816b84ba903a8c86a1ab98d8470e67db36d21394d37fc34317e547b244d8",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-gujarati.zip",
+      "size": 1324321,
+      "sha256": "7bd82d31133ec23348097aefe3a560f864736ea24b265d708ce0bbb73344bee0",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-gujarati.zip",
       "tajweed": {
         "asset": "quran-gujarati-tajweed.zip",
-        "size": 2031447,
-        "sha256": "5da08dd3eac94098d2b6c3f4f06db8b4444b9e4efa1ded42ba57a9554af2606c",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-gujarati-tajweed.zip"
+        "size": 2031860,
+        "sha256": "95c714db19b13fcc962bc9efe750640daf06a1a3844c999bfb14812ab26866ae",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-gujarati-tajweed.zip"
       },
       "editions": [
         {
@@ -2292,14 +2293,14 @@
       "slug": "hausa",
       "code": "hau",
       "asset": "quran-hausa.zip",
-      "size": 1430598,
-      "sha256": "08f79eba0930b575cb44833127c7a3516706e70a9f469d5dc5e2d953141ae785",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hausa.zip",
+      "size": 1431268,
+      "sha256": "65d4d9093df9e5dbb4f8cccd901ef2fc30a7e478528441b6b5f4cd7b9054a4bf",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-hausa.zip",
       "tajweed": {
         "asset": "quran-hausa-tajweed.zip",
-        "size": 2138394,
-        "sha256": "6dacbd36a7a2da53c48b9a6ae55482c1a270cc8217e938a73dbd6ff6165d9100",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hausa-tajweed.zip"
+        "size": 2138807,
+        "sha256": "15b2f5be25024b503ad111ed01087021058523bd9d7ddbb12ae0c4116c1d6c00",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-hausa-tajweed.zip"
       },
       "editions": [
         {
@@ -2341,14 +2342,14 @@
       "slug": "hebrew",
       "code": "heb",
       "asset": "quran-hebrew.zip",
-      "size": 875428,
-      "sha256": "9cd7f189107b82a2d285008eff0b774c681b957c7e373665ed4803f1c795e11e",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hebrew.zip",
+      "size": 876098,
+      "sha256": "7b8ae90657909f0aacc49eaced3f5400202f4f67a131767a47a6295e97bdb467",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-hebrew.zip",
       "tajweed": {
         "asset": "quran-hebrew-tajweed.zip",
-        "size": 1583224,
-        "sha256": "7e929fd719c260bf8e0cbece9b2e64320bf2f1373622fe3de95c12fa7df51899",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hebrew-tajweed.zip"
+        "size": 1583637,
+        "sha256": "bf3a0d0e2cbac58604a32dbdfedef69e1a84aff7adb8a338764589400f5f5fe2",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-hebrew-tajweed.zip"
       },
       "editions": [
         {
@@ -2374,14 +2375,14 @@
       "slug": "hindi",
       "code": "hin",
       "asset": "quran-hindi.zip",
-      "size": 2579092,
-      "sha256": "acac55eb13429f2c171e0bf3de9e3ad9b406b84fb9589a91f5e484e0d47620d0",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hindi.zip",
+      "size": 2579762,
+      "sha256": "0f8d5a8b1339947d6631ddd6d4fd787a95c31dff92100bf6c70f839c32305bb8",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-hindi.zip",
       "tajweed": {
         "asset": "quran-hindi-tajweed.zip",
-        "size": 3286888,
-        "sha256": "10fa8dc033d100c02759ee8d20e12e25875c0be74ac9d0c9811626c7d00e6fc0",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hindi-tajweed.zip"
+        "size": 3287301,
+        "sha256": "fdd8247360a862f7c9bd920ac2ada0b2676660197c77b5cc07a4973d51c1e2d9",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-hindi-tajweed.zip"
       },
       "editions": [
         {
@@ -2439,14 +2440,14 @@
       "slug": "hungarian",
       "code": "hun",
       "asset": "quran-hungarian.zip",
-      "size": 975675,
-      "sha256": "fb5e9237e6657eabff9bcb867539b985a16a7feb1517ddfbfaeb9cbdec4d936f",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hungarian.zip",
+      "size": 976345,
+      "sha256": "8c1faf0c5fb98767f68e17a19fb71658bd74f548860136614cf14ad15f135576",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-hungarian.zip",
       "tajweed": {
         "asset": "quran-hungarian-tajweed.zip",
-        "size": 1683471,
-        "sha256": "b46d7acaed31f1ce92b7fc0a8c909a619b569004beed416dffd63fed3d461de4",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-hungarian-tajweed.zip"
+        "size": 1683884,
+        "sha256": "93620628e36f6757e020430a1b112eb0099e0de6597052aa87eeed3b115540db",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-hungarian-tajweed.zip"
       },
       "editions": [
         {
@@ -2472,14 +2473,14 @@
       "slug": "indonesian",
       "code": "ind",
       "asset": "quran-indonesian.zip",
-      "size": 3113160,
-      "sha256": "c9ca91db7fb89d25dec2dc6bccdfc1d4478bbaf2bf32e21a631579452eaa43f2",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-indonesian.zip",
+      "size": 3113830,
+      "sha256": "93d313023953d5f879e504649f11782162cf072faf06a79d8ad9ad041b8d731d",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-indonesian.zip",
       "tajweed": {
         "asset": "quran-indonesian-tajweed.zip",
-        "size": 3820956,
-        "sha256": "f7fd465843984a102a02bfd4934065dbd88dd4b433c545ef66ef4b6e25d9aff4",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-indonesian-tajweed.zip"
+        "size": 3821369,
+        "sha256": "57a224a8c6ff05b955d3b14dc9170b3e3a527758ca9f722dd7959274be2bb901",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-indonesian-tajweed.zip"
       },
       "editions": [
         {
@@ -2537,14 +2538,14 @@
       "slug": "iranun",
       "code": "ilp",
       "asset": "quran-iranun.zip",
-      "size": 603483,
-      "sha256": "19352612f064c983d7e830e32406288142c62750aa950b1dfe662b0223dd5dc3",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-iranun.zip",
+      "size": 604153,
+      "sha256": "a6ed6ea280c7f79dfcb0bf5caf13c29e862d074ad03edb2c27c8ff6e41b68568",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-iranun.zip",
       "tajweed": {
         "asset": "quran-iranun-tajweed.zip",
-        "size": 1311279,
-        "sha256": "802a6eaf59346002d18eee175a41380c20c97bdf9321c52cfc096ac2817117af",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-iranun-tajweed.zip"
+        "size": 1311692,
+        "sha256": "08f059f08772c0450a6255c30ee4565fd81899146a7f9af900f4caa58c69b99c",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-iranun-tajweed.zip"
       },
       "editions": [
         {
@@ -2562,14 +2563,14 @@
       "slug": "italian",
       "code": "ita",
       "asset": "quran-italian.zip",
-      "size": 886017,
-      "sha256": "9c85be2e7bf18a9007950b816dd39d0edeaeda9de904818f4917c9402a3a2d90",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-italian.zip",
+      "size": 886687,
+      "sha256": "f2616a14fb68fdff75f205f0c018ac8ac4ad8164ee80db59a8975991ee9eea87",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-italian.zip",
       "tajweed": {
         "asset": "quran-italian-tajweed.zip",
-        "size": 1593813,
-        "sha256": "763ce9489ebc15fa468dd007e2347727463d55ba7c2d9c613745edb556cac132",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-italian-tajweed.zip"
+        "size": 1594226,
+        "sha256": "77167e46457fb9f37645dcedb40fb3da5fc9a6efb72d72e4499de674a41245be",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-italian-tajweed.zip"
       },
       "editions": [
         {
@@ -2595,14 +2596,14 @@
       "slug": "japanese",
       "code": "jpn",
       "asset": "quran-japanese.zip",
-      "size": 1297747,
-      "sha256": "e0a83aab2ee55b59cc9d417485c9ec23e2c25ab96577b8449ebe0436a9b5b8a2",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-japanese.zip",
+      "size": 1298417,
+      "sha256": "23924126d2913e3d0a68f5fc4fe6531c3b1bbb72a1dc33a80d40877b2d6e6ec1",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-japanese.zip",
       "tajweed": {
         "asset": "quran-japanese-tajweed.zip",
-        "size": 2005543,
-        "sha256": "c3a7deb5f5cae705cdd69980ea8deeebf4c27651ab6fea2d166b92b8261fc92f",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-japanese-tajweed.zip"
+        "size": 2005956,
+        "sha256": "9203f87786dac793d981755cce8345837f695d47183f80888f79b6f706db5c61",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-japanese-tajweed.zip"
       },
       "editions": [
         {
@@ -2636,14 +2637,14 @@
       "slug": "javanese",
       "code": "jav",
       "asset": "quran-javanese.zip",
-      "size": 1029122,
-      "sha256": "12ec8a5f976c52a2f8655252e0442583f48e37393742a3c2e2f80a29f5948b18",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-javanese.zip",
+      "size": 1029792,
+      "sha256": "fd9d97363b8832cb0f44ffa1ecc4df46546c893ff314597e097daf8b4c6295b0",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-javanese.zip",
       "tajweed": {
         "asset": "quran-javanese-tajweed.zip",
-        "size": 1736918,
-        "sha256": "a46f5eaaf2644c2726a629b3662825a007628e0d0d4dfb46fb3a24f54ade2691",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-javanese-tajweed.zip"
+        "size": 1737331,
+        "sha256": "38e18396bcd2bc283e09d0db9b3b0f2bfacaa3cb94e50f0b482ab81b814b47df",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-javanese-tajweed.zip"
       },
       "editions": [
         {
@@ -2669,14 +2670,14 @@
       "slug": "kannada",
       "code": "kan",
       "asset": "quran-kannada.zip",
-      "size": 1381103,
-      "sha256": "8e8a18a0149b5798021b62b731eca02999b9836ee2e3b7beb12e5d4ccd743019",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kannada.zip",
+      "size": 1381773,
+      "sha256": "14435f101c26aca772eebc6dedfe9c9d4a2f0a6aa45e6f303bf2cdf849e0803b",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kannada.zip",
       "tajweed": {
         "asset": "quran-kannada-tajweed.zip",
-        "size": 2088899,
-        "sha256": "6522ee21781061233bd53606ddbdad6bdff7b4d8d81243aefea30f33b91f3a9f",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kannada-tajweed.zip"
+        "size": 2089312,
+        "sha256": "90abb0bf10bb9e0c7fe6a23db8c2eaf5325f9f49ff0e581285099bb4fdb2ebb9",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kannada-tajweed.zip"
       },
       "editions": [
         {
@@ -2710,14 +2711,14 @@
       "slug": "kazakh",
       "code": "kaz",
       "asset": "quran-kazakh.zip",
-      "size": 2262074,
-      "sha256": "64def3f7d7573ceaed76ed280cea01e2ccc6666a55a50cc6673805db643b01ae",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kazakh.zip",
+      "size": 2262744,
+      "sha256": "227a747e113b70f3f84d59336830e76ee1419fa732f964eea8fe7fb31ffd05a0",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kazakh.zip",
       "tajweed": {
         "asset": "quran-kazakh-tajweed.zip",
-        "size": 2969870,
-        "sha256": "ab6885ce36922eee508087a47bf6db38035af8a4c678eae6d865481efb8e4786",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kazakh-tajweed.zip"
+        "size": 2970283,
+        "sha256": "e2587bb814519c5e953b4b5b727379c362be53b50c73f842556ee663eb1fc265",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kazakh-tajweed.zip"
       },
       "editions": [
         {
@@ -2775,14 +2776,14 @@
       "slug": "kendayan",
       "code": "knx",
       "asset": "quran-kendayan.zip",
-      "size": 641680,
-      "sha256": "6896ece0a72ce43d87f5981ea100b45fee2b5c9121a999c633460625b4acb73e",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kendayan.zip",
+      "size": 642350,
+      "sha256": "4df41827923720fef3207be4e8b8ae78f8a0b36a62094f6e5f8d38a1924aec1e",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kendayan.zip",
       "tajweed": {
         "asset": "quran-kendayan-tajweed.zip",
-        "size": 1349476,
-        "sha256": "a54146208440f48101f0c5009e470d97f02158f2b9b07385eeb8080b199f0160",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kendayan-tajweed.zip"
+        "size": 1349889,
+        "sha256": "a9975a6ca01dff212be94159b9d59167a8f7a99844ca870af9f83e63c47412b7",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kendayan-tajweed.zip"
       },
       "editions": [
         {
@@ -2800,14 +2801,14 @@
       "slug": "khmer",
       "code": "khm",
       "asset": "quran-khmer.zip",
-      "size": 1121036,
-      "sha256": "b257c6fbdca5e9d0b2ff14b585ec4fd8199c4cd0050448c2d203ae5b2bb7c73e",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-khmer.zip",
+      "size": 1121706,
+      "sha256": "9ac8c23187e6ac2bd037ee1f66d7c07a7051d0a85260c17583585dbe36bb08b7",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-khmer.zip",
       "tajweed": {
         "asset": "quran-khmer-tajweed.zip",
-        "size": 1828832,
-        "sha256": "22e9e51cd0f56f4bf0517351cf42ee514db8de111e7ecec12b5ae19669262a83",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-khmer-tajweed.zip"
+        "size": 1829245,
+        "sha256": "03409ffb3308fb76371d4a1b483638e7e997bb884cfd1bf516cc6d5ca68a8c48",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-khmer-tajweed.zip"
       },
       "editions": [
         {
@@ -2833,14 +2834,14 @@
       "slug": "kinyarwanda",
       "code": "kin",
       "asset": "quran-kinyarwanda.zip",
-      "size": 936844,
-      "sha256": "56434d8f799dae2d93b468c353b9b6be2d990b4de17858d567efb02bdbeb5435",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kinyarwanda.zip",
+      "size": 937514,
+      "sha256": "0911b95c7d2341ffb2a28af6bf140ac5e24ff3a1b277d5ca99607ef094897ed9",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kinyarwanda.zip",
       "tajweed": {
         "asset": "quran-kinyarwanda-tajweed.zip",
-        "size": 1644640,
-        "sha256": "f008c584fef89f51b869944e27ae60872ff6254cdbd0883cc9bb27d862a26531",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kinyarwanda-tajweed.zip"
+        "size": 1645053,
+        "sha256": "83953556db6ecc5108d344739ec4cdefc1382d3009bbc1e488d0894784c736b5",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kinyarwanda-tajweed.zip"
       },
       "editions": [
         {
@@ -2866,14 +2867,14 @@
       "slug": "kirghiz",
       "code": "kir",
       "asset": "quran-kirghiz.zip",
-      "size": 1476281,
-      "sha256": "a9f49721489b63c983738f83424d138b08ae5ba13b9686fa670f616394b1987c",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kirghiz.zip",
+      "size": 1476951,
+      "sha256": "a0d60b89ca04e553dafb578fac6e719d8acba7635757ec1102b344d36e757890",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kirghiz.zip",
       "tajweed": {
         "asset": "quran-kirghiz-tajweed.zip",
-        "size": 2184077,
-        "sha256": "cbbb43b7ffefb2fb9b5763c402c437c7961b4710ba9854a4579de1d8b1e43d9d",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kirghiz-tajweed.zip"
+        "size": 2184490,
+        "sha256": "50f2c0a581354a408e485933a1c3d78298058f1b764c686541341122a762980c",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kirghiz-tajweed.zip"
       },
       "editions": [
         {
@@ -2907,14 +2908,14 @@
       "slug": "korean",
       "code": "kor",
       "asset": "quran-korean.zip",
-      "size": 1556170,
-      "sha256": "2ef9b8e48f6a6d4566d9960df77a247069446ac9433f5a1ea48683b78a25102f",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-korean.zip",
+      "size": 1556840,
+      "sha256": "2c9a0ff24bdda74aa35aa7921b91706a44e3a89e061bd5b2e2c13ef213330cab",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-korean.zip",
       "tajweed": {
         "asset": "quran-korean-tajweed.zip",
-        "size": 2263966,
-        "sha256": "000154baeaef2db337663e5c3bc52d1eee156a61e70ee90863dd1068b8c1d37d",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-korean-tajweed.zip"
+        "size": 2264379,
+        "sha256": "dbe6a75c198d44ddaa0aca4d040a8477f0fe79152221b347e933ea39d4e7bd07",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-korean-tajweed.zip"
       },
       "editions": [
         {
@@ -2956,14 +2957,14 @@
       "slug": "kurdish",
       "code": "kur",
       "asset": "quran-kurdish.zip",
-      "size": 1262276,
-      "sha256": "919f96828bf1cbc56a9de0e95e7ee0e8983d662ebb8e9e65856dee1bad76b1d0",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kurdish.zip",
+      "size": 1262946,
+      "sha256": "d3c24e8b81fe6b559f906ad6e623e2f32289ee89527ef21ed6e36108a9ec0b7a",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kurdish.zip",
       "tajweed": {
         "asset": "quran-kurdish-tajweed.zip",
-        "size": 1970072,
-        "sha256": "25ce5910132d6472b231eafac929416db115fcb9b72678a6ecc09aaadd2bf791",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kurdish-tajweed.zip"
+        "size": 1970485,
+        "sha256": "cea2d00d8aa714b1466ab3071964e7315d2d9e2a8b101273f4f5494e509739ed",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kurdish-tajweed.zip"
       },
       "editions": [
         {
@@ -2989,14 +2990,14 @@
       "slug": "kurmanji",
       "code": "kmr",
       "asset": "quran-kurmanji.zip",
-      "size": 1046075,
-      "sha256": "35d027147946fcdfeb80e867fd4791409e3437b801ec79d097c642f696f6a9a2",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kurmanji.zip",
+      "size": 1046745,
+      "sha256": "8548f1f224c9bc56f8f3a90b929078231ca9a7c4575237a223e5d8d6df80a55b",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kurmanji.zip",
       "tajweed": {
         "asset": "quran-kurmanji-tajweed.zip",
-        "size": 1753871,
-        "sha256": "b66a77472792cdb5113e91b564c7959cad4608ef896344848e16e9f67e3082ec",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-kurmanji-tajweed.zip"
+        "size": 1754284,
+        "sha256": "4f30940037d8a1d6499b3e2006be2cf482e7d69c0973cf16dccb51def3422f53",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-kurmanji-tajweed.zip"
       },
       "editions": [
         {
@@ -3022,14 +3023,14 @@
       "slug": "latin",
       "code": "lat",
       "asset": "quran-latin.zip",
-      "size": 527247,
-      "sha256": "207c46515427b5b1197cf8fb39c3faf108c682a51e1e03003d5b1e36c962fd64",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-latin.zip",
+      "size": 527917,
+      "sha256": "2a9cf8557cfef9966af0d4b8fa5ff0c6c5b8a294dc0418df6f13ca5952fcccf9",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-latin.zip",
       "tajweed": {
         "asset": "quran-latin-tajweed.zip",
-        "size": 1235043,
-        "sha256": "2a448f8eeaf1947382f92d162b5c3444f5059056d4d2d3803c221ab540f546a1",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-latin-tajweed.zip"
+        "size": 1235456,
+        "sha256": "9b432449f38ee8ed025fabb90de1ac4310f4a8c5a26ef6e5724265a06d2e9e66",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-latin-tajweed.zip"
       },
       "editions": [
         {
@@ -3047,14 +3048,14 @@
       "slug": "lingala",
       "code": "lin",
       "asset": "quran-lingala.zip",
-      "size": 555636,
-      "sha256": "bbeb68101701ed591262b896a71377fa9fd3f50f1c2436681b5fa219c9f0f150",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-lingala.zip",
+      "size": 556306,
+      "sha256": "4ffe1e150d5086d5eb17c5155d48fa557914ceab7ad6e2845484c057266d18f1",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-lingala.zip",
       "tajweed": {
         "asset": "quran-lingala-tajweed.zip",
-        "size": 1263432,
-        "sha256": "3dfaf92ef64ff73681d06d59d161ed30a9ba643a8797af602bce73bd58a351ee",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-lingala-tajweed.zip"
+        "size": 1263845,
+        "sha256": "428d3e3afad243715eb31400f723907a184a93b0a93be4ccd3b738252db0f74f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-lingala-tajweed.zip"
       },
       "editions": [
         {
@@ -3072,14 +3073,14 @@
       "slug": "luyia",
       "code": "luy",
       "asset": "quran-luyia.zip",
-      "size": 570778,
-      "sha256": "3c26a7185141f19fa4f5879c48268cdabc26f3cfab0e327d8d91972dbb5be5e6",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-luyia.zip",
+      "size": 571448,
+      "sha256": "e8581b239e55a6464200ebd51024fb140f5a21ff3bbda9ba6a4d6bbf3ad8ca6c",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-luyia.zip",
       "tajweed": {
         "asset": "quran-luyia-tajweed.zip",
-        "size": 1278574,
-        "sha256": "15bfc8f37804a0a9ae2049825ba1ddf399bb926320865dff18064fd28aa79a00",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-luyia-tajweed.zip"
+        "size": 1278987,
+        "sha256": "4969b7ab0a7cb653e8a93c67d8c49c74da288881299363eba99a8da7e2a1df6f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-luyia-tajweed.zip"
       },
       "editions": [
         {
@@ -3097,14 +3098,14 @@
       "slug": "macedonian",
       "code": "mkd",
       "asset": "quran-macedonian.zip",
-      "size": 1542233,
-      "sha256": "cb302fdd41e897464c0e004caba385463118b7379400a71fc19c06a8694925b8",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-macedonian.zip",
+      "size": 1542903,
+      "sha256": "92a63ff6b8e1bc18d15548092d8098596ffd66d15e9a1cd2be0054e3a541e783",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-macedonian.zip",
       "tajweed": {
         "asset": "quran-macedonian-tajweed.zip",
-        "size": 2250029,
-        "sha256": "3500e963a95b8b2f5579f29eb467f4ff6a5cfc775b8e91bad0f85433b82e86f4",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-macedonian-tajweed.zip"
+        "size": 2250442,
+        "sha256": "9dfc00aca96e770f8e7c7d7208b988dcb6b5a2345f17e310df270f46ed0b9546",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-macedonian-tajweed.zip"
       },
       "editions": [
         {
@@ -3146,14 +3147,14 @@
       "slug": "malay",
       "code": "msa",
       "asset": "quran-malay.zip",
-      "size": 709211,
-      "sha256": "98d8fbdce5a1fdafd0b7bd02109109216ac09a314949e906b554b426b1fc7250",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-malay.zip",
+      "size": 709881,
+      "sha256": "779a124ba5fbbeb647e98f192b144b93f948c4abaf60ddfd1d5b2c4515a57379",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-malay.zip",
       "tajweed": {
         "asset": "quran-malay-tajweed.zip",
-        "size": 1417007,
-        "sha256": "27674758a0fab53c5638267ff6c24d769899d176cf32cee6536d36ff38c1234a",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-malay-tajweed.zip"
+        "size": 1417420,
+        "sha256": "bdaf8a29f2f1ebaaf516b11f2ce4648c89e65e44bf92675babcd705b2c49830f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-malay-tajweed.zip"
       },
       "editions": [
         {
@@ -3171,14 +3172,14 @@
       "slug": "malayalam",
       "code": "mal",
       "asset": "quran-malayalam.zip",
-      "size": 3724124,
-      "sha256": "4925e9fdec396597b315fa341a5fafdb2e4730bb1d0f6c3dc1c909d1d40775c7",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-malayalam.zip",
+      "size": 3724794,
+      "sha256": "c57d4e67471aab5e32987457fd2c90baf3fb95e1b66ae592954c31a3cdf4d7cd",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-malayalam.zip",
       "tajweed": {
         "asset": "quran-malayalam-tajweed.zip",
-        "size": 4431920,
-        "sha256": "5595f927cc8737520d27203f1b3f45eb4b79d239043f43ab7336adcba8c6881e",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-malayalam-tajweed.zip"
+        "size": 4432333,
+        "sha256": "a26f436b2c03a2fce325ef498ac30fcb3a66de4cd18750b2a440113fddf9b1e3",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-malayalam-tajweed.zip"
       },
       "editions": [
         {
@@ -3260,14 +3261,14 @@
       "slug": "maltese",
       "code": "mlt",
       "asset": "quran-maltese.zip",
-      "size": 1016591,
-      "sha256": "b17c06b8b4e18ed9f50b5c093b0ce31cdb170e3a39ead29cbf04413ec5d715ec",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-maltese.zip",
+      "size": 1017261,
+      "sha256": "c713364fb03d15668aebd871f40f308d018d6c8139027f9cac3d834eab9a3bd5",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-maltese.zip",
       "tajweed": {
         "asset": "quran-maltese-tajweed.zip",
-        "size": 1724387,
-        "sha256": "20851a341393fa2bbad82c8cf3da8eb49d403a097301f7900ffd484788dbf3c7",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-maltese-tajweed.zip"
+        "size": 1724800,
+        "sha256": "c00550a52e301a1bb34c1a643a201727b6c26d33e14acf44dd8724bed57f4bc9",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-maltese-tajweed.zip"
       },
       "editions": [
         {
@@ -3293,14 +3294,14 @@
       "slug": "maranao",
       "code": "mrw",
       "asset": "quran-maranao.zip",
-      "size": 583697,
-      "sha256": "22e78f7a8ba63e730fec596a763928b0a2c6283a72367b336f8c1b96c2b586d9",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-maranao.zip",
+      "size": 584367,
+      "sha256": "f9d8d0a141ee1ba99b633ee6049437d7cd9cb4b6560acccf079fba0c3981fa11",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-maranao.zip",
       "tajweed": {
         "asset": "quran-maranao-tajweed.zip",
-        "size": 1291493,
-        "sha256": "09c5eae47b603fd48532052dadcc30e9959f03df8397a59f63ad4f051a67b802",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-maranao-tajweed.zip"
+        "size": 1291906,
+        "sha256": "d2bccc957e884cc8b07a6a210af20aebd70fab219a1494da014a8a838e634257",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-maranao-tajweed.zip"
       },
       "editions": [
         {
@@ -3318,14 +3319,14 @@
       "slug": "marathi",
       "code": "mar",
       "asset": "quran-marathi.zip",
-      "size": 1480370,
-      "sha256": "852163910be82f3305fb6d66b502396a535086048b74d8f375e861213cc016b2",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-marathi.zip",
+      "size": 1481040,
+      "sha256": "f7c7d2a7b30f75d7e79eebf95570d6f95c16b74cae3ae1a595e66d031e241802",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-marathi.zip",
       "tajweed": {
         "asset": "quran-marathi-tajweed.zip",
-        "size": 2188166,
-        "sha256": "606efe8d13ca1793670950f0844a0caa1824a8b3fc34af43ea2483c5c73b1136",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-marathi-tajweed.zip"
+        "size": 2188579,
+        "sha256": "89d37a061c3afae2a0d2fbb71162ae110ca6301259da068a167ec0cc9a9fd10e",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-marathi-tajweed.zip"
       },
       "editions": [
         {
@@ -3359,14 +3360,14 @@
       "slug": "nepali",
       "code": "nep",
       "asset": "quran-nepali.zip",
-      "size": 1483038,
-      "sha256": "5e7e62f74725a5ba1374167b0117fc443fc23613a6ba3b9a012ef9127cf9dbd9",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-nepali.zip",
+      "size": 1483708,
+      "sha256": "d6898162318aa30f856cdc784055d6b55c64a94bdebc9d413ed3073e1155d5e5",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-nepali.zip",
       "tajweed": {
         "asset": "quran-nepali-tajweed.zip",
-        "size": 2190834,
-        "sha256": "f03d97350bea01c2235cf45e1049407a52510ed1c308a819090ab796e4428e82",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-nepali-tajweed.zip"
+        "size": 2191247,
+        "sha256": "fc865a6ea4d1e97752d2dcb830947b74c8939e49fab93ff300cd860e5bd0474b",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-nepali-tajweed.zip"
       },
       "editions": [
         {
@@ -3400,14 +3401,14 @@
       "slug": "norwegian",
       "code": "nor",
       "asset": "quran-norwegian.zip",
-      "size": 836778,
-      "sha256": "5f5d1a182593614dd1ac4c68e2d49de0835abdfad3295c5240435d82bfb7c250",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-norwegian.zip",
+      "size": 837448,
+      "sha256": "90363d7241c2d041ac47b544d24096af45c74eef22bb83950595dd0dc4152326",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-norwegian.zip",
       "tajweed": {
         "asset": "quran-norwegian-tajweed.zip",
-        "size": 1544574,
-        "sha256": "30130acab26e1b4e3e47734dd76d0e93a733722bf2786ccde229a0225ace2bd9",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-norwegian-tajweed.zip"
+        "size": 1544987,
+        "sha256": "0c679b04c0b265950fb0e2c5649ba8f379281287d0c7c6d50493129e5171849e",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-norwegian-tajweed.zip"
       },
       "editions": [
         {
@@ -3433,14 +3434,14 @@
       "slug": "oromo",
       "code": "orm",
       "asset": "quran-oromo.zip",
-      "size": 588890,
-      "sha256": "6033459de1815e3f9fbdbd64599701b166bb1c7f77b07741bb6413d3d864385a",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-oromo.zip",
+      "size": 589560,
+      "sha256": "a05e450ff11b04937335a4ec6c4a0d8266f16fae954989b20598de440c3a9147",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-oromo.zip",
       "tajweed": {
         "asset": "quran-oromo-tajweed.zip",
-        "size": 1296686,
-        "sha256": "07cc8f5f6629d028e6a442b8a9d3a048ddc38e25c9dc4581f5d7a6824872feb0",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-oromo-tajweed.zip"
+        "size": 1297099,
+        "sha256": "b8d393c255300b6ce390fb445f1a4b84129222c78030c1261644a742c40c1e97",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-oromo-tajweed.zip"
       },
       "editions": [
         {
@@ -3458,14 +3459,14 @@
       "slug": "panjabi",
       "code": "pan",
       "asset": "quran-panjabi.zip",
-      "size": 1349778,
-      "sha256": "dca54f0f515c2b97a14d6064d9927064619cc2ee5338369557bd00c544b7a1e8",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-panjabi.zip",
+      "size": 1350448,
+      "sha256": "12064462b982b095e7ff4295c4cfdc4d1d8c92811d39eed11aa58ca766c4a7ec",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-panjabi.zip",
       "tajweed": {
         "asset": "quran-panjabi-tajweed.zip",
-        "size": 2057574,
-        "sha256": "05b67d6b8b12e23c13cfaf9adc15e909cd96dd200b4e41eb740105ca42548272",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-panjabi-tajweed.zip"
+        "size": 2057987,
+        "sha256": "6d567eccf09ba4f3ff52727373fb2675d84562086009ddbd0626b232778ffc6b",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-panjabi-tajweed.zip"
       },
       "editions": [
         {
@@ -3499,14 +3500,14 @@
       "slug": "persian",
       "code": "fas",
       "asset": "quran-persian.zip",
-      "size": 5996952,
-      "sha256": "f73652b258840e86282ec89d6ce431940b3360cef41f5f2072ecc9861e285c27",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-persian.zip",
+      "size": 5997622,
+      "sha256": "10adb20303a85c711ffa3cd32ad105cacc79d5076545be4a3fad7303f75e6650",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-persian.zip",
       "tajweed": {
         "asset": "quran-persian-tajweed.zip",
-        "size": 6704748,
-        "sha256": "9310f27300b90dc05fb9b9caef3a1c31d0cfbde0eeb25bb9c2bea4ca01a278f9",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-persian-tajweed.zip"
+        "size": 6705161,
+        "sha256": "bbabbf50453d8d44b9350250436067fa67c09cbf3f844f4ebd28ceb2d85d2e3f",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-persian-tajweed.zip"
       },
       "editions": [
         {
@@ -3636,14 +3637,14 @@
       "slug": "polish",
       "code": "pol",
       "asset": "quran-polish.zip",
-      "size": 907792,
-      "sha256": "123d38842fb6a3d57ab7812b2edeca88fb69168e0490328e20fd20daa074a640",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-polish.zip",
+      "size": 908462,
+      "sha256": "2cf1cdc2889e8d0e1ae41c1781ab78043b26807e31e3235dc67583af0eb7b5df",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-polish.zip",
       "tajweed": {
         "asset": "quran-polish-tajweed.zip",
-        "size": 1615588,
-        "sha256": "0abaf40c16c8745c06f8bb63de3aa79b369f5262a31557ef987f798d640f3418",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-polish-tajweed.zip"
+        "size": 1616001,
+        "sha256": "3137c6c65d5e152e74c61d5bd2a8970d60a74d08c6ed549490aabe1fa462f884",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-polish-tajweed.zip"
       },
       "editions": [
         {
@@ -3669,14 +3670,14 @@
       "slug": "portuguese",
       "code": "por",
       "asset": "quran-portuguese.zip",
-      "size": 1460601,
-      "sha256": "6c92bc0d07def9373c2f7affe4a6fd71914a76d57754f328c01ca9069ea37ad0",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-portuguese.zip",
+      "size": 1461271,
+      "sha256": "dc84ef6f920f6793d76b5b5c4abdf28d814eba820ca9aeaf951b1f71d832f1cb",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-portuguese.zip",
       "tajweed": {
         "asset": "quran-portuguese-tajweed.zip",
-        "size": 2168397,
-        "sha256": "bc630cadf51836828aedbcef41ca2abc44cf6860e6efbcfc115f622b1e7aac34",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-portuguese-tajweed.zip"
+        "size": 2168810,
+        "sha256": "f489341e1883eaf94fead6f9541b5277a0d149c2ac4cea049e98fc636642927c",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-portuguese-tajweed.zip"
       },
       "editions": [
         {
@@ -3718,14 +3719,14 @@
       "slug": "pushto",
       "code": "pus",
       "asset": "quran-pushto.zip",
-      "size": 1048882,
-      "sha256": "95287707952bf5d30ced67c071ced82a8da1d3c836c07b39e134091703cac53d",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-pushto.zip",
+      "size": 1049552,
+      "sha256": "1fba9f0c0c9f3c502594c0b3bd35cd88fb3c89c92519b7409db3186fdd2f95b1",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-pushto.zip",
       "tajweed": {
         "asset": "quran-pushto-tajweed.zip",
-        "size": 1756678,
-        "sha256": "74954411eefdc8a83b4d387bd8744e153420e85cc6d76753a96d6e28becc98c6",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-pushto-tajweed.zip"
+        "size": 1757091,
+        "sha256": "2e0cd184eae0a88df337fcda9bc877ccaaeaf04585e65170b061edf2f7f188ec",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-pushto-tajweed.zip"
       },
       "editions": [
         {
@@ -3751,14 +3752,14 @@
       "slug": "romanian",
       "code": "ron",
       "asset": "quran-romanian.zip",
-      "size": 1647993,
-      "sha256": "9ab73f471d72a9a6e64a52cc3405972e580ec8ad5c86c06d8707f1a12db96fbc",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-romanian.zip",
+      "size": 1648663,
+      "sha256": "21f9155cefac01244b153b401913b04c23cb2d2ee78cad23c4e43bb916a26d82",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-romanian.zip",
       "tajweed": {
         "asset": "quran-romanian-tajweed.zip",
-        "size": 2355789,
-        "sha256": "439a19b3ad601d9dfc40c84de3ec413b1ca8ecd4825c8bd44414549b071dd31f",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-romanian-tajweed.zip"
+        "size": 2356202,
+        "sha256": "abef281e5038bd97af3bb9803066ac0682cdcb71acfe400da4516fcdf3cf21f4",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-romanian-tajweed.zip"
       },
       "editions": [
         {
@@ -3808,14 +3809,14 @@
       "slug": "rundi",
       "code": "run",
       "asset": "quran-rundi.zip",
-      "size": 599185,
-      "sha256": "9f24349961be4e1617c6312e7667f2bd7906f243c915cba4144f4819a05a7525",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-rundi.zip",
+      "size": 599855,
+      "sha256": "2e28b9355c644f743d4a286956b5b198456c3494b2fb77f2e471c835d8241e61",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-rundi.zip",
       "tajweed": {
         "asset": "quran-rundi-tajweed.zip",
-        "size": 1306981,
-        "sha256": "c4d709586dd78e2d4842b1f56c260b450555d17dc34c579f49644afe8b8eaa40",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-rundi-tajweed.zip"
+        "size": 1307394,
+        "sha256": "8557c853cd55a76c756246679e8c64506410703e51205ce64a02a03d02ba551c",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-rundi-tajweed.zip"
       },
       "editions": [
         {
@@ -3833,14 +3834,14 @@
       "slug": "russian",
       "code": "rus",
       "asset": "quran-russian.zip",
-      "size": 5978095,
-      "sha256": "4737ddb5e8fa97267c34adc35e869be19851054dc9c0a882569696149c49f2b7",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-russian.zip",
+      "size": 5978765,
+      "sha256": "b3da2e5d8512d8690b5dd1728ec5562e5b00d1a1e80052d03a2a28f522101bda",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-russian.zip",
       "tajweed": {
         "asset": "quran-russian-tajweed.zip",
-        "size": 6685891,
-        "sha256": "696e463aad568c8ccf4972e9179f192bcc02a264fca6a7866ebdbb4cabb4d608",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-russian-tajweed.zip"
+        "size": 6686304,
+        "sha256": "351e57f7ff2cd41a1aaaaa6563e256ba7595b73e8fba3558c848f815e1817d4b",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-russian-tajweed.zip"
       },
       "editions": [
         {
@@ -3962,14 +3963,14 @@
       "slug": "serbian",
       "code": "srp",
       "asset": "quran-serbian.zip",
-      "size": 635916,
-      "sha256": "97207a725d7c5ad6f48db59e714a722c88390f237bac25d75884909dd057db32",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-serbian.zip",
+      "size": 636586,
+      "sha256": "e7bce6fc2f3e6b1000616a2ec6587a6c06dc4022e99b9f88c8b5b754953db600",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-serbian.zip",
       "tajweed": {
         "asset": "quran-serbian-tajweed.zip",
-        "size": 1343712,
-        "sha256": "483b547d4cb2bd96a3e0eff9f9ef2c024ea96cef042b327fc39b7d42611c5989",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-serbian-tajweed.zip"
+        "size": 1344125,
+        "sha256": "ce569c0f26667da29fbe5d798500c68e287a4f676b708762649248ab1fbde3db",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-serbian-tajweed.zip"
       },
       "editions": [
         {
@@ -3987,14 +3988,14 @@
       "slug": "shona",
       "code": "sna",
       "asset": "quran-shona.zip",
-      "size": 627881,
-      "sha256": "c50dbf92a68e5594cec9c8818aa135be46f9ad52d6e161a66ae30dbf7329ca56",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-shona.zip",
+      "size": 628551,
+      "sha256": "b6c1e554a95c56f4f9b004989d3c9c99cec8200cbd01dec0b8a40e9c3e527310",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-shona.zip",
       "tajweed": {
         "asset": "quran-shona-tajweed.zip",
-        "size": 1335677,
-        "sha256": "20e8d1da2fc502d4801232c1a70fced728beef0d7203f89ebff6125821710e86",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-shona-tajweed.zip"
+        "size": 1336090,
+        "sha256": "f2dc80a01141d1600b752cef71a015a488a5ab0676084ce5bb3edacde3a6cddc",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-shona-tajweed.zip"
       },
       "editions": [
         {
@@ -4012,14 +4013,14 @@
       "slug": "sindhi",
       "code": "snd",
       "asset": "quran-sindhi.zip",
-      "size": 638318,
-      "sha256": "a04f15ef97c8e5f51ed02a33b97281f236e473b2066aabd81391698774067313",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sindhi.zip",
+      "size": 638988,
+      "sha256": "4c0f7baebe11f2d43501b54a29efcce9682a072519d5b53f99f8cb0de2c73718",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-sindhi.zip",
       "tajweed": {
         "asset": "quran-sindhi-tajweed.zip",
-        "size": 1346114,
-        "sha256": "e6835759435244ab6c6c6a7417c04816fddd1d97262c012e1a7ac422ab95bbde",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sindhi-tajweed.zip"
+        "size": 1346527,
+        "sha256": "e675f7ef7c24a79d675e616a084c77bbab94bfc0d6f37b7b876e48bb63dfb6ff",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-sindhi-tajweed.zip"
       },
       "editions": [
         {
@@ -4037,14 +4038,14 @@
       "slug": "sinhala",
       "code": "sin",
       "asset": "quran-sinhala.zip",
-      "size": 2744177,
-      "sha256": "ddde3155820ccccad3cda74c93c7124d02337d853d13c25b9ce32471dc0e9ae4",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sinhala.zip",
+      "size": 2744847,
+      "sha256": "eafa403223bc509f8606701e0cb98bb734f2e59643ca34e9bf578b6b2f8f2a80",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-sinhala.zip",
       "tajweed": {
         "asset": "quran-sinhala-tajweed.zip",
-        "size": 3451973,
-        "sha256": "15adbbffce670929791f24c7fc7f732cab91b36f798fcbbf8df24354f23e7e33",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sinhala-tajweed.zip"
+        "size": 3452386,
+        "sha256": "d85ee525b3f1cbbeb5387f6282613b9b094f6986b6de6802355eb3eef18cb446",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-sinhala-tajweed.zip"
       },
       "editions": [
         {
@@ -4102,14 +4103,14 @@
       "slug": "slovak",
       "code": "slk",
       "asset": "quran-slovak.zip",
-      "size": 529282,
-      "sha256": "c2c79f3d70a46d2e78b82bc6e986b31ce51df41ad1efd83024e2ca2270b45e53",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-slovak.zip",
+      "size": 529952,
+      "sha256": "fb89dbc69774b3f564e21987e90551933c64841fb3a070e93c0bed5e675f233e",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-slovak.zip",
       "tajweed": {
         "asset": "quran-slovak-tajweed.zip",
-        "size": 1237078,
-        "sha256": "61af817bddee12fb39f9f16e8846daf6457d9d431d3fe51734819e86a25541b3",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-slovak-tajweed.zip"
+        "size": 1237491,
+        "sha256": "3e52f14d809e99060dd10d6aeaec42299119a570760d7239c6f60f5dfb0bd6e2",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-slovak-tajweed.zip"
       },
       "editions": [
         {
@@ -4127,14 +4128,14 @@
       "slug": "somali",
       "code": "som",
       "asset": "quran-somali.zip",
-      "size": 1197102,
-      "sha256": "52b51fbe8e41f59e497811cfff869434a348d471715583a9652ab1067d5039f2",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-somali.zip",
+      "size": 1197772,
+      "sha256": "25357a6912af074c6816cf7bb08d9cb5000115ac1ceb7dd147f3d1526be9c3bc",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-somali.zip",
       "tajweed": {
         "asset": "quran-somali-tajweed.zip",
-        "size": 1904898,
-        "sha256": "a88aa2a9a9554849b7e41113f6348543129284e85dd928b38f2f3b0d22e0035d",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-somali-tajweed.zip"
+        "size": 1905311,
+        "sha256": "de3a21d9a00256cc336109268f802a1d354b037f931ed31c5fd4a28ab04484ca",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-somali-tajweed.zip"
       },
       "editions": [
         {
@@ -4168,14 +4169,14 @@
       "slug": "sotho",
       "code": "sot",
       "asset": "quran-sotho.zip",
-      "size": 599003,
-      "sha256": "3fcc674f477863919d537619572851e1bca2c28bb7d16d185a8ff0fd5930f6f7",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sotho.zip",
+      "size": 599673,
+      "sha256": "d23ee8383c01560cef7f302772186f421315b92f97b1b45dc3c6e307a1628673",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-sotho.zip",
       "tajweed": {
         "asset": "quran-sotho-tajweed.zip",
-        "size": 1306799,
-        "sha256": "b389eeb61dcb475f0fad3784a87689d2c437d7802f4e3bb4e46dc404ff9d460e",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-sotho-tajweed.zip"
+        "size": 1307212,
+        "sha256": "07cc873f5113b43a817d3e4911aa7b253e723a035f8917bee91d73f5359e5d13",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-sotho-tajweed.zip"
       },
       "editions": [
         {
@@ -4193,14 +4194,14 @@
       "slug": "spanish",
       "code": "spa",
       "asset": "quran-spanish.zip",
-      "size": 4983726,
-      "sha256": "b98b97b9afcdb0ea74630fb12c60cd8167decac6ee82f8225eb93fc4383e4f41",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-spanish.zip",
+      "size": 4984396,
+      "sha256": "2ebf06bcb0a460c39661a3f22814d583829ea12702e751af9995bfae69c29be4",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-spanish.zip",
       "tajweed": {
         "asset": "quran-spanish-tajweed.zip",
-        "size": 5691522,
-        "sha256": "77d12eceb2384f0cca95459695a35946b5dc2b385bc1c364378838d4a6020610",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-spanish-tajweed.zip"
+        "size": 5691935,
+        "sha256": "fee7260e11dc635c4eb74af03672fbbaa791c228cd43302f798d4d98f167daab",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-spanish-tajweed.zip"
       },
       "editions": [
         {
@@ -4322,14 +4323,14 @@
       "slug": "swahili",
       "code": "swa",
       "asset": "quran-swahili.zip",
-      "size": 1137061,
-      "sha256": "dc45707b232007fd86663ecb154d1a88c56688cb387a6edf39f47ac41dabbfc0",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-swahili.zip",
+      "size": 1137731,
+      "sha256": "d1810712c9716140ff95e6d0f3f8daf4dc961b63236540da6e9bb0dd817f6b14",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-swahili.zip",
       "tajweed": {
         "asset": "quran-swahili-tajweed.zip",
-        "size": 1844857,
-        "sha256": "8846bbec44af8ccf48313dd7e31abc4ea4538908329d7ee3480ad4c8d7ec004e",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-swahili-tajweed.zip"
+        "size": 1845270,
+        "sha256": "cfe80b72f92089751ad70c6f2b71bc4055221bb5be418c29251af4bb3a207b31",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-swahili-tajweed.zip"
       },
       "editions": [
         {
@@ -4355,14 +4356,14 @@
       "slug": "swedish",
       "code": "swe",
       "asset": "quran-swedish.zip",
-      "size": 1018160,
-      "sha256": "d87cbeaeaba64f4b81c31dd21fa4a912ec1aec997feb3c2557ed2e0ea5e9fd4a",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-swedish.zip",
+      "size": 1018830,
+      "sha256": "16e411996e4de221680c96a1e1258040c4ca1e509e3a0025375f68858df40be3",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-swedish.zip",
       "tajweed": {
         "asset": "quran-swedish-tajweed.zip",
-        "size": 1725956,
-        "sha256": "e84241e7562d80727de49c1702a395085627b23b6db717c1ca08b6f6bab57bd1",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-swedish-tajweed.zip"
+        "size": 1726369,
+        "sha256": "bdb27f2b21506a57e175ce43c19a7dd211e14d0c778d0cf4990f0f1c874862f3",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-swedish-tajweed.zip"
       },
       "editions": [
         {
@@ -4388,14 +4389,14 @@
       "slug": "tajik",
       "code": "tgk",
       "asset": "quran-tajik.zip",
-      "size": 3732864,
-      "sha256": "63493942b0173ba080fde0449f7d0485de9d868793cc0524a55991a5dc98a647",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tajik.zip",
+      "size": 3733534,
+      "sha256": "0fe5dc843104cb035cb50698eeb96d93cfb5aaaf7c538587d2a476b0f8f1b77c",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-tajik.zip",
       "tajweed": {
         "asset": "quran-tajik-tajweed.zip",
-        "size": 4440660,
-        "sha256": "d171f42ba1b52ea1d6a9f5c56b1e246bac09b2e870a0399e73fd4e39c5d30d54",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tajik-tajweed.zip"
+        "size": 4441073,
+        "sha256": "832d487fadf98064edff7b2b43ea56e00cc5324ec332de13a4567518a912b0bb",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-tajik-tajweed.zip"
       },
       "editions": [
         {
@@ -4477,14 +4478,14 @@
       "slug": "tamil",
       "code": "tam",
       "asset": "quran-tamil.zip",
-      "size": 3027909,
-      "sha256": "80879940cc5e2795d5091c451ec48e1daceb6b6a10672fe9e13af07f67271fed",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tamil.zip",
+      "size": 3028579,
+      "sha256": "966d383033dc28804bd051dd80be2dcc0f074a7c96c066ae635a04a1a5953d38",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-tamil.zip",
       "tajweed": {
         "asset": "quran-tamil-tajweed.zip",
-        "size": 3735705,
-        "sha256": "1e0c1df68328395485c69874596f193c1748ea7440e09696eb642a50cf7386a7",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tamil-tajweed.zip"
+        "size": 3736118,
+        "sha256": "57af8e58c6ce13d1350cb9a90795f13b6cddb8c01746d20c0ff96f98b691babb",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-tamil-tajweed.zip"
       },
       "editions": [
         {
@@ -4542,14 +4543,14 @@
       "slug": "tatar",
       "code": "tat",
       "asset": "quran-tatar.zip",
-      "size": 798539,
-      "sha256": "ee66cb30ec93e6af1d6b210265943992d74a310837cc5371def310ea534699db",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tatar.zip",
+      "size": 799209,
+      "sha256": "1655123f56b6d1133afd8f86dd4ece3feae51cd691d10a0a1e22b927c2d17549",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-tatar.zip",
       "tajweed": {
         "asset": "quran-tatar-tajweed.zip",
-        "size": 1506335,
-        "sha256": "28e67e158b77050997726191d79ed6ca1b195d1d786217e3192fb329b2e79c2b",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-tatar-tajweed.zip"
+        "size": 1506748,
+        "sha256": "91cc330408b45233684e057484d41cdec527ea09f4695c287eac07edd849cf6a",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-tatar-tajweed.zip"
       },
       "editions": [
         {
@@ -4567,14 +4568,14 @@
       "slug": "telugu",
       "code": "tel",
       "asset": "quran-telugu.zip",
-      "size": 1969968,
-      "sha256": "50e47b968d3e428c93a70b03481bc566f447860d1ef994dc28c53d0fc648191d",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-telugu.zip",
+      "size": 1970638,
+      "sha256": "fd7420d74e1eb123bba33054c388d855371240df789a852cc2f9dace644a44a2",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-telugu.zip",
       "tajweed": {
         "asset": "quran-telugu-tajweed.zip",
-        "size": 2677764,
-        "sha256": "231b8ff5681a57d15c56fdd191ea5c19827c5f14ccb356009c2f69b0686ef72d",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-telugu-tajweed.zip"
+        "size": 2678177,
+        "sha256": "6c505cc867be7d8e1ac98f2b8bc03c8d2601867f54a2bc2ea0c5ba4e49e8baaf",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-telugu-tajweed.zip"
       },
       "editions": [
         {
@@ -4616,14 +4617,14 @@
       "slug": "thai",
       "code": "tha",
       "asset": "quran-thai.zip",
-      "size": 2481151,
-      "sha256": "6a4b05f4f558e699ee582e9bcb3323815c19411af0f20e3236fa38bfd97729bf",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-thai.zip",
+      "size": 2481821,
+      "sha256": "af8c9b5d658361cfdaf46cf783d32a4bfaa5a6c06fa5c42c2b19036e9723059a",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-thai.zip",
       "tajweed": {
         "asset": "quran-thai-tajweed.zip",
-        "size": 3188947,
-        "sha256": "97ed44fafc02e918a4111bec40a4e5251ce2f64e2c4c9445972040c9a519c1b6",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-thai-tajweed.zip"
+        "size": 3189360,
+        "sha256": "1895ffff55b32d9a4c319fabe947505c8680775ef7d3817af2f7a3e38bb078be",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-thai-tajweed.zip"
       },
       "editions": [
         {
@@ -4681,14 +4682,14 @@
       "slug": "turkish",
       "code": "tur",
       "asset": "quran-turkish.zip",
-      "size": 20303040,
-      "sha256": "74f59b7d74fe1ac239f69f192b67362687c4aad6c3fd87e5078a301da83bd6c6",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-turkish.zip",
+      "size": 20303710,
+      "sha256": "3a2aca43f3062cf16dbbf9353d722576b1353d54d939363ddc5880acc468e39f",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-turkish.zip",
       "tajweed": {
         "asset": "quran-turkish-tajweed.zip",
-        "size": 21010836,
-        "sha256": "0479807cbbe1e0a0463040d8df287dde0e371f27c512cdf4b342ccc2210df39c",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-turkish-tajweed.zip"
+        "size": 21011249,
+        "sha256": "f8c75f87b928e6315f744611a9450b2ce1b2ed582442975a1ff5af6b8f428abc",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-turkish-tajweed.zip"
       },
       "editions": [
         {
@@ -5194,14 +5195,14 @@
       "slug": "twi",
       "code": "twi",
       "asset": "quran-twi.zip",
-      "size": 612314,
-      "sha256": "fc975b74490fb0b3028507b0adef5fc1bf30caf2a25c956b63cab1c4017a6205",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-twi.zip",
+      "size": 612984,
+      "sha256": "cd8c972a33ff91445abd07e9d575bc0be89b089809d87c2f17b090cef42f1b3b",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-twi.zip",
       "tajweed": {
         "asset": "quran-twi-tajweed.zip",
-        "size": 1320110,
-        "sha256": "14dd4c1da12dccf4f9f8ba0d9c8fbb7b6d7754fc9c23e37f69b99caef6595b97",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-twi-tajweed.zip"
+        "size": 1320523,
+        "sha256": "c77e5d807faabe81c4c4587500900748d16a38ada62934dc0d1c7d90ff04b9c6",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-twi-tajweed.zip"
       },
       "editions": [
         {
@@ -5219,14 +5220,14 @@
       "slug": "uighur",
       "code": "uig",
       "asset": "quran-uighur.zip",
-      "size": 1176669,
-      "sha256": "95f162829e4cfdf8609b6eff1f08155d9770f1b0eece5c943e36a04453b22a73",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-uighur.zip",
+      "size": 1177339,
+      "sha256": "0f07fd713b2ba636ed5ce35269ef0ff00162303c99d2df3750f12233a5b11504",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-uighur.zip",
       "tajweed": {
         "asset": "quran-uighur-tajweed.zip",
-        "size": 1884465,
-        "sha256": "0ad7b499e7f49d805b1ef745112ac2d025bf759eeab582aa1127dbfb8e801e04",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-uighur-tajweed.zip"
+        "size": 1884878,
+        "sha256": "eca276beb1ea2d7f3434475fc0abc792dcdd18a9b394d0ecc8515ae67a251071",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-uighur-tajweed.zip"
       },
       "editions": [
         {
@@ -5252,14 +5253,14 @@
       "slug": "ukrainian",
       "code": "ukr",
       "asset": "quran-ukrainian.zip",
-      "size": 2528130,
-      "sha256": "e687db978ab18707b196a1c2309b85b6fb8c7f5fa28fe8dd48757d9d4225b81a",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-ukrainian.zip",
+      "size": 2528800,
+      "sha256": "ca652cbadc4595abc6f62c5e2fc149ee624f108fb758f21b1e9a7aafc36d3feb",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-ukrainian.zip",
       "tajweed": {
         "asset": "quran-ukrainian-tajweed.zip",
-        "size": 3235926,
-        "sha256": "c32ddb1dc8620ad058db60f5d53f5284e78eb1cd7e85ab93c6f82c780f147985",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-ukrainian-tajweed.zip"
+        "size": 3236339,
+        "sha256": "1e92bb0eb7483c4c8f2ee5625e575b23dc488ed9cc08e440efde1948500f3a79",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-ukrainian-tajweed.zip"
       },
       "editions": [
         {
@@ -5325,14 +5326,14 @@
       "slug": "urdu",
       "code": "urd",
       "asset": "quran-urdu.zip",
-      "size": 5124782,
-      "sha256": "b37955f1daf3873e94436ae48cd52263ef8ce3f297cae5de9b025054d264a89f",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-urdu.zip",
+      "size": 5125452,
+      "sha256": "8ea314bc99721570171dea0bfb9cd2996bb698991751a0743db84b3bb0497e01",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-urdu.zip",
       "tajweed": {
         "asset": "quran-urdu-tajweed.zip",
-        "size": 5832578,
-        "sha256": "7826bee69cbd1f6bf7603c2269dad0a083d54e849113df1c727c64cd91fa1fe0",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-urdu-tajweed.zip"
+        "size": 5832991,
+        "sha256": "8330f5043cff52314cf21dcf233557d8701b699eb748c42e452d1a2ef2be9435",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-urdu-tajweed.zip"
       },
       "editions": [
         {
@@ -5446,14 +5447,14 @@
       "slug": "uzbek",
       "code": "uzb",
       "asset": "quran-uzbek.zip",
-      "size": 1656766,
-      "sha256": "d46628d965202a42ea088028078dd8003fa8b93825206c74877f8ea360df2d34",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-uzbek.zip",
+      "size": 1657436,
+      "sha256": "be38fb4e244099f12586b4a3f276b127a0f464bb2cef2a9f7aa898c3743a4476",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-uzbek.zip",
       "tajweed": {
         "asset": "quran-uzbek-tajweed.zip",
-        "size": 2364562,
-        "sha256": "aa6572d00db4794c7d682c87bdb5955a4d16f79ad0a78f2e33496de696974305",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-uzbek-tajweed.zip"
+        "size": 2364975,
+        "sha256": "71c586fe22bde2f9a6a87886105e3a5d170d4565440d7f08112acfe2b6f2d1e2",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-uzbek-tajweed.zip"
       },
       "editions": [
         {
@@ -5487,14 +5488,14 @@
       "slug": "vietnamese",
       "code": "vie",
       "asset": "quran-vietnamese.zip",
-      "size": 1755008,
-      "sha256": "831ec72b59df900ca78af881a36270699d5b9802a7acdd2f0b3484599d52f14e",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-vietnamese.zip",
+      "size": 1755678,
+      "sha256": "632ca7b9cd0268f8e9d9b87826dc73b37eb0c10d6318bf5ed2df9ea637086187",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-vietnamese.zip",
       "tajweed": {
         "asset": "quran-vietnamese-tajweed.zip",
-        "size": 2462804,
-        "sha256": "5886c7e4c795a6b41072af804f1d472047e0ccbd188bc27f4f8a04ed54574070",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-vietnamese-tajweed.zip"
+        "size": 2463217,
+        "sha256": "d9e3a29125c3ce8a33564d85ae6300b289696bd6dfd219a11f129e7c6ab56884",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-vietnamese-tajweed.zip"
       },
       "editions": [
         {
@@ -5536,14 +5537,14 @@
       "slug": "xhosa",
       "code": "xho",
       "asset": "quran-xhosa.zip",
-      "size": 634229,
-      "sha256": "7f793d0de29c9e90a29fd08c232de841b9056c8728e0011911851f8052c3940b",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-xhosa.zip",
+      "size": 634899,
+      "sha256": "bed19faffb54c0eaaffab28dd99d234642cbe9a80da5d13092aaaf97df997d55",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-xhosa.zip",
       "tajweed": {
         "asset": "quran-xhosa-tajweed.zip",
-        "size": 1342025,
-        "sha256": "9090330782460aacd76b358a3e2a788bd4992310348a253dde9e809dc2ace6a8",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-xhosa-tajweed.zip"
+        "size": 1342438,
+        "sha256": "2eb42fd1e0b2a412ab47e8bf9f9683cdeb8441ebb856e255a7c804652ce3520c",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-xhosa-tajweed.zip"
       },
       "editions": [
         {
@@ -5561,14 +5562,14 @@
       "slug": "yau",
       "code": "yuw",
       "asset": "quran-yau.zip",
-      "size": 1001052,
-      "sha256": "d5ecf3e9a69fd56e20774cbcea093a382caf59f69da9f2e58a013099ca12ae72",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-yau.zip",
+      "size": 1001722,
+      "sha256": "bbeef15eaeba06d5f8e2b78775c068b12bab1ad7080356639df27668581dfea0",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-yau.zip",
       "tajweed": {
         "asset": "quran-yau-tajweed.zip",
-        "size": 1708848,
-        "sha256": "a8e4e5316675e7f2ed9d28432780647bd8838014a1ccd8499f89b4e94ae5aa83",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-yau-tajweed.zip"
+        "size": 1709261,
+        "sha256": "4b01e1c97a0bb9e59f2c21a793c6a625320427d81ab4cbbf0b1be29595cf8a06",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-yau-tajweed.zip"
       },
       "editions": [
         {
@@ -5594,14 +5595,14 @@
       "slug": "yoruba",
       "code": "yor",
       "asset": "quran-yoruba.zip",
-      "size": 925736,
-      "sha256": "368ddd5b2cdf29897a423ce51b2f9a9a8eb423ec8613fd916cf597b90a5ffa3d",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-yoruba.zip",
+      "size": 926406,
+      "sha256": "a674829dca66e4016db9131f3d9c732f791e6f312df2288dfb181148caaad585",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-yoruba.zip",
       "tajweed": {
         "asset": "quran-yoruba-tajweed.zip",
-        "size": 1633532,
-        "sha256": "37a3e5677468676f58bc45c6f71a2d649a25940a6b5d09ddfbc39524191d8b83",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-yoruba-tajweed.zip"
+        "size": 1633945,
+        "sha256": "8032208a96f71c82d7bf33bcac98e113426abe1541b4892a58acbe6f1374a16d",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-yoruba-tajweed.zip"
       },
       "editions": [
         {
@@ -5627,14 +5628,14 @@
       "slug": "zulu",
       "code": "zul",
       "asset": "quran-zulu.zip",
-      "size": 584567,
-      "sha256": "07d0243366188b6a1f0ea47db32840cfc90ac02b5292bca28fb5eca59eb9ad94",
-      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-zulu.zip",
+      "size": 585237,
+      "sha256": "09bce2c17d0218f24e702931c9e7e61525b104eec63c1388e1442a744937e3a7",
+      "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-zulu.zip",
       "tajweed": {
         "asset": "quran-zulu-tajweed.zip",
-        "size": 1292363,
-        "sha256": "22c9fb3b52566f65d1d7be66016a5cc606fc9a728297087198767be1f7c9327e",
-        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.0/quran-zulu-tajweed.zip"
+        "size": 1292776,
+        "sha256": "6625209d515d6077771c6597b895b4eef5c3a3d67f595fa240fe91dae3f56827",
+        "url": "https://github.com/bdsanxz/quran-registry/releases/download/v1.0.1/quran-zulu-tajweed.zip"
       },
       "editions": [
         {

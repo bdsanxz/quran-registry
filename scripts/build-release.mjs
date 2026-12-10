@@ -1,5 +1,5 @@
 // Package data/ into release assets in dist/:
-//   quran-base.zip          info.json + editions.json (full index) + all Arabic editions + mushaf/madani-15-lines.json
+//   quran-base.zip          info.json + editions.json (full index) + all Arabic editions + mushaf/madani-15-lines.json + surah-names.json
 //   quran-<language>.zip    editions/<code>-*.json for one language + editions-<language>.json
 //   *-tajweed.zip           every asset above also comes in a tajweed version: the same files plus
 //                           editions/ara-quranuthmanihaf-tajweed.json, tajweed-rules.json and info.json,
@@ -72,6 +72,9 @@ const INFO = { src: path.join(DATA, "info.json"), dest: "info.json" };
 for (const f of TAJWEED) if (!fs.existsSync(f.src)) throw new Error(`missing ${f.src}: run node scripts/tajweed/generate.mjs`);
 // Madani 15-line page layout (line-exact, built by scripts/mushaf/build_layout.py). Base zips only.
 const MUSHAF = { src: path.join(DATA, "mushaf", "madani-15-lines.json"), dest: "mushaf/madani-15-lines.json" };
+// Surah names and meanings per language (scripts/names/build_names.py). Base zips only.
+const NAMES = { src: path.join(DATA, "surah-names.json"), dest: "surah-names.json" };
+if (!fs.existsSync(NAMES.src)) throw new Error(`missing ${NAMES.src}: run python3 -I scripts/names/build_names.py --pages <dir>`);
 if (!fs.existsSync(MUSHAF.src)) throw new Error(`missing ${MUSHAF.src}: run python3 -I scripts/mushaf/build_layout.py --source <pages dir>`);
 /** The original asset, plus its tajweed twin (same files + tajweed edition, rules and info.json). */
 function makePair(name, files) {
@@ -90,6 +93,7 @@ const base = makePair("quran-base", [
   { src: path.join(DATA, "editions.json"), dest: "editions.json" },
   ...arabic.map(editionFile),
   MUSHAF,
+  NAMES,
 ]);
 
 // One zip per non-Arabic language
@@ -110,7 +114,7 @@ const registry = {
   repository: `https://github.com/${REPO}`,
   license: "Apache-2.0",
   license_url: "https://www.apache.org/licenses/LICENSE-2.0",
-  license_scope: "Apache 2.0 covers quran-registry's own work: packaging, indexes, metadata, tajweed annotations and scripts. The Qur'an text itself is not claimed. Each translation keeps its translator's or publisher's rights: see `terms` in editions.json (`commercial`: false = non-commercial only, \"unknown\" = check the source). Fonts keep their own licenses.",
+  license_scope: "Apache 2.0 covers quran-registry's own work: packaging, indexes, metadata, tajweed annotations and scripts. The Qur'an text itself is not claimed. Each translation keeps its translator's or publisher's rights: see `terms` in editions.json (`commercial`: false = non-commercial only, \"unknown\" = check the source). Fonts keep their own licenses. surah-names.json takes its id, ms, zh and th values from Wikipedia and is CC BY-SA 4.0.",
   edition_terms: { tanzil: { commercial: false, terms_url: "https://tanzil.net/trans/", note: "Non-commercial only; commercial use needs the translator's or publisher's permission. Link to https://tanzil.net/trans/ if you use more than three." } },
   attribution: `Quran data: quran-registry (https://github.com/${REPO}) by bdsanxz, licensed under Apache 2.0. Based on fawazahmed0/quran-api.`,
   source: "https://github.com/fawazahmed0/quran-api (upstream: Unlicense)",
@@ -131,7 +135,7 @@ const registry = {
       { file: "fonts/scheherazade-regular.ttf", font: "Scheherazade 2.100 (SIL)", license: "OFL-1.1", license_file: "fonts/OFL.txt" },
     ],
   },
-  base: { ...base, contents: ["info.json", "editions.json", "editions/ara-*.json", "mushaf/madani-15-lines.json"], editions: arabic.map(summary) },
+  base: { ...base, contents: ["info.json", "editions.json", "editions/ara-*.json", "mushaf/madani-15-lines.json", "surah-names.json"], editions: arabic.map(summary) },
   languages,
 };
 fs.writeFileSync(path.join(DIST, "registry.json"), JSON.stringify(registry, null, 2));

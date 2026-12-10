@@ -42,6 +42,15 @@ The tajweed annotations (`ara-quranuthmanihaf-tajweed.json`, `tajweed-rules.json
 
 The source is at https://github.com/MohamadHajjRabee/quran-qcf4 (license file: `LICENSE.md`). The quran-qcf4 fonts are under their own terms and are not included.
 
+## Surah names
+
+`surah-names.json` takes its Indonesian, Malay, Chinese and Thai values from Wikipedia, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The file is an adaptation of these tables by Wikipedia contributors and is shared under CC BY-SA 4.0 (not the Apache License); its English and Arabic values come from `info.json`. Values are copied as written; the build is `scripts/names/fetch_tables.py` and `scripts/names/build_names.py`.
+
+- id: [Daftar surah dalam Al Quran](https://id.wikipedia.org/w/index.php?title=Daftar%20surah%20dalam%20Al%20Quran&oldid=30096049) (revision 30096049)
+- ms: [Senarai Surah Al-Quran](https://ms.wikipedia.org/w/index.php?title=Senarai%20Surah%20Al-Quran&oldid=6675297) (revision 6675297)
+- th: [รายชื่อซูเราะฮ์ในอัลกุรอาน](https://th.wikipedia.org/w/index.php?title=%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AE%E0%B9%8C%E0%B9%83%E0%B8%99%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%81%E0%B8%B8%E0%B8%A3%E0%B8%AD%E0%B8%B2%E0%B8%99&oldid=13245292) (revision 13245292)
+- zh: [蘇拉](https://zh.wikipedia.org/w/index.php?title=%E8%98%87%E6%8B%89&oldid=92224199) (revision 92224199)
+
 ## Fonts
 
 The `fonts/` folder in each zip holds third-party fonts. They are **not** licensed under the Apache License:

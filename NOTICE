@@ -11,5 +11,6 @@ Not covered by the Apache License, each keeping its own terms (see ATTRIBUTION.m
 - Translations: the rights of their translators or publishers (`terms` in editions.json).
 - Fonts in fonts/: KFGQPC Hafs V3 (KFGQPC end-user license), Scheherazade (SIL OFL 1.1).
 - mushaf/madani-15-lines.json: derived from quran-qcf4 by Mohamad Hajj Rabee, MIT License.
+- surah-names.json: Indonesian, Malay, Chinese and Thai values from Wikipedia, CC BY-SA 4.0.
 
 Text and metadata are based on fawazahmed0/quran-api (Unlicense).

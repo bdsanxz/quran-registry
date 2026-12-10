@@ -22,7 +22,7 @@ Every zip, original or tajweed, also contains `fonts/` with Quranic fonts and a 
 Get the base plus the languages you want, and unzip them all into the same folder:
 
 ```bash
-TAG=v1.0.0
+TAG=v1.0.1
 BASE=https://github.com/bdsanxz/quran-registry/releases/download/$TAG
 mkdir -p assets/quran && cd assets/quran
 for a in base indonesian english; do curl -sSLO "$BASE/quran-$a.zip" && unzip -oq "quran-$a.zip" && rm "quran-$a.zip"; done
@@ -78,6 +78,8 @@ console.log(arab.quran[i].text, indo.quran[i].text);
 - Arabic (base): `ara-quranuthmanihaf` (Uthmani Hafs), `ara-quransimple`, `ara-quranindopak`, `ara-quranwarsh`, `ara-quranqaloon`
 - Indonesian: `ind-indonesianislam` (Kemenag), `ind-kingfahdcomplex`, `ind-muhammadquraish` (M. Quraish Shihab), `ind-jalaladdinalmah`, `ind-thesabiqcompany`
 - English: `eng-ummmuhammad` (Saheeh International), `eng-mustafakhattaba` (The Clear Quran), `eng-abdelhaleem`, `eng-muhammadasad`
+
+**Joined tanwin (since v1.0.1).** The upstream texts wrote a space between a word ending in a tanwin and the alif or alif maqsura after it (2:2 "هُدࣰ ى" instead of "هُدࣰى"). [`scripts/text/join_tanwin.py`](scripts/text/join_tanwin.py) removes that space and nothing else: 2,418 places in `ara-quranuthmanihaf` (and its tajweed edition), 2,425–2,426 in the Bazzi, Doori, Qumbul, Shouba and Soosi editions, and 1 (44:33) in Warsh and Qaloon. After the fix every verse of `ara-quranuthmanihaf` has the same number of words as the King Fahd Complex Hafs text (checked with [`scripts/text/check_tanwin.py`](scripts/text/check_tanwin.py) against the Quran.com API `qpc_hafs` text). The mushaf layout's word numbers were renumbered to match ([`scripts/mushaf/remap_words.py`](scripts/mushaf/remap_words.py)).
 
 Known upstream gaps: `urd-muhammadtahirul` has 217 empty verses, and `tam-abdulhameedbaqa-la` and `tam-abdulhameedbaqa-lad` have 1 each.
 
@@ -144,7 +146,7 @@ document.querySelector("#ayah").innerHTML = renderTajweed(tajweed.quran[7]); // 
 
 **Source.** [quran-qcf4](https://github.com/MohamadHajjRabee/quran-qcf4) v1.1.0 by Mohamad Hajj Rabee, the `pages/` JSON (the Madinah Mushaf, 1441 AH print, with the line of every word). Its JSON is under the **MIT License**; the fonts in that package carry their own restrictions and are not used here. The MIT notice is in [ATTRIBUTION.md](ATTRIBUTION.md).
 
-**Alignment.** quran-qcf4 splits words differently from the edition. Both sides are reduced to a letter skeleton (only letters are kept; diacritics, tatweel, hamza carriers, every alif form and the small waw/yeh are left out, ة = ه, ى = ي), and each verse's skeletons are aligned with a monotone sequence match. Each edition word takes the line of the source word that holds its first aligned letter. An edition word with no letters (a split tanween alif such as إِثۡمࣰ ا) goes with the word before it, or with the word after it at the start of a verse. Each verse's letters align exactly in 5,743 of 6,236 verses; the other 493 verses have 534 of 269,949 letters unaligned, all of them hamza-seat spellings where the two texts differ.
+**Alignment.** quran-qcf4 splits words differently from the edition. Both sides are reduced to a letter skeleton (only letters are kept; diacritics, tatweel, hamza carriers, every alif form and the small waw/yeh are left out, ة = ه, ى = ي), and each verse's skeletons are aligned with a monotone sequence match. Each edition word takes the line of the source word that holds its first aligned letter. An edition word with no letters goes with the word before it, or with the word after it at the start of a verse. Each verse's letters align exactly in 5,743 of 6,236 verses; the other 493 verses have 534 of 269,949 letters unaligned, all of them hamza-seat spellings where the two texts differ.
 
 **Known difference.** In 36 pages (120–123, 144–145, 531–534, 564–570, 575–576, 583–600) the first or last verse differs from `data/info.json` `pages.references`. The raw source already places those verses on the other page, so the difference is between the two datasets, not in the conversion. The checker lists these pages and fails on any other difference.
 
@@ -155,6 +157,23 @@ mkdir -p /path/to/quran-qcf4 && cd /path/to/quran-qcf4 && npm pack quran-qcf4@1.
 cd /path/to/quran-registry
 python3 -I scripts/mushaf/build_layout.py --source /path/to/quran-qcf4/package/pages
 python3 -I scripts/mushaf/check_layout.py
+```
+
+## Surah names
+
+`surah-names.json` (in the base zips since v1.0.1) gives each surah's name and meaning per language:
+
+```json
+{ "chapter": 2, "ar": { "name": "سُوْرَةُ البَقَرَةِ" }, "en": { "name": "Al-Baqara", "meaning": "The Cow" },
+  "id": { "name": "Al-Baqarah", "meaning": "Sapi Betina, Lembu" }, "ms": { "name": "Al-Baqarah", "meaning": "Lembu, Sapi Betina" },
+  "zh": { "meaning": "黄牛" }, "th": { "name": "อัล-บะเกาะเราะฮฺ" } }
+```
+
+`en` and `ar` come from `info.json`. `id`, `ms`, `zh` (Simplified) and `th` come from the surah tables of the Indonesian, Malay, Chinese and Thai Wikipedia, under **CC BY-SA 4.0** (not Apache 2.0; see [ATTRIBUTION.md](ATTRIBUTION.md)). The Thai table has Thai transliterated names but no meanings, so `th` has `name` only. Values are copied as written in the source.
+
+```bash
+python3 -I scripts/names/fetch_tables.py --out /path/to/wikipedia-surah-names
+python3 -I scripts/names/build_names.py --pages /path/to/wikipedia-surah-names
 ```
 
 ## Fonts
@@ -183,11 +202,14 @@ data/editions/*.json      every edition (~650 MB in total)
 data/tajweed/             tajweed edition + tajweed-rules.json (generated)
 data/fonts/               Quranic fonts, their licenses, quran-fonts.css
 data/mushaf/              Madani 15-line page layout (madani-15-lines.json)
+data/surah-names.json     surah names and meanings per language (CC BY-SA 4.0 parts)
 registry.json             asset list of the latest release
 scripts/download.mjs      refresh data/ from upstream (validates each edition)
 scripts/terms.mjs         tag each edition with its usage terms
+scripts/text/             join_tanwin.py (fix split tanwin) and check_tanwin.py
+scripts/names/            fetch_tables.py and build_names.py (surah-names.json)
 scripts/tajweed/          tajweed engine, rule table, generator, benchmark
-scripts/mushaf/           layout converter (build_layout.py) and checker (check_layout.py)
+scripts/mushaf/           layout converter (build_layout.py), word renumbering (remap_words.py) and checker (check_layout.py)
 scripts/build-release.mjs build dist/*.zip (original + -tajweed) + registry.json
 ```
 
@@ -195,9 +217,10 @@ To update and release:
 
 ```bash
 node scripts/download.mjs
+python3 -I scripts/text/join_tanwin.py
 node scripts/tajweed/generate.mjs
-node scripts/build-release.mjs v1.0.0
-gh release create v1.0.0 dist/*
+node scripts/build-release.mjs v1.0.1
+gh release create v1.0.1 dist/*
 ```
 
 To compare the engine with cpfair/quran-tajweed (clone it into `references/`, and get `quran-uthmani.txt` from [tanzil.net](https://tanzil.net/download/)):
